@@ -8,7 +8,7 @@
       "orcid": "0009-0001-7648-9944"
     }
   ],
-  "license": "TODO-SPDX-ID",
+  "license": "apache-2.0",
   "access_right": "open",
   "keywords": [
     "AI agents",
@@ -17,12 +17,7 @@
     "enforcement",
     "incident analysis"
   ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/5acb/bounded-agency-framework",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ],
-  "notes": "Template: rename to .zenodo.json at the repository root and replace TODO-SPDX-ID with the chosen licence identifier before the first GitHub release. The DOI is assigned by Zenodo on release."
+  "notes": "Licences: Apache-2.0 for code; CC BY 4.0 for text and data; BashArena-derived material stays under CC BY-SA 4.0 (README section 10). Single-commit public snapshot of a private research record; see the notice at the top of README.md.",
+  "version": "1.0.1",
+  "publication_date": "2026-12-05"
 }

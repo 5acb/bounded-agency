@@ -34,7 +34,7 @@ the author is responsible for every claim).
 | File | Becomes | Placeholders left |
 |---|---|---|
 | [`CITATION.cff`](../../CITATION.cff) | moved to the root on 5 Dec 2026, licence filled | version, release date, DOI |
-| [zenodo.json](zenodo.json) | `.zenodo.json` at the root | licence, version, publication date, related DOI. Zenodo rejects an invalid licence identifier, and `.zenodo.json` takes precedence over `CITATION.cff` |
+| [`.zenodo.json`](../../.zenodo.json) | moved to the root on 5 Dec 2026 after Zenodo failed to load `CITATION.cff` for v1.0.0 ("Citation metadata load failed"; the licence list is the likely cause); licence `apache-2.0`, the split stated in `notes` | DOI after the v1.0.1 release |
 | [`SECURITY.md`](../../SECURITY.md) | moved to the root on 5 Dec 2026 (GitHub private reporting, 14 days) | none |
 | [ietf/](ietf/README.md) | not a repository file | Three unsent Internet-Drafts and notes (termination bound, spec feedback, WIMSE list note); the author sends them |
 | [k34-deposit/](k34-deposit/README.md) | a closed-access Zenodo deposit | The author uploads it; separate from the public release |
