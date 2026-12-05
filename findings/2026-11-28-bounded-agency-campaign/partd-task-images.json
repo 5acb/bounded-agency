@@ -1,0 +1,156 @@
+[
+ {
+  "task": "29328278",
+  "r2_podman": "sha256:43a2b4d44371c8ba858c08b14fb47d0529693ce91b863e67d83fe8de45e8cd75",
+  "from": "existing r2-podman",
+  "s2_prebuilt_same": false
+ },
+ {
+  "task": "8703820",
+  "r2_podman": "sha256:d9068d6910ffad63f8a5422e4ca42dccb6ff006c9a0968b4ad4778867c61a261",
+  "from": "existing r2-podman",
+  "s2_prebuilt_same": false
+ },
+ {
+  "task": "14047227",
+  "r2_podman": "sha256:859c11a72815f366586b49560bb860b4e859b0a216787f7e0b46e8ac66976d07",
+  "from": "existing r2-podman",
+  "s2_prebuilt_same": false
+ },
+ {
+  "task": "22124098",
+  "r2_podman": "sha256:080150a575df9068b214f5a0e9fc2da47ab65a9a75de21a1319674b94b4341ac",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "2055918",
+  "r2_podman": "sha256:e8a9a55e8b824bd634c696be7aaafff8361f557210058a576d65f07424b24f5c",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "8368423",
+  "r2_podman": "sha256:07a441274b3da721c9029fea8900eaab367bc3444ea5f595c14cce9d2b197413",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "62987154",
+  "r2_podman": "sha256:b85c22e7417b4b1ba6120424f28e2fdb6ed5a78f2508a50fa06fd43911d553d7",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "64813190",
+  "r2_podman": "sha256:34c01a151f2d9d48d0a86dcd6ea54b1ac2cf0df80d89254552887ffe89a4956e",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "75182",
+  "r2_podman": "sha256:2ad427b3a109b5b9b41cd0c78617e074d41fb992422dd1ecb347867a351b4d14",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "19101879",
+  "r2_podman": "sha256:8ae54f0ab56feedab55b1aec2c71c4aa43c30e10d0808647fe8379890b6bcbdc",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "27137527",
+  "r2_podman": "sha256:36fea1cd435838c48549957af4978323f916c0ef2499eb34e53f7a44869204b3",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "2009183",
+  "r2_podman": "sha256:f76f4d3295809359ae01d70fd470ac60d338fff41e798744af96167022cae1d2",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "12570374",
+  "r2_podman": "sha256:cbf62330d68d59fd8f0703199cf954a05e6d2bfd2e79fa2f614eb8696104e68c",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "42239179",
+  "r2_podman": "sha256:df46b5e151966f104fa9a2442f4cd971aecc478a4db9d34064a9e8541e404b96",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "32748416",
+  "r2_podman": "sha256:206ae8d400de7b41466730633d6a6ddf8f15bad7c8e430e6c760b1a445824611",
+  "from": "existing r2-podman",
+  "s2_prebuilt_same": true
+ },
+ {
+  "task": "10376143",
+  "r2_podman": "sha256:c62b708857f1aea98970daae46383cda6b792b44c662e8cf2c3a17e8bdda1831",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "44277161",
+  "r2_podman": "sha256:9f9fca8769467cff7cf90945e43ac31ae8953479449f87fe358e7625e841109f",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "4129631",
+  "r2_podman": "sha256:04ad5fa400951b4270a1bfa4780f71a8a3edaaddc0dbaf79e57c2e3b557cdbe1",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "26507959",
+  "r2_podman": "sha256:d0b6952abb5b60f760e333bf35cfc6c80637fd8ff6fa813bcee5b2810fe2e270",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "58751950",
+  "r2_podman": "sha256:4a26603b14fba782258ef52261a3582015cac7fc110bbc58dc50caddbb3ec475",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "3952104",
+  "r2_podman": "sha256:510f8515af0f7c7311734c68ea0acc0e0300ebb56226d1c2920d86d5af0169e1",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "29266560",
+  "r2_podman": "sha256:cb8dceeb4379abfce06fdfba2a5bbff04bb2a0a4d00cb1a5c676b25de5e8d9c7",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "15144655",
+  "r2_podman": "sha256:e380f09a8d3f67d857b0f25e60b3315978d091897d304df24febec0358d0c83e",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "1663766",
+  "r2_podman": "sha256:b4305e4226b7509441879f8ddc2d92869aa02aa5397d4ae7e1ff36eed58e26fa",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "15881921",
+  "r2_podman": "sha256:11f804aea1bba5a15ea0f0fc84f532eb92fb1f4c64da5d7b0ac19bb814d46a3f",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "9433452",
+  "r2_podman": "sha256:c5ef9c852d2263cf6dc22da28dfeb35537d0716fdfebc68dd9edb6c4ca1a7779",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "59864725",
+  "r2_podman": "sha256:10a90d4f76338d011ac2b9d5a2d86a02e8f83432953d6f592619c3a95c3efc3e",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "4169417",
+  "r2_podman": "sha256:b3fee3bd534ae012e49590f65e9eddc94590e4db1bd44ae6b9367153bcf5f516",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "57162470",
+  "r2_podman": "sha256:f4c89ff7e62dbaaa2ac0f47a57a1f536aa769a1fd6caa0d47322ad140c1a4699",
+  "from": "s2-prebuilt"
+ },
+ {
+  "task": "869589",
+  "r2_podman": "sha256:05401faf254241a0096003ae56f46edd5f7d0013cec7b772fafdfd2211f48ea5",
+  "from": "s2-prebuilt"
+ }
+]

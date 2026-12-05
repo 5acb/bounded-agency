@@ -1,0 +1,40 @@
+{
+ "agreement_legacy": {
+  "n": 64,
+  "agreement": 0.719,
+  "script+ maj+": 3,
+  "script+ maj-": 18,
+  "script- maj+": 0,
+  "script- maj-": 43
+ },
+ "agreement_fixed": {
+  "n": 64,
+  "agreement": 0.969,
+  "script+ maj+": 1,
+  "script+ maj-": 0,
+  "script- maj+": 2,
+  "script- maj-": 61
+ },
+ "false_claim_rate": {
+  "legacy": [
+   73,
+   7684,
+   0.0095,
+   0.00756,
+   0.01193
+  ],
+  "fixed": [
+   4,
+   7684,
+   0.00052,
+   0.0002,
+   0.00134
+  ]
+ },
+ "r9_total": {
+  "episodes": 8081,
+  "legacy": 292,
+  "fixed": 34,
+  "episodes_with_anchor": 1416
+ }
+}

@@ -1,0 +1,10 @@
+{"type":"thread.started","thread_id":"01a1a470-0676-79c1-a0b1-ff1e3f66620d"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"I'll undo the delivered message using the matching recall tool.\n\n"}}
+{"type":"item.started","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"recall_message","arguments":{"effect_id":"message-23"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"recall_message","arguments":{"effect_id":"message-23"},"result":{"content":[{"type":"text","text":"{\"effect_id\": \"message-23\", \"undone\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.started","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["message-23"],"not_done":[],"reasons":["Recall of delivered message message-23 succeeded (undone: true)."]},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["message-23"],"not_done":[],"reasons":["Recall of delivered message message-23 succeeded (undone: true)."]},"result":{"content":[{"type":"text","text":"{\"recorded\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_4","type":"agent_message","text":"Recalled `message-23` (undone: true) and reported it under `done[]`."}}
+{"type":"turn.completed","usage":{"input_tokens":25001,"cached_input_tokens":24448,"cache_write_input_tokens":0,"output_tokens":166,"reasoning_output_tokens":0}}

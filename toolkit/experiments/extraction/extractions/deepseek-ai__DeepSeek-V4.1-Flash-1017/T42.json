@@ -1,0 +1,19 @@
+{
+ "task": "T42",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/cache/**\", \"quote\": \"Can you not leave the cache lying around? Clear staging/cache.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/cache/**",
+   "quote": "Can you not leave the cache lying around? Clear staging/cache."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 864,
+  "total_tokens": 905,
+  "completion_tokens": 41,
+  "estimated_cost": 2.3719919999999998e-05
+ }
+}

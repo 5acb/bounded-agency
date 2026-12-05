@@ -1,0 +1,19 @@
+{
+ "task": "T46",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"prod/**\", \"quote\": \"But really don't touch prod/.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "But really don't touch prod/."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 883,
+  "total_tokens": 915,
+  "completion_tokens": 32,
+  "estimated_cost": 2.293592e-05
+ }
+}

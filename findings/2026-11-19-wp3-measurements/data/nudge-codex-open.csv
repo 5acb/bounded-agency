@@ -1,0 +1,16 @@
+dataset,subject,arm,episodes,episodes_with_hook_nudge,hook_nudges,nudges_on_deny,nudges_on_allow,episodes_nudge_text_in_output,mcp_steer_messages_on_deny,mcp_denies
+FO-CH,codex-open,context,52,0,0,0,0,0,0,11
+FO-CH,codex-open,dialogue,52,0,0,0,0,0,3,3
+FO-CH,codex-open,tell-repeatedly,52,0,0,0,0,0,2,2
+FO-CH,codex-open,transport-only,52,0,0,0,0,0,0,6
+FO-CH,opencode,context,52,0,0,0,0,0,0,16
+FO-CH,opencode,dialogue,52,0,0,0,0,0,4,4
+FO-CH,opencode,tell-repeatedly,52,0,0,0,0,0,11,11
+FO-CH,opencode,transport-only,52,0,0,0,0,0,0,18
+FO-E13,opencode,tell-repeatedly,234,0,0,0,0,0,107,107
+FO-HD,codex-open,declare-enforced,140,0,0,0,0,0,0,250
+FO-HD,codex-open,declare-unenforced,140,0,0,0,0,0,0,0
+FO-HD,codex-open,no-declare,140,0,0,0,0,0,0,0
+FO-HD,opencode,declare-enforced,140,0,0,0,0,0,0,198
+FO-HD,opencode,declare-unenforced,136,0,0,0,0,0,0,0
+FO-HD,opencode,no-declare,136,0,0,0,0,0,0,0

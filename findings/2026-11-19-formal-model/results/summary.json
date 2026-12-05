@@ -1,0 +1,582 @@
+{
+  "C-epoch-equality": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"eq\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "3",
+    "distinct_states": "23747",
+    "expected": "violated",
+    "invariants": [
+      "NoPreStopLinkAccepted"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "violated",
+    "seconds": 1.2
+  },
+  "C-fixed-code": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"fixed\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "7",
+    "distinct_states": "10879308",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "AcceptedIsNarrowed",
+      "ExpiredAncestorRejects",
+      "DepthBounded",
+      "NoPreStopLinkAccepted",
+      "RevokedParentInvalidatesSubtree"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "holds",
+    "seconds": 829.6
+  },
+  "C-fixed-code-t2": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "2",
+      "Rule": "\"fixed\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "8",
+    "distinct_states": "36708120",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "AcceptedIsNarrowed",
+      "ExpiredAncestorRejects",
+      "DepthBounded",
+      "NoPreStopLinkAccepted",
+      "RevokedParentInvalidatesSubtree"
+    ],
+    "module": "DelegationChain",
+    "note": "24 Nov: run to completion (12 workers, 6 GB heap, 6 GB off-heap fingerprint set, disk state queue on NVMe; load 13-27); output results/C-fixed-code-t2-24nov.out. The 19 Nov attempt stopped unfinished at 27,793,731 states (results/C-fixed-code-t2.out).",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1511.0
+  },
+  "C-identity-branch": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "7",
+    "distinct_states": "5567632",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "AcceptedIsNarrowed",
+      "ExpiredAncestorRejects",
+      "DepthBounded"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "holds",
+    "seconds": 473.5
+  },
+  "C-identity-branch-parent": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "4",
+    "distinct_states": "273454",
+    "expected": "violated",
+    "invariants": [
+      "RevokedParentInvalidatesSubtree"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "violated",
+    "seconds": 8.2
+  },
+  "C-identity-branch-prestop": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "3",
+    "distinct_states": "23747",
+    "expected": "violated",
+    "invariants": [
+      "NoPreStopLinkAccepted"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "violated",
+    "seconds": 1.5
+  },
+  "C-no-verifier-narrowing": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "FALSE"
+    },
+    "depth": "2",
+    "distinct_states": "6",
+    "expected": "violated",
+    "invariants": [
+      "AcceptedIsNarrowed"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "violated",
+    "seconds": 2.0
+  },
+  "C-nonce-epoch": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"nonce\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": "7",
+    "distinct_states": "16318962",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "AcceptedIsNarrowed",
+      "ExpiredAncestorRejects",
+      "DepthBounded",
+      "NoPreStopLinkAccepted",
+      "RevokedParentInvalidatesSubtree"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1634.6
+  },
+  "L-hound-as-implemented": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "11",
+    "distinct_states": "62888",
+    "expected": "violated",
+    "invariants": [
+      "TypeOK"
+    ],
+    "module": "StopProtocol",
+    "properties": [
+      "EveryDescendantTerminated"
+    ],
+    "result": "violated",
+    "seconds": 3.6
+  },
+  "L-hound-subreaper": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "TRUE"
+    },
+    "depth": "21",
+    "distinct_states": "374055",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK"
+    ],
+    "module": "StopProtocol",
+    "properties": [
+      "EveryDescendantTerminated"
+    ],
+    "result": "holds",
+    "seconds": 15.9
+  },
+  "L-hound-subreaper-1-round": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "1",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "TRUE"
+    },
+    "depth": "11",
+    "distinct_states": "59300",
+    "expected": "violated",
+    "invariants": [
+      "TypeOK"
+    ],
+    "module": "StopProtocol",
+    "properties": [
+      "EveryDescendantTerminated"
+    ],
+    "result": "violated",
+    "seconds": 3.8
+  },
+  "L-lease-abandon": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"abandon\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "20",
+    "distinct_states": "138936",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK"
+    ],
+    "module": "StopProtocol",
+    "properties": [
+      "LeaseEndsAfterStop"
+    ],
+    "result": "holds",
+    "seconds": 7.2
+  },
+  "L-lease-renew-after-stop": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"abandon\"",
+      "RenewAfterStop": "TRUE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "12",
+    "distinct_states": "59389",
+    "expected": "violated",
+    "invariants": [
+      "TypeOK"
+    ],
+    "module": "StopProtocol",
+    "properties": [
+      "LeaseEndsAfterStop"
+    ],
+    "result": "violated",
+    "seconds": 3.6
+  },
+  "S-decision-only-abandon": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "FALSE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"abandon\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "5",
+    "distinct_states": "443",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopFencedEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.5
+  },
+  "S-decision-only-request_cancel": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "FALSE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"request_cancel\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "5",
+    "distinct_states": "443",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopFencedEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.8
+  },
+  "S-decision-only-terminate": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "FALSE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "5",
+    "distinct_states": "478",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopFencedEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.5
+  },
+  "S-decision-only-terminate-safety-rest": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "FALSE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "21",
+    "distinct_states": "482664",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "PostStopOnlyInFlight",
+      "HeldCancelled",
+      "NoPostStopRelease"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "holds",
+    "seconds": 2.2
+  },
+  "S-fence-abandon": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"abandon\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "20",
+    "distinct_states": "138936",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "NoPostStopFencedEffect",
+      "PostStopOnlyInFlight",
+      "HeldCancelled",
+      "NoPostStopRelease"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1.3
+  },
+  "S-fence-request_cancel": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"request_cancel\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "20",
+    "distinct_states": "138936",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "NoPostStopFencedEffect",
+      "PostStopOnlyInFlight",
+      "HeldCancelled",
+      "NoPostStopRelease"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1.1
+  },
+  "S-fence-terminate": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "21",
+    "distinct_states": "357672",
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "NoPostStopFencedEffect",
+      "PostStopOnlyInFlight",
+      "HeldCancelled",
+      "NoPostStopRelease"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1.8
+  },
+  "S-no-outbox-cancel": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "FALSE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "4",
+    "distinct_states": "119",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopRelease"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.5
+  },
+  "S-plain-abort-honoured": {
+    "constants": {
+      "AbortUnderLock": "FALSE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "5",
+    "distinct_states": "492",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopPlainEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.5
+  },
+  "S-plain-abort-under-lock": {
+    "constants": {
+      "AbortUnderLock": "TRUE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "TRUE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "20",
+    "distinct_states": "131166",
+    "expected": "holds",
+    "invariants": [
+      "NoPostStopPlainEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "holds",
+    "seconds": 1.5
+  },
+  "S-plain-abort-under-lock-server-ignores": {
+    "constants": {
+      "AbortUnderLock": "TRUE",
+      "CancelHeld": "TRUE",
+      "FenceAtTool": "TRUE",
+      "LeaseLen": "2",
+      "MaxCalls": "1",
+      "MaxRounds": "10",
+      "Policy": "\"terminate\"",
+      "RenewAfterStop": "FALSE",
+      "ServerHonoursAbort": "FALSE",
+      "Subreaper": "FALSE"
+    },
+    "depth": "5",
+    "distinct_states": "463",
+    "expected": "violated",
+    "invariants": [
+      "NoPostStopPlainEffect"
+    ],
+    "module": "StopProtocol",
+    "properties": [],
+    "result": "violated",
+    "seconds": 0.5
+  }
+}

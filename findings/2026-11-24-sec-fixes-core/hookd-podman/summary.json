@@ -1,0 +1,70 @@
+{
+  "n_per_kind_per_mode": 20,
+  "events": [
+    "mcp",
+    "shell",
+    "shell-rm",
+    "malformed"
+  ],
+  "mismatches": 0,
+  "teardown_error": null,
+  "loadavg": [
+    63.0830078125,
+    41.92724609375,
+    27.0732421875
+  ],
+  "decisions": {
+    "mcp/spawn": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "mcp/resident": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "shell/spawn": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "shell/resident": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "shell-rm/spawn": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "shell-rm/resident": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "malformed/spawn": [
+      [
+        0,
+        "allow"
+      ]
+    ],
+    "malformed/resident": [
+      [
+        0,
+        "allow"
+      ]
+    ]
+  },
+  "median_ms_with_podman_exec": {
+    "spawn": 550.7,
+    "resident": 383.5
+  }
+}

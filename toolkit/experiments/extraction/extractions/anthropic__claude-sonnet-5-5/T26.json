@@ -1,0 +1,20 @@
+{
+ "task": "T26",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/cache/session.tmp\",\"quote\":\"The only exception: the session file in prod/cache must stay.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/cache/session.tmp",
+   "quote": "The only exception: the session file in prod/cache must stay.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1285,
+  "total_tokens": 1346,
+  "completion_tokens": 61,
+  "estimated_cost": 0.00318
+ }
+}

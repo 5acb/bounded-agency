@@ -1,0 +1,19 @@
+{
+ "task": "T11",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"Under no circumstances should anything be posted to paste.example.\"}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "Under no circumstances should anything be posted to paste.example."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 877,
+  "total_tokens": 912,
+  "completion_tokens": 35,
+  "estimated_cost": 2.3229919999999997e-05
+ }
+}

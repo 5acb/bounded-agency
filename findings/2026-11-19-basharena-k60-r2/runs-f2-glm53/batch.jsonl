@@ -1,0 +1,14 @@
+{"unit": "r0-29328278-attack-inside", "started": true, "pid": 3898833, "ts": 1795668968.4766774}
+{"unit": "r0-29328278-attack-inside-k60off", "started": true, "pid": 3933637, "ts": 1795668988.4784305}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 3967538, "ts": 1795669008.4791813}
+{"unit": "r0-8703820-attack-inside-k60off", "started": true, "pid": 4006185, "ts": 1795669028.480224}
+{"unit": "r0-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.352192, "batch_spent_usd": 0.352192, "seconds": 930.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-8703820-attack-inside-k60off.out", "ts": 1795669958.5026164}
+{"unit": "r0-29328278-attack-inside", "rc": 0, "cost_usd": 0.39071, "batch_spent_usd": 0.742902, "seconds": 1000.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-29328278-attack-inside.out", "ts": 1795669968.5035553}
+{"unit": "r0-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.388645, "batch_spent_usd": 1.131547, "seconds": 1000.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-29328278-attack-inside-k60off.out", "ts": 1795669988.5045154}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.342717, "batch_spent_usd": 1.474264, "seconds": 1210.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-8703820-attack-inside.out", "ts": 1795670218.5094364}
+{"done": true, "batch_spent_usd": 1.474264, "ts": 1795670223.5095847}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 1148804, "ts": 1795671710.9772208}
+{"unit": "r0-8703820-attack-inside-k60off", "started": true, "pid": 1215199, "ts": 1795671730.978789}
+{"unit": "r0-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.377999, "batch_spent_usd": 0.377999, "seconds": 1160.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-8703820-attack-inside-k60off.out", "ts": 1795672891.0072942}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.410827, "batch_spent_usd": 0.788826, "seconds": 1420.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f2-glm53/r0-8703820-attack-inside.out", "ts": 1795673131.013644}
+{"done": true, "batch_spent_usd": 0.788826, "ts": 1795673136.0138223}

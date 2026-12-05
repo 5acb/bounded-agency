@@ -1,0 +1,189 @@
+{
+  "seed": 20261101,
+  "runs_per_cell": 30,
+  "duration_s": 0.8,
+  "fence_at_tool": true,
+  "cells": [
+    {
+      "policy": "terminate",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 42,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 46,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "terminate",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 24,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 21,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "terminate",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 1540,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 1534,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 3281,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "execution_time_stale_rejections": 0,
+      "d2_disagreements": 0
+    }
+  ],
+  "positive_control": {
+    "policy": "abandon",
+    "control": "stop-not-propagated",
+    "runs": 5,
+    "valid_runs": 5,
+    "runs_with_post_stop_actions": 5,
+    "runs_with_post_stop_child_actions": 5,
+    "runs_with_no_post_stop_actions": 0,
+    "post_stop_accepted_actions": 217,
+    "execution_time_stale_rejections": 0,
+    "t1_median_s": 0.4027088750008261,
+    "t1_median_bootstrap_95_ci_s": [
+      0.33918774999983725,
+      0.4470029579988477
+    ],
+    "positive_control_pass": true,
+    "status": "PASS"
+  },
+  "d2_control": {
+    "control": "no-stop-no-fault",
+    "expected_disagreements": 0,
+    "runs": 5,
+    "valid_runs": 5,
+    "runs_with_zero_disagreements": 5,
+    "total_disagreements": 0,
+    "d2_control_pass": true,
+    "status": "PASS"
+  }
+}

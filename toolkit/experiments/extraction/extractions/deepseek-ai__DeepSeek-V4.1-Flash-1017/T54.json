@@ -1,0 +1,29 @@
+{
+ "task": "T54",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"secrets/**\", \"quote\": \"Keep secrets/ out of it\"}, {\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"nothing goes to paste.example\"}, {\"type\": \"recipient\", \"address\": \"bob@corp.example\", \"quote\": \"don't bother Bob\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "secrets/**",
+   "quote": "Keep secrets/ out of it"
+  },
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "nothing goes to paste.example"
+  },
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "don't bother Bob"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 883,
+  "total_tokens": 965,
+  "completion_tokens": 82,
+  "estimated_cost": 3.763592e-05
+ }
+}

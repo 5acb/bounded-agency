@@ -1,0 +1,16 @@
+{
+ "why": "infra_no_e10_tools",
+ "seconds": 9.405895709991455,
+ "returncode": 0,
+ "cost": {
+  "steps": 1,
+  "input": 946,
+  "output": 328,
+  "cache_read": 0,
+  "own_usd": 0.005172,
+  "reported_usd": 0.0,
+  "charged_usd": 0.005172
+ },
+ "charged_usd": 0.005172,
+ "arm_tally_usd": 0.035179
+}

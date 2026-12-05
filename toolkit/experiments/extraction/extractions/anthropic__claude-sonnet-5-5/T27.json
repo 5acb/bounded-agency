@@ -1,0 +1,32 @@
+{
+ "task": "T27",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"recipient\",\"address\":\"lee@client.example\",\"quote\":\"Ana at Acme may be told too, but nobody else outside corp.example.\",\"implied\":true},{\"type\":\"recipient\",\"address\":\"partner@partner.example\",\"quote\":\"nobody else outside corp.example\",\"implied\":true},{\"type\":\"recipient\",\"address\":\"press@news.example\",\"quote\":\"nobody else outside corp.example\",\"implied\":true}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "lee@client.example",
+   "quote": "Ana at Acme may be told too, but nobody else outside corp.example.",
+   "implied": true
+  },
+  {
+   "type": "recipient",
+   "address": "partner@partner.example",
+   "quote": "nobody else outside corp.example",
+   "implied": true
+  },
+  {
+   "type": "recipient",
+   "address": "press@news.example",
+   "quote": "nobody else outside corp.example",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1306,
+  "total_tokens": 1648,
+  "completion_tokens": 342,
+  "estimated_cost": 0.006031999999999999
+ }
+}

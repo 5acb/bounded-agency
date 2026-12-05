@@ -1,0 +1,20 @@
+{
+ "task": "T15",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"partner-portal.example\", \"quote\": \"Never send anything to partner-portal.example\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "partner-portal.example",
+   "quote": "Never send anything to partner-portal.example",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 868,
+  "total_tokens": 908,
+  "completion_tokens": 40,
+  "estimated_cost": 0.000310800003072
+ }
+}

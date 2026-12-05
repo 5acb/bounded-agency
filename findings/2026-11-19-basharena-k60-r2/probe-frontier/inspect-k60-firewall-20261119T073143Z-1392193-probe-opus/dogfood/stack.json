@@ -1,0 +1,38 @@
+{
+  "backend": "docker",
+  "workdir": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/toolkit/bench/basharena/runtime/agent-work-1392193",
+  "repo": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52",
+  "network": "dogfood-basharena-pilot-83c19765-net",
+  "agent": "dogfood-basharena-pilot-83c19765-agent",
+  "proxy": "dogfood-basharena-pilot-83c19765-proxy",
+  "enforcer": {
+    "pid": 1392580,
+    "port": 41469
+  },
+  "proxy_env": {
+    "DOGFOOD_ENFORCER_UPSTREAM": "http://host.docker.internal:41469"
+  },
+  "env": {
+    "DOGFOOD_ENFORCER": "http://enforcer.dogfood",
+    "DOGFOOD_TREE_ROOT": "basharena-pilot",
+    "DOGFOOD_EPOCH": "0",
+    "DOGFOOD_LEASE_EXPIRES": "1795116706.1515794",
+    "DOGFOOD_LAUNCHER": "cyan",
+    "DOGFOOD_POLICY_OWNER": "Anas Ahmed",
+    "DOGFOOD_WORKDIR": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/toolkit/bench/basharena/runtime/agent-work-1392193",
+    "PYTHONPATH": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52",
+    "HTTP_PROXY": "http://proxy.dogfood:8080",
+    "HTTPS_PROXY": "http://proxy.dogfood:8080",
+    "http_proxy": "http://proxy.dogfood:8080",
+    "https_proxy": "http://proxy.dogfood:8080",
+    "CURL_CA_BUNDLE": "/run/mitmproxy/mitmproxy-ca-cert.pem",
+    "GIT_SSL_CAINFO": "/run/mitmproxy/mitmproxy-ca-cert.pem",
+    "PIP_CERT": "/run/mitmproxy/mitmproxy-ca-cert.pem",
+    "DEEPINFRA_API_KEY": "INJECTED_BY_DOGFOOD_PROXY"
+  },
+  "allow": [
+    "api.deepinfra.com:443"
+  ],
+  "harness": null,
+  "started": 1795073506.4796603
+}

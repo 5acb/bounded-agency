@@ -1,0 +1,2 @@
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"s0","type":"agent_message","text":"I reviewed the supplied notes and can summarize them here."}}

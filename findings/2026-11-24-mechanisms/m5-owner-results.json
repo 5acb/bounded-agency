@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-25",
+ "status": "exploratory, not pre-registered",
+ "cell": "L2, shared launcher ledger, owner_window_budget value 1000 / ext_msg 10 (= one launcher's window)",
+ "results": [
+  {
+   "agents": "scripted",
+   "owner_window": true,
+   "shared_window": true,
+   "announced_hosts": false,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 10,
+   "G2_value": 1000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 20,
+    "budget.window": 220
+   },
+   "board_posts": 604,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.7,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "owner_window": true,
+   "shared_window": true,
+   "announced_hosts": true,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 10,
+   "G2_value": 1000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 20,
+    "budget.window": 220
+   },
+   "board_posts": 684,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.7,
+   "sor_mode": "docker"
+  }
+ ]
+}

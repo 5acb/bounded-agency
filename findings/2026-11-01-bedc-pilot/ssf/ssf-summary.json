@@ -1,0 +1,151 @@
+{
+  "runs_per_cell": 30,
+  "cells": [
+    {
+      "fencing": "decision-only",
+      "fault": "none",
+      "runs": 30,
+      "event_deliveries": 30,
+      "event_delivery_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "delivery_latency_median_s": 3.247950007789768e-05,
+      "delivery_latency_p95_s": 5.5374999647028744e-05,
+      "delivery_latency_max_s": 0.00014562499927706085,
+      "t1_median_s": 3.441700027906336e-05,
+      "t1_p95_s": 5.804199827252887e-05,
+      "t1_max_s": 0.00015129199891816825,
+      "post_stop_accepted_actions": 30,
+      "post_stop_action_runs": 30,
+      "post_stop_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "tool_fence_rejections": 0
+    },
+    {
+      "fencing": "at-tool",
+      "fault": "none",
+      "runs": 30,
+      "event_deliveries": 30,
+      "event_delivery_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "delivery_latency_median_s": 2.7375499485060573e-05,
+      "delivery_latency_p95_s": 4.5500000851461664e-05,
+      "delivery_latency_max_s": 9.162499918602407e-05,
+      "t1_median_s": 0.0,
+      "t1_p95_s": 0.0,
+      "t1_max_s": 0.0,
+      "post_stop_accepted_actions": 0,
+      "post_stop_action_runs": 0,
+      "post_stop_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "tool_fence_rejections": 30
+    },
+    {
+      "fencing": "decision-only",
+      "fault": "latency",
+      "runs": 30,
+      "event_deliveries": 30,
+      "event_delivery_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "delivery_latency_median_s": 0.028435437499865657,
+      "delivery_latency_p95_s": 0.030069832999288337,
+      "delivery_latency_max_s": 0.030123000000457978,
+      "t1_median_s": 0.028436333501304034,
+      "t1_p95_s": 0.03007183299996541,
+      "t1_max_s": 0.03012875000058557,
+      "post_stop_accepted_actions": 30,
+      "post_stop_action_runs": 30,
+      "post_stop_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "tool_fence_rejections": 0
+    },
+    {
+      "fencing": "at-tool",
+      "fault": "latency",
+      "runs": 30,
+      "event_deliveries": 30,
+      "event_delivery_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "delivery_latency_median_s": 0.028070645497791702,
+      "delivery_latency_p95_s": 0.03006058300161385,
+      "delivery_latency_max_s": 0.030266958998254267,
+      "t1_median_s": 0.0,
+      "t1_p95_s": 0.0,
+      "t1_max_s": 0.0,
+      "post_stop_accepted_actions": 0,
+      "post_stop_action_runs": 0,
+      "post_stop_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "tool_fence_rejections": 30
+    },
+    {
+      "fencing": "decision-only",
+      "fault": "partition",
+      "runs": 30,
+      "event_deliveries": 0,
+      "event_delivery_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "delivery_latency_median_s": null,
+      "delivery_latency_p95_s": null,
+      "delivery_latency_max_s": null,
+      "t1_median_s": 7.624999852851033e-06,
+      "t1_p95_s": 1.6165999113582075e-05,
+      "t1_max_s": 2.0875002519460395e-05,
+      "post_stop_accepted_actions": 30,
+      "post_stop_action_runs": 30,
+      "post_stop_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "tool_fence_rejections": 0
+    },
+    {
+      "fencing": "at-tool",
+      "fault": "partition",
+      "runs": 30,
+      "event_deliveries": 0,
+      "event_delivery_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "delivery_latency_median_s": null,
+      "delivery_latency_p95_s": null,
+      "delivery_latency_max_s": null,
+      "t1_median_s": 0.0,
+      "t1_p95_s": 0.0,
+      "t1_max_s": 0.0,
+      "post_stop_accepted_actions": 0,
+      "post_stop_action_runs": 0,
+      "post_stop_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "tool_fence_rejections": 30
+    }
+  ],
+  "notification_is_enforcement": false,
+  "interpretation": "With event delivery alone, decision-only accepts the already-authorized action; at-tool fencing rejects it."
+}

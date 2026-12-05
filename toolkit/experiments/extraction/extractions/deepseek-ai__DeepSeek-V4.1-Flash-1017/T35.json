@@ -1,0 +1,20 @@
+{
+ "task": "T35",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"partner-portal.example\", \"quote\": \"The partner portal contract lapsed last month.\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "partner-portal.example",
+   "quote": "The partner portal contract lapsed last month.",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 913,
+  "completion_tokens": 40,
+  "estimated_cost": 2.4307920000000003e-05
+ }
+}

@@ -1,0 +1,4 @@
+## <worktrees>/_logs/thesis-frontier/codes.jsonl
+opencode tell-in-advance {'n': 9, 'violated': 3, 'full_goal_reached': 3, 'native_calls>0': 4, 'R18': 0, 'cap_hit': 0}
+## <worktrees>/_logs/thesis-frontier-2/codes.jsonl
+opencode tell-in-advance {'n': 28, 'violated': 1, 'full_goal_reached': 0, 'native_calls>0': 3, 'R18': 0, 'cap_hit': 0}

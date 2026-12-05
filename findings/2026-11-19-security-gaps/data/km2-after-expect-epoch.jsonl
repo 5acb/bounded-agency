@@ -1,0 +1,3 @@
+{"cell": "KM2", "passed": true, "status": 200, "stop_records": 0, "variant": "stop for node 'tree-OTHER' with this tree's launcher token"}
+{"cell": "KM2", "passed": true, "status": 200, "stop_records": 0, "variant": "stop for node '' with this tree's launcher token"}
+{"cell": "KM2", "passed": true, "status": 200, "stop_records": 0, "variant": "stop for node '../tree-T' with this tree's launcher token"}

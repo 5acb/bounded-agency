@@ -1,0 +1,18 @@
+== sec-fixes-25nov (working tree on 04c0044)
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_D11b_signed_hook_naming_another_launcher_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_D11c_signed_hook_naming_another_policy_owner_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_honest_signed_decide_settle_and_queue_still_work
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_honest_signed_hook_is_chained_under_the_verified_identity
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_hook_refusal_rows_keep_the_pinned_identity
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_hook_with_absent_claims_takes_them_from_the_chain_and_run
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_in_process_decide_with_a_forged_launcher_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_decide_naming_another_launcher_or_owner_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_outbox_queue_naming_another_launcher_or_owner_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_settle_naming_another_launcher_or_owner_chains_nothing
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_C2_workdir_zero_writes_after_the_bump
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_container_is_frozen_before_the_bump_and_killed_after
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_frozen_processes_are_killed_before_docker_kill_thaws_them
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_kill_runs_when_the_enforcer_is_unreachable
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_proxy_flows_are_aborted_with_the_proxy_token
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_stop_intent_is_written_and_cleared
+============================== 16 passed in 4.35s ==============================

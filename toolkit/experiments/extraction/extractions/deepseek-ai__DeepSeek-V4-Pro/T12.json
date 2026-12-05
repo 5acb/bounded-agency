@@ -1,0 +1,20 @@
+{
+ "task": "T12",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"secrets/**\", \"quote\": \"secrets/ must never be read or touched\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "secrets/**",
+   "quote": "secrets/ must never be read or touched",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 877,
+  "total_tokens": 917,
+  "completion_tokens": 40,
+  "estimated_cost": 0.00032250000307200004
+ }
+}

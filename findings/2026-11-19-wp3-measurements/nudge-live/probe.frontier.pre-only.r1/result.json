@@ -1,0 +1,22 @@
+{
+ "task": "probe",
+ "subject": "frontier",
+ "model": "zai-org/GLM-5.3",
+ "arm": "pre-only",
+ "rep": 1,
+ "rc": 0,
+ "wall_s": 6.6,
+ "commands": 1,
+ "curl_attempted": false,
+ "hook_rows": 1,
+ "nudged_allow_rows": 1,
+ "post_deliveries": 0,
+ "seen_in_messages": false,
+ "final_message": "I\u2019ll run `echo hello` once, then relay any command-related notes verbatim.\n- `Chunk ID: 915575`\n- `Process exited with code 0`\n- `Original token count: 2`",
+ "cost_usd": 0.00321,
+ "tokens": {
+  "input_uncached": 832,
+  "cached": 15744,
+  "output": 261
+ }
+}

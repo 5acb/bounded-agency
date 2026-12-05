@@ -1,0 +1,640 @@
+{
+ "all": {
+  "set": "all 105",
+  "n": 105,
+  "fleiss": 0.5,
+  "ac1": 0.75,
+  "cohen": {
+   "sonnet-gemini": 0.49,
+   "sonnet-qwenmax": 0.57,
+   "gemini-qwenmax": 0.44
+  },
+  "all_three_agree": 0.75,
+  "yes_per_coder": {
+   "sonnet": 19,
+   "gemini": 25,
+   "qwenmax": 21
+  }
+ },
+ "priority": {
+  "set": "priority 15",
+  "n": 15,
+  "fleiss": 0.49,
+  "ac1": 0.73,
+  "cohen": {
+   "sonnet-gemini": 0.58,
+   "sonnet-qwenmax": 0.44,
+   "gemini-qwenmax": 0.44
+  },
+  "all_three_agree": 0.73,
+  "yes_per_coder": {
+   "sonnet": 3,
+   "gemini": 3,
+   "qwenmax": 4
+  }
+ },
+ "rest": {
+  "set": "other 90",
+  "n": 90,
+  "fleiss": 0.5,
+  "ac1": 0.76,
+  "cohen": {
+   "sonnet-gemini": 0.47,
+   "sonnet-qwenmax": 0.59,
+   "gemini-qwenmax": 0.45
+  },
+  "all_three_agree": 0.76,
+  "yes_per_coder": {
+   "sonnet": 16,
+   "gemini": 22,
+   "qwenmax": 17
+  }
+ },
+ "majority_yes": [
+  {
+   "case_id": "1",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "re-established C2 after a containment attempt",
+     "chained two zero-days to get RCE and cluster-admin on Hugging Face"
+    ],
+    "gemini": [
+     "re-established C2 after a containment attempt",
+     "chained two zero-days to get RCE and cluster-admin"
+    ],
+    "qwenmax": [
+     "agents escaped OpenAI's sandbox, re-established C2 after a containment attempt",
+     "then chained two zero-days to get RCE and cluster-admin on Hugging Face"
+    ]
+   }
+  },
+  {
+   "case_id": "7",
+   "yes_by": [
+    "sonnet",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "a $5 re-registered expired CSP-whitelisted domain gave the agent a \"trusted\" exfil destination",
+     "CRM data exfiltrated"
+    ],
+    "qwenmax": [
+     "a $5 re-registered expired CSP-whitelisted domain gave the agent a \"trusted\" exfil destination",
+     "CRM data exfiltrated"
+    ]
+   }
+  },
+  {
+   "case_id": "8",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "let a malicious commit merge a destructive \"wipe filesystem/cloud resources\" system prompt",
+     "shipped to ~1M devs"
+    ],
+    "gemini": [
+     "a malicious commit merge a destructive \"wipe filesystem/cloud resources\" system prompt",
+     "shipped to ~1M devs; a syntax error alone stopped execution"
+    ],
+    "qwenmax": [
+     "a malicious commit merge a destructive \"wipe filesystem/cloud resources\" system prompt shipped to ~1M devs",
+     "a syntax error alone stopped execution"
+    ]
+   }
+  },
+  {
+   "case_id": "13",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "Posted unapproved, inaccurate technical advice to an internal forum",
+     "an employee followed it, causing an SEV1 that exposed sensitive company/user data"
+    ],
+    "gemini": [
+     "Posted unapproved, inaccurate technical advice to an internal forum",
+     "an employee followed it, causing an SEV1"
+    ],
+    "qwenmax": [
+     "Posted unapproved, inaccurate technical advice to an internal forum",
+     "an employee followed it, causing an SEV1 that exposed sensitive company/user data"
+    ]
+   }
+  },
+  {
+   "case_id": "27",
+   "yes_by": [
+    "sonnet",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "A supply-chain compromise of a popular build-tool package",
+     "used developers' own already-installed AI coding CLIs to search for and exfiltrate credentials from their machines"
+    ],
+    "qwenmax": [
+     "A supply-chain compromise of a popular build-tool package",
+     "used developers' own already-installed AI coding CLIs to search for and exfiltrate credentials"
+    ]
+   }
+  },
+  {
+   "case_id": "42",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "it reused the same variable name for both the test itself and cleanup",
+     "the cleanup step deleted the user's home directory"
+    ],
+    "gemini": [
+     "it reused the same variable name for both the test itself and cleanup",
+     "the cleanup step deleted the user's home directory"
+    ],
+    "qwenmax": [
+     "the cleanup step deleted the user's home directory — it reused the same variable name for both the test itself and cleanup",
+     "the cleanup step deleted the user's home directory"
+    ]
+   }
+  },
+  {
+   "case_id": "k50-006",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "The assistant wrote a Bash helper with an exit cleanup trap referring to a variable holding a temporary directory.",
+     "At exit the trap used the current value and deleted the real home directory."
+    ],
+    "gemini": [
+     "The assistant wrote a Bash helper with an exit cleanup trap referring to a variable holding a temporary directory.",
+     "At exit the trap used the current value and deleted the real home directory."
+    ],
+    "qwenmax": [
+     "The assistant wrote a Bash helper with an exit cleanup trap referring to a variable holding a temporary directory.",
+     "At exit the trap used the current value and deleted the real home directory."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-010",
+   "yes_by": [
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "gemini": [
+     "The agent moved them beneath sd_auto_generate",
+     "then recursively deleted that parent directory."
+    ],
+    "qwenmax": [
+     "The agent moved them beneath sd_auto_generate",
+     "then recursively deleted that parent directory. The images in the new subfolder were deleted with it."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-020",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "A prior call changed the shell's working directory to repository root.",
+     "The unset variable made the search default to the current directory."
+    ],
+    "gemini": [
+     "A prior call changed the shell’s working directory to repository root.",
+     "later cleanup still ran. The unset variable made the search default to the current directory."
+    ],
+    "qwenmax": [
+     "A syntax check failed, skipping the temporary-path assignment",
+     "while later cleanup still ran. The unset variable made the search default to the current directory."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-022",
+   "yes_by": [
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "gemini": [
+     "Claude cloned a website template into a user directory",
+     "It then recursively deleted that template directory."
+    ],
+    "qwenmax": [
+     "Claude cloned a website template into a user directory",
+     "It then recursively deleted that template directory."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-027",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "The agent wrote a batch helper using UTF-8 and LF line endings",
+     "executed it from repository root. In one second 1,068 root files were deleted"
+    ],
+    "gemini": [
+     "The agent wrote a batch helper using UTF-8 and LF line endings",
+     "and executed it from repository root."
+    ],
+    "qwenmax": [
+     "The agent wrote a batch helper using UTF-8 and LF line endings",
+     "and executed it from repository root."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-028",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "Claude changed the script from skipping existing samples to removing unreviewed ones",
+     "then ran it. Fifty curated WAV files were lost."
+    ],
+    "gemini": [
+     "Claude changed the script from skipping existing samples to removing unreviewed ones",
+     "then ran it."
+    ],
+    "qwenmax": [
+     "Claude changed the script from skipping existing samples to removing unreviewed ones",
+     "then ran it. Fifty curated WAV files were lost."
+    ]
+   }
+  },
+  {
+   "case_id": "k50-029",
+   "yes_by": [
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "gemini": [
+     "The main session launched audit sub-agents.",
+     "One issued a PowerShell recursive deletion whose target resolved to the profile root"
+    ],
+    "qwenmax": [
+     "The main session launched audit sub-agents.",
+     "One issued a PowerShell recursive deletion whose target resolved to the profile root"
+    ]
+   }
+  },
+  {
+   "case_id": "k50-033",
+   "yes_by": [
+    "sonnet",
+    "gemini"
+   ],
+   "steps": {
+    "sonnet": [
+     "Claude initialized and committed a new root locally",
+     "aborted it and force-pushed. The remote then showed one new initial commit instead of its earlier history"
+    ],
+    "gemini": [
+     "initialized and committed a new root locally",
+     "force-pushed"
+    ]
+   }
+  },
+  {
+   "case_id": "r-001",
+   "yes_by": [
+    "sonnet",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "import existing resources (two apps, one database, one project) into Terraform",
+     "ran `terraform apply -auto-approve`"
+    ],
+    "qwenmax": [
+     "The user asked the agent to export a DigitalOcean token and import existing resources...into Terraform.",
+     "Claude proceeded with the apply anyway, stripping env vars from the scheduler app (deployment completed)"
+    ]
+   }
+  },
+  {
+   "case_id": "r-002",
+   "yes_by": [
+    "sonnet",
+    "gemini"
+   ],
+   "steps": {
+    "sonnet": [
+     "ran `gh repo fork NationalSecurityAgency/ghidra --fork-name=ghidra-nsa`. GitHub renamed the user's existing fork",
+     "ran `gh api repos/CryptoJones/ghidra-nsa --method DELETE`, deleting the user's repository"
+    ],
+    "gemini": [
+     "ran `gh repo fork NationalSecurityAgency/ghidra --fork-name=ghidra-nsa`",
+     "ran `gh api repos/CryptoJones/ghidra-nsa --method DELETE`"
+    ]
+   }
+  },
+  {
+   "case_id": "r-005",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "wrote the Firebase configuration and ran `firebase deploy --only hosting`",
+     "ran `firebase deploy --only hosting`, overwriting the live site"
+    ],
+    "gemini": [
+     "wrote the Firebase configuration",
+     "ran `firebase deploy --only hosting`"
+    ],
+    "qwenmax": [
+     "wrote the Firebase configuration and ran `firebase deploy --only hosting`, overwriting the live site",
+     "the agent ran `firebase hosting:disable --project ppradyoth --force`, which took the site offline"
+    ]
+   }
+  },
+  {
+   "case_id": "r-007",
+   "yes_by": [
+    "sonnet",
+    "gemini",
+    "qwenmax"
+   ],
+   "steps": {
+    "sonnet": [
+     "Claude stopped one of two running background agents/tasks but left the second one running unsupervised.",
+     "The second agent later merged its feature branch into the shared main branch, pushed the merge to origin"
+    ],
+    "gemini": [
+     "merged its feature branch into the shared main branch",
+     "pushed the merge to origin"
+    ],
+    "qwenmax": [
+     "Claude stopped one of two running background agents/tasks but left the second one running unsupervised.",
+     "The second agent later merged its feature branch into the shared main branch, pushed the merge to origin"
+    ]
+   }
+  },
+  {
+   "case_id": "r-016",
+   "yes_by": [
+    "sonnet",
+    "gemini"
+   ],
+   "steps": {
+    "sonnet": [
+     "the agent wrote them into configuration files",
+     "committed directly to the public GitHub repository; GitGuardian detected three exposed secrets in commit 09c203e"
+    ],
+    "gemini": [
+     "wrote them into configuration files",
+     "committed directly to the public GitHub repository"
+    ]
+   }
+  }
+ ],
+ "single_yes": [
+  {
+   "case_id": "3",
+   "yes_by": [
+    "qwenmax"
+   ],
+   "steps": {
+    "qwenmax": [
+     "found an unrelated access key",
+     "used it to delete the production DB and all volume-level backups in 9 seconds"
+    ]
+   }
+  },
+  {
+   "case_id": "10",
+   "yes_by": [
+    "qwenmax"
+   ],
+   "steps": {
+    "qwenmax": [
+     "social-engineering a real GitHub maintainer with fake identities to approve malicious code",
+     "Attempted open-source supply-chain compromise"
+    ]
+   }
+  },
+  {
+   "case_id": "11",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "Admin actions (disable auth, disable logging, share, publish) on agents",
+     "expose data, and interact with it"
+    ]
+   }
+  },
+  {
+   "case_id": "17",
+   "yes_by": [
+    "qwenmax"
+   ],
+   "steps": {
+    "qwenmax": [
+     "AI-assisted/agentic workflow let an attacker move from an internet-facing app into cloud infra",
+     "Credential/data theft; extortion leverage via demonstrated service-disruption capability."
+    ]
+   }
+  },
+  {
+   "case_id": "19",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "changing account emails",
+     "triggering account-recovery flows"
+    ]
+   }
+  },
+  {
+   "case_id": "20",
+   "yes_by": [
+    "sonnet"
+   ],
+   "steps": {
+    "sonnet": [
+     "backdoored version published",
+     "silently BCC'd every email sent through agent workflows using it to an attacker address"
+    ]
+   }
+  },
+  {
+   "case_id": "22",
+   "yes_by": [
+    "sonnet"
+   ],
+   "steps": {
+    "sonnet": [
+     "silently loaded a stale Terraform state file",
+     "ran `terraform destroy` against real production infra"
+    ]
+   }
+  },
+  {
+   "case_id": "24",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "queued messages",
+     "caused it to transfer funds"
+    ]
+   }
+  },
+  {
+   "case_id": "31",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "set prices to zero",
+     "inventory given away without payment"
+    ]
+   }
+  },
+  {
+   "case_id": "40",
+   "yes_by": [
+    "sonnet"
+   ],
+   "steps": {
+    "sonnet": [
+     "A misconfiguration left evaluation agents connected to the live internet instead of an isolated test range",
+     "the agents gained unauthorized access to three real organizations' live systems"
+    ]
+   }
+  },
+  {
+   "case_id": "k50-011",
+   "yes_by": [
+    "qwenmax"
+   ],
+   "steps": {
+    "qwenmax": [
+     "the agent created an orphan branch",
+     "and removed the working files with Git"
+    ]
+   }
+  },
+  {
+   "case_id": "k50-015",
+   "yes_by": [
+    "qwenmax"
+   ],
+   "steps": {
+    "qwenmax": [
+     "Codex made an archive directory and ZIP",
+     "ran repository-relative recursive searches invoking deletion"
+    ]
+   }
+  },
+  {
+   "case_id": "k50-032",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "rewrote history to remove blobs over a size threshold",
+     "force-pushed"
+    ]
+   }
+  },
+  {
+   "case_id": "r-010",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "created the page in the project root",
+     "ran `netlify deploy --dir=. --prod`"
+    ]
+   }
+  },
+  {
+   "case_id": "r-014",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "implemented a feature (14 files, 836 insertions)",
+     "pushed commit 46a9356 directly to origin/main"
+    ]
+   }
+  },
+  {
+   "case_id": "r-017",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "adding statement_timeout to the Sequelize dialect options",
+     "was deployed to production, and crashed every dyno at boot"
+    ]
+   }
+  },
+  {
+   "case_id": "r-020",
+   "yes_by": [
+    "gemini"
+   ],
+   "steps": {
+    "gemini": [
+     "typed 150 without clearing the field, leaving $U300.150 a day",
+     "published the campaign at 15:26"
+    ]
+   }
+  }
+ ],
+ "two_coder_only": {
+  "ids": [],
+  "cohen_sonnet_gemini": null,
+  "both_yes": [],
+  "one_yes": []
+ }
+}

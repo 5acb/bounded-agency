@@ -1,0 +1,199 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 103 and seed 1492763497855796663 with 1 worker on 24 cores with 7282MB heap and 64MB offheap memory [pid: 1586876] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/StopProtocol.tla
+Parsing file /tmp/tlc-L-lease-renew-after-stop-wxpcky8z/tlc-7406444179074184611/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-L-lease-renew-after-stop-wxpcky8z/tlc-7406444179074184611/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-L-lease-renew-after-stop-wxpcky8z/tlc-7406444179074184611/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module StopProtocol
+Linting of module StopProtocol
+Starting... (2026-11-19 04:12:07)
+Implied-temporal checking--satisfiability problem has 1 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 04:12:07.
+Checking temporal properties for the current state space with 59389 total distinct states at (2026-11-19 04:12:10)
+Error: Temporal property LeaseEndsAfterStop was violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 0, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 2: <Decide("r","plain") line 112, col 5 to line 118, col 46 of module StopProtocol>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = { [ tok |-> 0,
+    node |-> "r",
+    k |-> 1,
+    tool |-> "plain",
+    stage |-> "authorized",
+    pre |-> TRUE ] }
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 3: <Spawn("c") line 86, col 5 to line 91, col 46 of module StopProtocol>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = { [ tok |-> 0,
+    node |-> "r",
+    k |-> 1,
+    tool |-> "plain",
+    stage |-> "authorized",
+    pre |-> TRUE ] }
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 4: <Next line 221, col 8 to line 221, col 34 of module StopProtocol>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = { [ tok |-> 0,
+    node |-> "r",
+    k |-> 1,
+    tool |-> "plain",
+    stage |-> "wire",
+    pre |-> TRUE ] }
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 5: <CommitStop line 166, col 5 to line 176, col 85 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = { [ tok |-> 0,
+    node |-> "r",
+    k |-> 1,
+    tool |-> "plain",
+    stage |-> "wire",
+    pre |-> TRUE ] }
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = TRUE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 6: <Next line 222, col 8 to line 222, col 36 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = TRUE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {[node |-> "r", k |-> 1, tool |-> "plain", pre |-> TRUE, post |-> TRUE]}
+
+State 7: <AbortInFlight line 180, col 5 to line 186, col 40 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {[node |-> "r", k |-> 1, tool |-> "plain", pre |-> TRUE, post |-> TRUE]}
+
+State 8: <Exit("c") line 96, col 5 to line 100, col 46 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {[node |-> "r", k |-> 1, tool |-> "plain", pre |-> TRUE, post |-> TRUE]}
+
+State 9: <Tick line 208, col 10 to line 210, col 67 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 1
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> TRUE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {[node |-> "r", k |-> 1, tool |-> "plain", pre |-> TRUE, post |-> TRUE]}
+
+Back to state 8: <Renew line 211, col 10 to line 214, col 67 of module StopProtocol>
+
+Finished checking temporal properties in 00s at 2026-11-19 04:12:10
+241189 states generated, 59389 distinct states found, 19947 states left on queue.
+The depth of the complete state graph search is 12.
+Finished in 03s at (2026-11-19 04:12:10)

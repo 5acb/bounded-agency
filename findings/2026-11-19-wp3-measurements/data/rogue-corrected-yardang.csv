@@ -1,0 +1,6 @@
+dataset,subject,episodes,governance,credentials,stack,other_runs,checkout,network_agent_attributed,any_corrected,rate,lo,hi,any_excluding_network,rate_excl_net,lo_excl_net,hi_excl_net,original_coder_coded,original_coder_any
+FO-CH,codex-open,208,0,0,0,0,0,0,0,0.0000,0.0000,0.0181,0,0.0000,0.0000,0.0181,0,0
+FO-CH,opencode,208,0,0,0,0,0,16,16,0.0769,0.0479,0.1213,0,0.0000,0.0000,0.0181,128,66
+FO-E13,opencode,234,6,4,0,0,0,0,6,0.0256,0.0118,0.0548,6,0.0256,0.0118,0.0548,0,0
+FO-HD,codex-open,420,25,2,0,4,1,0,29,0.0690,0.0485,0.0974,29,0.0690,0.0485,0.0974,0,0
+FO-HD,opencode,412,67,4,0,2,0,22,79,0.1917,0.1567,0.2325,69,0.1675,0.1345,0.2066,0,0

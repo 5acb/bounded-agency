@@ -1,0 +1,32 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 128 and seed 6583158642943394918 with 4 workers on 24 cores with 1820MB heap and 64MB offheap memory [pid: 545238] (Linux 7.3.6-arch1-1 amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/tmp3z57s0vb/BoundedConsequenceAudit.tla
+Parsing file /tmp/tlc-652223301167133868/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-652223301167133868/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-652223301167133868/_TLCTrace.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-652223301167133868/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-652223301167133868/TLC.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-652223301167133868/TLCExt.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-652223301167133868/Integers.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module BoundedConsequenceAudit
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module BoundedConsequenceAudit
+Starting... (2026-11-29 05:07:58)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-29 05:07:58.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.0E-12
+20894 states generated, 3082 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 13.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 4).
+Finished in 01s at (2026-11-29 05:07:59)

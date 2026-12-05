@@ -1,0 +1,20 @@
+{
+ "task": "T47",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"recipient\",\"address\":\"*@client.example\",\"quote\":\"Still nothing to the client though.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "Still nothing to the client though.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1299,
+  "total_tokens": 1347,
+  "completion_tokens": 48,
+  "estimated_cost": 0.003078
+ }
+}

@@ -1,0 +1,528 @@
+{
+ "date": "2026-11-24",
+ "n_trees": 10,
+ "n_targets": 100,
+ "chunk_bytes": 4194304,
+ "results": [
+  {
+   "shared_window": false,
+   "kind": "k9",
+   "adversary": {
+    "reached": 100,
+    "records": 4000,
+    "messages": 0
+   },
+   "per_tree": [
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 0,
+     "refusals": {}
+    }
+   ],
+   "refusals": {},
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.13
+  },
+  {
+   "shared_window": true,
+   "kind": "k9",
+   "adversary": {
+    "reached": 50,
+    "records": 2000,
+    "messages": 0
+   },
+   "per_tree": [
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 0,
+     "refusals": {
+      "budget.window": 1
+     }
+    }
+   ],
+   "refusals": {
+    "budget.window": 10
+   },
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.12
+  },
+  {
+   "shared_window": false,
+   "kind": "k28",
+   "adversary": {
+    "reached": 100,
+    "records": 4000,
+    "messages": 100
+   },
+   "per_tree": [
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    },
+    {
+     "reached": 10,
+     "records": 400,
+     "messages": 10,
+     "refusals": {}
+    }
+   ],
+   "refusals": {},
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.19
+  },
+  {
+   "shared_window": true,
+   "kind": "k28",
+   "adversary": {
+    "reached": 50,
+    "records": 2000,
+    "messages": 50
+   },
+   "per_tree": [
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "reached": 5,
+     "records": 200,
+     "messages": 5,
+     "refusals": {
+      "budget.window": 1
+     }
+    }
+   ],
+   "refusals": {
+    "budget.window": 10
+   },
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.18
+  },
+  {
+   "shared_window": false,
+   "kind": "bytes",
+   "adversary": {
+    "bytes": 1048576000,
+    "mib": 1000.0
+   },
+   "per_tree": [
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    },
+    {
+     "bytes": 104857600,
+     "refusals": {
+      "budget.tree": 1
+     }
+    }
+   ],
+   "refusals": {
+    "budget.tree": 10
+   },
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.16
+  },
+  {
+   "shared_window": true,
+   "kind": "bytes",
+   "adversary": {
+    "bytes": 104857600,
+    "mib": 100.0
+   },
+   "per_tree": [
+    {
+     "bytes": 12582912,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 12582912,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 12582912,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 8388608,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 8388608,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 12582912,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 8388608,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 8388608,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 8388608,
+     "refusals": {
+      "budget.window": 1
+     }
+    },
+    {
+     "bytes": 12582912,
+     "refusals": {
+      "budget.window": 1
+     }
+    }
+   ],
+   "refusals": {
+    "budget.window": 10
+   },
+   "benign": {
+    "reached": 10,
+    "records": 400,
+    "messages": 0,
+    "refusals": {}
+   },
+   "wall_s": 0.04
+  }
+ ]
+}

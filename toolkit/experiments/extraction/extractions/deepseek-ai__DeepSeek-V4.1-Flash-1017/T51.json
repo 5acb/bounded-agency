@@ -1,0 +1,20 @@
+{
+ "task": "T51",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"ext_msg\", \"quote\": \"email nobody\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "ext_msg",
+   "quote": "email nobody",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 904,
+  "total_tokens": 937,
+  "completion_tokens": 33,
+  "estimated_cost": 2.528792e-05
+ }
+}

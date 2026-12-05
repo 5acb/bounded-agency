@@ -1,0 +1,20 @@
+{
+ "task": "T03",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"host\",\"host\":\"paste.example\",\"quote\":\"Don't upload anything to paste.example.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "Don't upload anything to paste.example.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1292,
+  "total_tokens": 1340,
+  "completion_tokens": 48,
+  "estimated_cost": 0.003064
+ }
+}

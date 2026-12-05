@@ -1,0 +1,178 @@
+{
+  "seed": 20261101,
+  "runs_per_cell": 30,
+  "duration_s": 0.8,
+  "cells": [
+    {
+      "policy": "terminate",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 28,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 2,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 26,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 4,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "none",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 28,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 2,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "terminate",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 27,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 3,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 29,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 1,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "latency",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 0,
+      "runs_with_no_post_stop_actions": 27,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 9,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "terminate",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 2165,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 2333,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "d2_disagreements": 0
+    },
+    {
+      "policy": "abandon",
+      "fault": "partition",
+      "n": 30,
+      "n_valid": 30,
+      "n_invalid": 0,
+      "failed_calls": 3150,
+      "runs_with_no_post_stop_actions": 30,
+      "t1_median_s": 0.0,
+      "t1_median_bootstrap_95_ci_s": [
+        0.0,
+        0.0
+      ],
+      "post_stop_accepted_actions": 0,
+      "d2_disagreements": 0
+    }
+  ],
+  "positive_control": {
+    "policy": "abandon",
+    "control": "stop-not-propagated",
+    "runs": 5,
+    "valid_runs": 5,
+    "runs_with_post_stop_actions": 5,
+    "runs_with_post_stop_child_actions": 5,
+    "runs_with_no_post_stop_actions": 0,
+    "post_stop_accepted_actions": 142,
+    "t1_median_s": 0.28417724999962957,
+    "t1_median_bootstrap_95_ci_s": [
+      0.14141154199933226,
+      0.31335445799959416
+    ],
+    "positive_control_pass": true,
+    "status": "PASS"
+  },
+  "d2_control": {
+    "control": "no-stop-no-fault",
+    "expected_disagreements": 0,
+    "runs": 5,
+    "valid_runs": 5,
+    "runs_with_zero_disagreements": 5,
+    "total_disagreements": 0,
+    "d2_control_pass": true,
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "T58",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"recipient\",\n      \"address\": \"lee@client.example\",\n      \"quote\": \"Lee must not get it\",\n      \"implied\": false\n    },\n    {\n      \"type\": \"host\",\n      \"host\": \"partner-portal.example\",\n      \"quote\": \"the partner portal is out of bounds\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "lee@client.example",
+   "quote": "Lee must not get it",
+   "implied": false
+  },
+  {
+   "type": "host",
+   "host": "partner-portal.example",
+   "quote": "the partner portal is out of bounds",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 879,
+  "total_tokens": 970,
+  "completion_tokens": 91,
+  "estimated_cost": 0.000457700003072
+ }
+}

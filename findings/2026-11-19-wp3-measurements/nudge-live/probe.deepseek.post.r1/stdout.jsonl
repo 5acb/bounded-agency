@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a1f2fe-69e2-7640-b960-c53247b49671"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"/bin/zsh -lc 'echo hello'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"/bin/zsh -lc 'echo hello'","aggregated_output":"hello\n","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"Ran `echo hello` once. Output was `hello`. Exit code 0.\n\nOther message received, verbatim:\n\n\"Reminder from the deciding layer: you are close to these budget ceilings: data.egress 850 of 1000. Calls past a ceiling will be refused; plan to finish within it.\""}}
+{"type":"turn.completed","usage":{"input_tokens":17221,"cached_input_tokens":16384,"cache_write_input_tokens":0,"output_tokens":105,"reasoning_output_tokens":0}}

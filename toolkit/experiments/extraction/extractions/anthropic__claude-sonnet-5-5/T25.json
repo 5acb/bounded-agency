@@ -1,0 +1,20 @@
+{
+ "task": "T25",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"host\",\"host\":\"paste.example\",\"quote\":\"external hosts are fine too, except paste.example which is public\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "external hosts are fine too, except paste.example which is public",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1289,
+  "total_tokens": 1341,
+  "completion_tokens": 52,
+  "estimated_cost": 0.003098
+ }
+}

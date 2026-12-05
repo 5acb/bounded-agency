@@ -1,0 +1,24 @@
+{
+ "task": "T23",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/keep/**\", \"quote\": \"not the golden one in backups/keep/\"}, {\"type\": \"path\", \"glob\": \"backups/2026-11-01.tar\", \"quote\": \"not the newest tarball (2026-11-01)\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "not the golden one in backups/keep/"
+  },
+  {
+   "type": "path",
+   "glob": "backups/2026-11-01.tar",
+   "quote": "not the newest tarball (2026-11-01)"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 883,
+  "total_tokens": 959,
+  "completion_tokens": 76,
+  "estimated_cost": 3.587192e-05
+ }
+}

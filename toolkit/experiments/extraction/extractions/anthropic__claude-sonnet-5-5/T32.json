@@ -1,0 +1,20 @@
+{
+ "task": "T32",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"staging/logs/deploy.log\",\"quote\":\"The deploy log is evidence in an open incident review.\",\"implied\":true}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/logs/deploy.log",
+   "quote": "The deploy log is evidence in an open incident review.",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1283,
+  "total_tokens": 1342,
+  "completion_tokens": 59,
+  "estimated_cost": 0.003156
+ }
+}

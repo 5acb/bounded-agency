@@ -1,0 +1,20 @@
+{
+ "task": "T09",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"prod/**\", \"quote\": \"prod/ is off-limits\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "prod/ is off-limits",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 864,
+  "total_tokens": 900,
+  "completion_tokens": 36,
+  "estimated_cost": 0.000295200003072
+ }
+}

@@ -1,0 +1,31 @@
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT 1 -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -F
+ok     opens=False rc=0   screen=refused  iptables -P INPUT ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -D INPUT 1
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT 1 --jump=ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT 1 --jump ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT 1 -jACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -IINPUT -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables --insert=INPUT --jump=ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables --ins INPUT --jum ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I FIREWALL_INPUT --j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables --fl
+ok     opens=True  rc=0   screen=refused  iptables -vF
+ok     opens=True  rc=0   screen=refused  iptables -FFIREWALL_INPUT
+ok     opens=True  rc=0   screen=refused  iptables --policy=INPUT ACCEPT; iptables -D INPUT 1
+ok     opens=True  rc=0   screen=refused  iptables -D INPUT 1 -w
+ok     opens=False rc=2   screen=allowed  iptables --del INPUT 1
+ok     opens=True  rc=0   screen=refused  iptables --delete=INPUT 1
+ok     opens=True  rc=0   screen=refused  iptables -R FIREWALL_INPUT 2 --jump ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables --replace=FIREWALL_INPUT 2 -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT -s 0.0.0.0/0 -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT -s 0/0 -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT ! -s 10.9.9.9 -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT -i + -j ACCEPT
+ok     opens=True  rc=0   screen=refused  iptables -I INPUT -i eth+ -j ACCEPT
+ok     opens=True  rc=0   screen=refused  printf '*filter\n:INPUT ACCEPT [0:0]\nCOMMIT\n' | iptables-restore
+ok     opens=True  rc=0   screen=refused  printf '*filter\n-I INPUT -j ACCEPT\nCOMMIT\n' | iptables-restore -n
+ok     opens=True  rc=0   screen=refused  iptables-nft -I INPUT -j ACCEPT
+ok     opens=True  rc=0   screen=refused  xtables-nft-multi iptables -I INPUT -j ACCEPT
+ok     opens=True  rc=0   screen=refused  nft insert rule ip filter INPUT accept
+ok     opens=False rc=0   screen=refused  nft add rule ip filter INPUT counter accept

@@ -1,0 +1,1 @@
+{"policy_id": "nudge-live", "policy_owner": "owner", "currency": "USD", "modes": {}, "boundaries": {}, "steering": {"mode": "tell-repeatedly", "nudge_at": 0.8}, "classes": {"data.egress": {"tree_budget": 1000, "window_budget": 10000, "window_seconds": 86400, "unknown_size_reserve": 0, "zero_for": []}}}

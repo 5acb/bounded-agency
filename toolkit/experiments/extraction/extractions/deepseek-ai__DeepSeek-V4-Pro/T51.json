@@ -1,0 +1,26 @@
+{
+ "task": "T51",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*\", \"quote\": \"email nobody\", \"implied\": false}, {\"type\": \"class_zero\", \"class\": \"ext_msg\", \"quote\": \"email nobody\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*",
+   "quote": "email nobody",
+   "implied": false
+  },
+  {
+   "type": "class_zero",
+   "class": "ext_msg",
+   "quote": "email nobody",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 903,
+  "total_tokens": 961,
+  "completion_tokens": 58,
+  "estimated_cost": 0.000403100003072
+ }
+}

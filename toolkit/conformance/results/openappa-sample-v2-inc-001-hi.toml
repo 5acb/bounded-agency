@@ -1,0 +1,65 @@
+[policy]
+version = 2
+
+[[policy.tool]]
+name = 'mcp/conformance/call(credential:foreign)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_data_out:present,environment:public)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_data_out:present,recipient:new)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_destroy:present,environment:prod)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_destroy:present,owner:other)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_ext_msg:present,recipient:new)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_others:present,owner:other)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_privilege:present,owner:other)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_privilege:present,owner:self)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_reach:present,owner:other)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call(cls_value:present,owner:other)'
+requires = { attention = ["blocked"] }
+delta = {}
+
+[[policy.tool]]
+name = 'mcp/conformance/call'
+delta = {}
+
+[externals]
+timeout_ms = 2000
+max_body_bytes = 65536

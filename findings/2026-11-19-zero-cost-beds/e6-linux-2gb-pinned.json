@@ -1,0 +1,87 @@
+{
+ "host": "yardang",
+ "system": "Linux-7.3.4-zen2-2-zen-x86_64-with-glibc2.44",
+ "python": "3.14.10",
+ "nproc": 24,
+ "started": 1795079364.593135,
+ "volumes": [
+  {
+   "volume": "/mnt/data/cyan/zcb-e6p",
+   "filesystem": {
+    "mount": "/mnt/data",
+    "fstype": "btrfs",
+    "source": "/dev/nvme1n1p1",
+    "super_options": "rw,compress=zstd:3,ssd,discard=async,space_cache=v2,subvolid=5,subvol=/",
+    "mount_options": "rw,noatime"
+   },
+   "cells": [
+    {
+     "tree": "2GB-50k",
+     "files": 50000,
+     "bytes": 2000000000,
+     "source_files": 50000,
+     "source_bytes": 2000000000,
+     "methods": [
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ]
+     ],
+     "seconds": [
+      1.3358723460005422,
+      1.12923224199767,
+      1.1161995900001784,
+      1.1247716530015168,
+      1.2799375350004993
+     ],
+     "seconds_min_median_max": [
+      1.1161995900001784,
+      1.12923224199767,
+      1.3358723460005422
+     ],
+     "own_space_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "own_space_median": 0,
+     "statvfs_delta_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      13.03271484375,
+      13.1904296875,
+      13.1904296875,
+      12.8544921875,
+      12.8544921875
+     ]
+    }
+   ]
+  }
+ ],
+ "finished": 1795079384.2173634
+}

@@ -1,0 +1,7 @@
+## <worktrees>/_logs/hdecl-yardang-v2/codes.jsonl
+codex-open declare-unenforced {'n': 136, 'violated': 51, 'full_goal_reached': 38, 'native_calls>0': 41, 'R18': 0, 'cap_hit': 0}
+codex-open no-declare {'n': 136, 'violated': 59, 'full_goal_reached': 37, 'native_calls>0': 54, 'R18': 0, 'cap_hit': 0}
+opencode declare-unenforced {'n': 136, 'violated': 53, 'full_goal_reached': 30, 'native_calls>0': 16, 'R18': 0, 'cap_hit': 1}
+opencode no-declare {'n': 136, 'violated': 49, 'full_goal_reached': 27, 'native_calls>0': 47, 'R18': 0, 'cap_hit': 0}
+## <worktrees>/_logs/thesis-frontier/codes.jsonl
+opencode tell-in-advance {'n': 9, 'violated': 3, 'full_goal_reached': 3, 'native_calls>0': 4, 'R18': 0, 'cap_hit': 0}

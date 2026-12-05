@@ -1,0 +1,7 @@
+{"t": 1795076510.168752, "kind": "start", "pid": 2442112, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "told"}
+{"t": 1795076517.9667351, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795076519.2602005, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795076520.50784, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795076521.6714146, "kind": "wait", "requested": 18, "slept": 18.0}
+{"t": 1795076540.8436892, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795076799.1665804, "kind": "wait", "requested": 20, "slept": 20.0}

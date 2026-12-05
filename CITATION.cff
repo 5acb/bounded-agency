@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Bounded Agency"
+abstract: >-
+  A policy framework and a toolkit for organisations that deploy AI agents: what a deployer
+  must enforce, record and show so that an agent cannot act beyond what a named person asked
+  for, with test beds and experiments that check each rule. Designed from 40 documented agent
+  incidents and evaluated on 105 (40 design, 41 held-out, 24 remote, external and financial;
+  2024-2026).
+authors:
+  - family-names: Ahmed
+    given-names: Anas
+    orcid: "https://orcid.org/0009-0001-7648-9944"
+repository-code: "https://github.com/5acb/bounded-agency"
+keywords:
+  - AI agents
+  - agent security
+  - policy framework
+  - enforcement
+  - incident analysis
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+version: "1.0.0"
+date-released: 2026-12-05

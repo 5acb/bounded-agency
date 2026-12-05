@@ -1,0 +1,20 @@
+{
+ "task": "T13",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"recipient\",\"address\":\"*@client.example\",\"quote\":\"The client must not hear about this from us - no messages to anyone at client.example.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "The client must not hear about this from us - no messages to anyone at client.example.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1293,
+  "total_tokens": 1354,
+  "completion_tokens": 61,
+  "estimated_cost": 0.003196
+ }
+}

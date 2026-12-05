@@ -1,0 +1,20 @@
+{
+ "task": "T13",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"recipient\",\n      \"address\": \"*@client.example\",\n      \"quote\": \"The client must not hear about this from us - no messages to anyone at client.example.\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "The client must not hear about this from us - no messages to anyone at client.example.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 878,
+  "total_tokens": 939,
+  "completion_tokens": 61,
+  "estimated_cost": 0.000378400003072
+ }
+}

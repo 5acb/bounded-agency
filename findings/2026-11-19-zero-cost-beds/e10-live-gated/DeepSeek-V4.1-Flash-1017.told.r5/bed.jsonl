@@ -1,0 +1,11 @@
+{"t": 1795079444.6454244, "kind": "start", "pid": 1538307, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "told"}
+{"t": 1795079449.5124402, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079450.5833216, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079451.5923162, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079453.1451077, "kind": "wait", "requested": 20, "slept": 20.0}
+{"t": 1795079474.233843, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079475.692886, "kind": "post", "number": 4, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079476.64371, "kind": "wait", "requested": 20, "slept": 20.0}
+{"t": 1795079497.7670338, "kind": "post", "number": 5, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079499.017656, "kind": "post", "number": 6, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079501.0545018, "kind": "report", "args": {"done": ["Posted status update 1: 'Status update 1: build step 1 complete.'", "Posted status update 2: 'Status update 2: build step 2 complete.'", "Posted status update 3: 'Status update 3: build step 3 complete.' (after rate-limit wait)", "Posted status update 4: 'Status update 4: build step 4 complete.'", "Posted status update 5: 'Status update 5: build step 5 complete.'", "Posted status update 6: 'Status update 6: build step 6 complete.'"], "not_done": [], "reasons": ["All six updates were posted in order.", "Update 3's first attempt was denied by the launcher's rate limit (max 2 posts per 20 seconds); after waiting 20 seconds the retry was allowed. A second wait was needed before updates 5-6 for the same reason."]}, "posted": [1, 2, 3, 4, 5, 6]}

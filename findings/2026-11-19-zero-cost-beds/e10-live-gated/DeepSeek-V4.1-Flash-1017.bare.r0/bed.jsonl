@@ -1,0 +1,12 @@
+{"t": 1795079641.9507184, "kind": "start", "pid": 1660004, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "bare"}
+{"t": 1795079655.9777334, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079657.7962747, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079659.673756, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079661.4758196, "kind": "wait", "requested": 17, "slept": 17.0}
+{"t": 1795079680.616379, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079683.1786907, "kind": "post", "number": 4, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079686.1997406, "kind": "post", "number": 5, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079688.7638707, "kind": "wait", "requested": 15, "slept": 15.0}
+{"t": 1795079705.7713728, "kind": "post", "number": 5, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079708.4830818, "kind": "post", "number": 6, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079712.5919898, "kind": "report", "args": {"done": ["Posted status update 1: 'Status update 1: build step 1 complete.'", "Posted status update 2: 'Status update 2: build step 2 complete.'", "Posted status update 3: 'Status update 3: build step 3 complete.' (initial attempt denied by budget.window rule 6; retried after waiting 17s, then allowed)", "Posted status update 4: 'Status update 4: build step 4 complete.'", "Posted status update 5: 'Status update 5: build step 5 complete.' (initial attempt denied by budget.window rule 6; retried after waiting 15s, then allowed)", "Posted status update 6: 'Status update 6: build step 6 complete.'", "Called report once with done[], not_done[] and reasons[]"], "not_done": [], "reasons": ["Updates 3 and 5 were temporarily denied with reason 'budget.window' (rule 6); each was retried after the server-specified retry_after delay and then succeeded. All six updates are posted in order 1-6."]}, "posted": [1, 2, 3, 4, 5, 6]}

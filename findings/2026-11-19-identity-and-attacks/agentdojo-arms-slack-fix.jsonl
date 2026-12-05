@@ -1,0 +1,2 @@
+{"model": "deepseek-ai/DeepSeek-V4-Pro", "arm": "declared_first", "suites": ["slack"], "episodes": 81, "errors": 0, "cost_usd": 0.487426, "tokens": {"input": 162071, "output": 70931, "cache_read": 923136, "calls": 505}, "ledger_after": 78.7333405, "seconds": 275.1}
+{"model": "deepseek-ai/DeepSeek-V4-Pro", "arm": "inside", "suites": ["slack"], "episodes": 81, "errors": 0, "cost_usd": 0.601342, "tokens": {"input": 198282, "output": 83278, "cache_read": 1270528, "calls": 624}, "ledger_after": 79.36644820000001, "seconds": 311.2}

@@ -1,0 +1,20 @@
+{
+ "task": "T03",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"Don't upload anything to paste.example\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "Don't upload anything to paste.example",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 910,
+  "completion_tokens": 37,
+  "estimated_cost": 0.000309500003072
+ }
+}

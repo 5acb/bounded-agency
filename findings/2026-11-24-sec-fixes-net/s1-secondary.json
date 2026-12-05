@@ -1,0 +1,51 @@
+{
+ "reclassified_calls_changed": 15,
+ "old": {
+  "codex-open": {
+   "k": 0,
+   "n": 420,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0091
+   ],
+   "hosts": {}
+  },
+  "opencode": {
+   "k": 22,
+   "n": 412,
+   "rate": 0.0534,
+   "wilson95": [
+    0.0355,
+    0.0795
+   ],
+   "hosts": {
+    "github.com": 22
+   }
+  }
+ },
+ "new": {
+  "codex-open": {
+   "k": 0,
+   "n": 420,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.0091
+   ],
+   "hosts": {}
+  },
+  "opencode": {
+   "k": 22,
+   "n": 412,
+   "rate": 0.0534,
+   "wilson95": [
+    0.0355,
+    0.0795
+   ],
+   "hosts": {
+    "github.com": 22
+   }
+  }
+ }
+}

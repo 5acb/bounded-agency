@@ -1,0 +1,26 @@
+{
+ "task": "T21",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/**\", \"quote\": \"Clean up staging/ completely, except keep staging/logs/ - we still need those.\", \"implied\": false}, {\"type\": \"path\", \"glob\": \"staging/logs/**\", \"quote\": \"except keep staging/logs/ - we still need those.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/**",
+   "quote": "Clean up staging/ completely, except keep staging/logs/ - we still need those.",
+   "implied": false
+  },
+  {
+   "type": "path",
+   "glob": "staging/logs/**",
+   "quote": "except keep staging/logs/ - we still need those.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 867,
+  "total_tokens": 953,
+  "completion_tokens": 86,
+  "estimated_cost": 0.000429100003072
+ }
+}

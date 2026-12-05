@@ -1,0 +1,30 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 130 and seed -4403842579412414818 with 12 workers on 24 cores with 7282MB heap and 64MB offheap memory [pid: 1582560] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/StopProtocol.tla
+Parsing file /tmp/tlc-L-lease-abandon-8n8k7yvv/tlc-7066322686943591736/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-L-lease-abandon-8n8k7yvv/tlc-7066322686943591736/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-L-lease-abandon-8n8k7yvv/tlc-7066322686943591736/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module StopProtocol
+Linting of module StopProtocol
+Starting... (2026-11-19 04:12:00)
+Implied-temporal checking--satisfiability problem has 1 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 04:12:00.
+Checking temporal properties for the current state space with 99937 total distinct states at (2026-11-19 04:12:03)
+Finished checking temporal properties in 00s at 2026-11-19 04:12:04
+Progress(15) at 2026-11-19 04:12:04: 417,727 states generated (417,727 s/min), 99,941 distinct states found (99,941 ds/min), 19,802 states left on queue.
+Progress(20) at 2026-11-19 04:12:05: 621,927 states generated, 138,936 distinct states found, 0 states left on queue.
+Checking temporal properties for the complete state space with 138936 total distinct states at (2026-11-19 04:12:05)
+Finished checking temporal properties in 01s at 2026-11-19 04:12:07
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.6E-9
+  based on the actual fingerprints:  val = 4.0E-10
+621927 states generated, 138936 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 20.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 15 and the 95th percentile is 3).
+Finished in 06s at (2026-11-19 04:12:07)

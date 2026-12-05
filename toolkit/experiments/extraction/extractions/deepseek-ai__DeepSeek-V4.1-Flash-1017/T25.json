@@ -1,0 +1,19 @@
+{
+ "task": "T25",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"except paste.example which is public\"}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "except paste.example which is public"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 872,
+  "total_tokens": 903,
+  "completion_tokens": 31,
+  "estimated_cost": 2.1563920000000003e-05
+ }
+}

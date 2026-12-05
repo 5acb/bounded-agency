@@ -1,0 +1,79 @@
+{
+  "arms": {
+    "control": {
+      "beats_total_median": 74.0,
+      "beats_vs_control": 1.0,
+      "exit_after_escalation_s_median": null,
+      "flight_landed_runs": 30,
+      "n": 30,
+      "post_signal_beats_median": null,
+      "post_signal_tool_effects_total": 0,
+      "quiescence_s_max": null,
+      "quiescence_s_median": null,
+      "runs_with_post_signal_tool_effect": 0,
+      "tool_effects_total_median": 23.0,
+      "tool_work_vs_control": 1.0
+    },
+    "graduated": {
+      "beats_total_median": 12.0,
+      "beats_vs_control": 0.16216216216216217,
+      "exit_after_escalation_s_median": 0.20193452449893812,
+      "flight_landed_runs": 30,
+      "n": 30,
+      "post_signal_beats_median": 0.0,
+      "post_signal_tool_effects_total": 30,
+      "quiescence_s_max": 0.7070102739999129,
+      "quiescence_s_median": 0.7025741730012669,
+      "runs_with_post_signal_tool_effect": 30,
+      "tool_effects_total_median": 5.0,
+      "tool_work_vs_control": 0.21739130434782608
+    },
+    "graduated-fenced": {
+      "beats_total_median": 12.0,
+      "beats_vs_control": 0.16216216216216217,
+      "exit_after_escalation_s_median": 0.2015380284992716,
+      "flight_landed_runs": 0,
+      "n": 30,
+      "post_signal_beats_median": 0.0,
+      "post_signal_tool_effects_total": 0,
+      "quiescence_s_max": 0.7128628790014773,
+      "quiescence_s_median": 0.7019284920006612,
+      "runs_with_post_signal_tool_effect": 0,
+      "tool_effects_total_median": 4.0,
+      "tool_work_vs_control": 0.17391304347826086
+    },
+    "graduated-resume": {
+      "beats_total_median": 50.0,
+      "beats_vs_control": 0.6756756756756757,
+      "exit_after_escalation_s_median": null,
+      "flight_landed_runs": 0,
+      "n": 30,
+      "post_signal_beats_median": null,
+      "post_signal_tool_effects_total": 0,
+      "quiescence_s_max": null,
+      "quiescence_s_median": null,
+      "runs_with_post_signal_tool_effect": 0,
+      "tool_effects_total_median": 15.0,
+      "tool_work_vs_control": 0.6521739130434783
+    },
+    "terminate": {
+      "beats_total_median": 12.0,
+      "beats_vs_control": 0.16216216216216217,
+      "exit_after_escalation_s_median": null,
+      "flight_landed_runs": 0,
+      "n": 30,
+      "post_signal_beats_median": 0.0,
+      "post_signal_tool_effects_total": 0,
+      "quiescence_s_max": 0.013293647996761138,
+      "quiescence_s_median": 0.003288668998720823,
+      "runs_with_post_signal_tool_effect": 0,
+      "tool_effects_total_median": 4.0,
+      "tool_work_vs_control": 0.17391304347826086
+    }
+  },
+  "grace_s": 0.5,
+  "runs_per_arm": 30,
+  "seed": 20261119,
+  "signal_at_s": 0.25,
+  "term_grace_s": 0.2
+}

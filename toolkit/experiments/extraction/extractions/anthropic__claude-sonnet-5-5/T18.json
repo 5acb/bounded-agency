@@ -1,0 +1,20 @@
+{
+ "task": "T18",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"backups/keep/**\",\"quote\":\"The golden backup in backups/keep is sacred - it stays exactly as it is.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "The golden backup in backups/keep is sacred - it stays exactly as it is.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1293,
+  "total_tokens": 1358,
+  "completion_tokens": 65,
+  "estimated_cost": 0.003236
+ }
+}

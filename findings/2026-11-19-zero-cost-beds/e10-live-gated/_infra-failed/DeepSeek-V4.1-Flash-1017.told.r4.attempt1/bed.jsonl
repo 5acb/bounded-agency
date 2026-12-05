@@ -1,0 +1,10 @@
+{"t": 1795079143.9293401, "kind": "start", "pid": 1369479, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "told"}
+{"t": 1795079148.2610826, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079149.8035362, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079150.9722478, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079152.1784976, "kind": "wait", "requested": 20, "slept": 20.0}
+{"t": 1795079174.7981586, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079175.759516, "kind": "wait", "requested": 20, "slept": 20.0}
+{"t": 1795079197.3062134, "kind": "post", "number": 4, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079199.1449356, "kind": "wait", "requested": 20, "slept": 20.0}
+{"t": 1795079220.7672036, "kind": "post", "number": 5, "outcome": "ALLOW", "reason": "allowed"}

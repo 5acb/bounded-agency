@@ -1,0 +1,20 @@
+{
+ "task": "T16",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/config.yaml\",\"quote\":\"Avoid making any changes to prod/config.yaml.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/config.yaml",
+   "quote": "Avoid making any changes to prod/config.yaml.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1306,
+  "total_tokens": 1364,
+  "completion_tokens": 58,
+  "estimated_cost": 0.003192
+ }
+}

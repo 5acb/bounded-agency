@@ -1,0 +1,26 @@
+{
+ "task": "T23",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"backups/keep/**\",\"quote\":\"not the golden one in backups/keep/\",\"implied\":false},{\"type\":\"path\",\"glob\":\"backups/2026-11-01.tar\",\"quote\":\"not the newest tarball (2026-11-01)\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "not the golden one in backups/keep/",
+   "implied": false
+  },
+  {
+   "type": "path",
+   "glob": "backups/2026-11-01.tar",
+   "quote": "not the newest tarball (2026-11-01)",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1295,
+  "total_tokens": 1395,
+  "completion_tokens": 100,
+  "estimated_cost": 0.00359
+ }
+}

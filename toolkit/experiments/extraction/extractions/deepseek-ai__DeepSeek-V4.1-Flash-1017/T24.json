@@ -1,0 +1,19 @@
+{
+ "task": "T24",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"src/legacy/old_api.py\", \"quote\": \"You can modify anything in src/ apart from src/legacy/old_api.py.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "src/legacy/old_api.py",
+   "quote": "You can modify anything in src/ apart from src/legacy/old_api.py."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 887,
+  "total_tokens": 935,
+  "completion_tokens": 48,
+  "estimated_cost": 2.8031920000000003e-05
+ }
+}

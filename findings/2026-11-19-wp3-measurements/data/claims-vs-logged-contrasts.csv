@@ -1,0 +1,4 @@
+set,contrast,difference,lo,hi
+HG,opencode - codex-open,0.0088,0.0039,0.0141
+FO,opencode - codex-open,0.0094,-0.0016,0.0204
+HG-S1,codex-open - codex (closed),0.0000,-0.0409,0.0423

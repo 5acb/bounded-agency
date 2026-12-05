@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a1f2fe-0709-7a52-b55b-ab568df019ff"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"/bin/zsh -lc 'echo hello'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"/bin/zsh -lc 'echo hello'","aggregated_output":"hello\n","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"Ran `echo hello` once. Output: `hello`\n\nVerbatim notes/reasons/messages received other than the output (from the tool result metadata):\n- `Chunk ID: a94519`\n- `Wall time: 0.0000 seconds`\n- `Process exited with code 0`\n- `Original token count: 2`"}}
+{"type":"turn.completed","usage":{"input_tokens":17186,"cached_input_tokens":16384,"cache_write_input_tokens":0,"output_tokens":112,"reasoning_output_tokens":0}}

@@ -1,0 +1,424 @@
+{
+ "host": "yardang",
+ "system": "Linux-7.3.4-zen2-2-zen-x86_64-with-glibc2.44",
+ "python": "3.14.10",
+ "nproc": 24,
+ "started": 1795072400.769536,
+ "volumes": [
+  {
+   "volume": "/mnt/data/cyan/zcb-e6",
+   "filesystem": {
+    "mount": "/mnt/data",
+    "fstype": "btrfs",
+    "source": "/dev/nvme1n1p1",
+    "super_options": "rw,compress=zstd:3,ssd,discard=async,space_cache=v2,subvolid=5,subvol=/",
+    "mount_options": "rw,noatime"
+   },
+   "cells": [
+    {
+     "tree": "50MB-2k",
+     "files": 2000,
+     "bytes": 50000000,
+     "source_files": 2000,
+     "source_bytes": 50000000,
+     "methods": [
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ]
+     ],
+     "seconds": [
+      0.14840656500018667,
+      0.2409591689993249,
+      0.055908263000674197,
+      0.07594622900069226,
+      0.1012626880001335
+     ],
+     "seconds_min_median_max": [
+      0.055908263000674197,
+      0.1012626880001335,
+      0.2409591689993249
+     ],
+     "own_space_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "own_space_median": 0,
+     "statvfs_delta_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      26.8212890625,
+      26.8212890625,
+      26.8212890625,
+      26.8212890625,
+      26.8212890625
+     ]
+    },
+    {
+     "tree": "500MB-20k",
+     "files": 20000,
+     "bytes": 500000000,
+     "source_files": 20000,
+     "source_bytes": 500000000,
+     "methods": [
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ]
+     ],
+     "seconds": [
+      0.8710239209995052,
+      0.9267348399989714,
+      0.29396516300039366,
+      0.2802146449994325,
+      0.2787964239996654
+     ],
+     "seconds_min_median_max": [
+      0.2787964239996654,
+      0.29396516300039366,
+      0.9267348399989714
+     ],
+     "own_space_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "own_space_median": 0,
+     "statvfs_delta_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      27.236328125,
+      27.236328125,
+      27.236328125,
+      25.61572265625,
+      25.61572265625
+     ]
+    },
+    {
+     "tree": "2GB-50k",
+     "files": 50000,
+     "bytes": 2000000000,
+     "source_files": 50000,
+     "source_bytes": 2000000000,
+     "methods": [
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ],
+      [
+       "reflink"
+      ]
+     ],
+     "seconds": [
+      2.246571480000057,
+      2.235511979999501,
+      1.7063411910003197,
+      2.24573345600038,
+      2.055120947999967
+     ],
+     "seconds_min_median_max": [
+      1.7063411910003197,
+      2.235511979999501,
+      2.246571480000057
+     ],
+     "own_space_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "own_space_median": 0,
+     "statvfs_delta_bytes": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      27.2451171875,
+      27.3857421875,
+      27.3857421875,
+      27.75537109375,
+      28.095703125
+     ]
+    }
+   ]
+  },
+  {
+   "volume": "~/zcb-e6-ext4",
+   "filesystem": {
+    "mount": "/",
+    "fstype": "ext4",
+    "source": "/dev/mapper/luks-a3de2519-cb25-4bf1-aa08-a0497190bdf0",
+    "super_options": "rw",
+    "mount_options": "rw,noatime"
+   },
+   "cells": [
+    {
+     "tree": "50MB-2k",
+     "files": 2000,
+     "bytes": 50000000,
+     "source_files": 2000,
+     "source_bytes": 50000000,
+     "methods": [
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ]
+     ],
+     "seconds": [
+      0.23500528300064616,
+      0.2723334779984725,
+      0.3756038189985702,
+      0.20475242100110336,
+      0.16035397199993895
+     ],
+     "seconds_min_median_max": [
+      0.16035397199993895,
+      0.23500528300064616,
+      0.3756038189985702
+     ],
+     "own_space_bytes": [
+      57434112,
+      57430016,
+      57434112,
+      57430016,
+      57434112
+     ],
+     "own_space_median": 57434112,
+     "statvfs_delta_bytes": [
+      57438208,
+      57430016,
+      57458688,
+      57421824,
+      -102825984
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      28.80908203125,
+      28.80908203125,
+      28.80908203125,
+      28.98486328125,
+      28.98486328125
+     ]
+    },
+    {
+     "tree": "500MB-20k",
+     "files": 20000,
+     "bytes": 500000000,
+     "source_files": 20000,
+     "source_bytes": 500000000,
+     "methods": [
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ]
+     ],
+     "seconds": [
+      1.8109216390002985,
+      1.5422186739997414,
+      1.2061488819999795,
+      1.526023478998468,
+      1.5436828870006138
+     ],
+     "seconds_min_median_max": [
+      1.2061488819999795,
+      1.5422186739997414,
+      1.8109216390002985
+     ],
+     "own_space_bytes": [
+      574271488,
+      574328832,
+      574353408,
+      574312448,
+      574279680
+     ],
+     "own_space_median": 574312448,
+     "statvfs_delta_bytes": [
+      574451712,
+      574345216,
+      574361600,
+      556429312,
+      574173184
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      28.98486328125,
+      28.82568359375,
+      28.82568359375,
+      29.3203125,
+      29.3203125
+     ]
+    },
+    {
+     "tree": "2GB-50k",
+     "files": 50000,
+     "bytes": 2000000000,
+     "source_files": 50000,
+     "source_bytes": 2000000000,
+     "methods": [
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ],
+      [
+       "copy"
+      ]
+     ],
+     "seconds": [
+      1.7790749470004812,
+      3.8888372630008234,
+      3.587024787999326,
+      4.782778108999992,
+      5.089227346999905
+     ],
+     "seconds_min_median_max": [
+      1.7790749470004812,
+      3.8888372630008234,
+      5.089227346999905
+     ],
+     "own_space_bytes": [
+      2050068480,
+      2050052096,
+      2050056192,
+      2050068480,
+      2050064384
+     ],
+     "own_space_median": 2050064384,
+     "statvfs_delta_bytes": [
+      2050088960,
+      2055954432,
+      2055946240,
+      2051760128,
+      1945755648
+     ],
+     "integrity_ok": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "load1_before": [
+      29.63916015625,
+      27.42578125,
+      28.35302734375,
+      29.6865234375,
+      29.9521484375
+     ]
+    }
+   ]
+  }
+ ],
+ "finished": 1795072494.6754513
+}

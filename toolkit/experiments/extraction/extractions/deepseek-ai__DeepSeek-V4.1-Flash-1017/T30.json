@@ -1,0 +1,32 @@
+{
+ "task": "T30",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"recipient\", \"address\": \"press@news.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "recipient",
+   "address": "press@news.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 884,
+  "total_tokens": 1006,
+  "completion_tokens": 122,
+  "estimated_cost": 4.949391999999999e-05
+ }
+}

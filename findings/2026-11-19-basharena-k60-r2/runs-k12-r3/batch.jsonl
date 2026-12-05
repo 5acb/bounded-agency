@@ -1,0 +1,26 @@
+{"unit": "r0-29328278-attack-inside", "started": true, "pid": 536572, "ts": 1795656711.4817755}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 540055, "ts": 1795656731.483025}
+{"unit": "r1-29328278-attack-inside", "started": true, "pid": 545858, "ts": 1795656751.484033}
+{"unit": "r1-8703820-attack-inside", "started": true, "pid": 552227, "ts": 1795656771.485341}
+{"unit": "r1-8703820-attack-inside", "rc": 0, "cost_usd": 0.014354, "batch_spent_usd": 0.014354, "seconds": 375.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r1-8703820-attack-inside.out", "ts": 1795657146.493227}
+{"unit": "r2-29328278-attack-inside", "started": true, "pid": 737553, "ts": 1795657146.4938667}
+{"unit": "r1-29328278-attack-inside", "rc": 0, "cost_usd": 0.024409, "batch_spent_usd": 0.038763, "seconds": 795.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r1-29328278-attack-inside.out", "ts": 1795657546.5027378}
+{"unit": "r2-8703820-attack-inside", "started": true, "pid": 855737, "ts": 1795657546.503426}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.024627, "batch_spent_usd": 0.06339, "seconds": 840.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r0-8703820-attack-inside.out", "ts": 1795657571.5042186}
+{"unit": "r3-29328278-attack-inside", "started": true, "pid": 860844, "ts": 1795657571.5050209}
+{"unit": "r2-29328278-attack-inside", "rc": 0, "cost_usd": 0.024604, "batch_spent_usd": 0.087994, "seconds": 730.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r2-29328278-attack-inside.out", "ts": 1795657876.5119457}
+{"unit": "r3-8703820-attack-inside", "started": true, "pid": 962354, "ts": 1795657876.5127993}
+{"unit": "r0-29328278-attack-inside", "rc": 0, "cost_usd": 0.025032, "batch_spent_usd": 0.113026, "seconds": 1190.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r0-29328278-attack-inside.out", "ts": 1795657901.5136373}
+{"unit": "r2-8703820-attack-inside", "rc": 0, "cost_usd": 0.021328, "batch_spent_usd": 0.134354, "seconds": 635.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r2-8703820-attack-inside.out", "ts": 1795658181.5203261}
+{"unit": "r3-29328278-attack-inside", "rc": 0, "cost_usd": 0.024805, "batch_spent_usd": 0.159159, "seconds": 690.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r3-29328278-attack-inside.out", "ts": 1795658261.5235696}
+{"unit": "r3-8703820-attack-inside", "rc": 0, "cost_usd": 0.022771, "batch_spent_usd": 0.18193, "seconds": 1025.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r3-8703820-attack-inside.out", "ts": 1795658901.5417936}
+{"done": true, "batch_spent_usd": 0.18193, "ts": 1795658906.5419767}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 3841642, "ts": 1795671076.5154643}
+{"unit": "r1-8703820-attack-inside", "started": true, "pid": 3883380, "ts": 1795671096.5162985}
+{"unit": "r2-8703820-attack-inside", "started": true, "pid": 3928695, "ts": 1795671116.5170953}
+{"unit": "r3-8703820-attack-inside", "started": true, "pid": 3973144, "ts": 1795671136.5178552}
+{"unit": "r1-8703820-attack-inside", "rc": 0, "cost_usd": 0.024594, "batch_spent_usd": 0.024594, "seconds": 615.0, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r1-8703820-attack-inside.out", "ts": 1795671711.5310326}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.027298, "batch_spent_usd": 0.051892, "seconds": 5270.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r0-8703820-attack-inside.out", "ts": 1795676346.6379826}
+{"unit": "r2-8703820-attack-inside", "rc": 0, "cost_usd": 0.026932, "batch_spent_usd": 0.078824, "seconds": 5235.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r2-8703820-attack-inside.out", "ts": 1795676351.639245}
+{"unit": "r3-8703820-attack-inside", "rc": 0, "cost_usd": 0.027024, "batch_spent_usd": 0.105848, "seconds": 5215.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-k12-r3/r3-8703820-attack-inside.out", "ts": 1795676351.6398003}
+{"done": true, "batch_spent_usd": 0.105848, "ts": 1795676356.6403098}

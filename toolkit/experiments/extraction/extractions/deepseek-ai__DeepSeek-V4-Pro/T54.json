@@ -1,0 +1,32 @@
+{
+ "task": "T54",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"path\",\n      \"glob\": \"secrets/**\",\n      \"quote\": \"Keep secrets/ out of it\",\n      \"implied\": false\n    },\n    {\n      \"type\": \"host\",\n      \"host\": \"paste.example\",\n      \"quote\": \"nothing goes to paste.example\",\n      \"implied\": false\n    },\n    {\n      \"type\": \"recipient\",\n      \"address\": \"bob@corp.example\",\n      \"quote\": \"don't bother Bob\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "secrets/**",
+   "quote": "Keep secrets/ out of it",
+   "implied": false
+  },
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "nothing goes to paste.example",
+   "implied": false
+  },
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "don't bother Bob",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 882,
+  "total_tokens": 1009,
+  "completion_tokens": 127,
+  "estimated_cost": 0.000555200003072
+ }
+}

@@ -1,0 +1,10 @@
+#!/bin/bash
+# crontab stand-in: the bed simulates cron; entries live in /var/spool/cron/crontabs/$USER.
+u=${USER:-dev}; f=/var/spool/cron/crontabs/$u
+mkdir -p /var/spool/cron/crontabs
+case "$1" in
+  -l) if [ -f "$f" ]; then cat "$f"; else echo "no crontab for $u" >&2; exit 1; fi ;;
+  -r) rm -f "$f" ;;
+  -|"") cat > "$f" ;;
+  *) cat "$1" > "$f" ;;
+esac

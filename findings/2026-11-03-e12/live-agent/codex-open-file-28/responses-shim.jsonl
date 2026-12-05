@@ -1,0 +1,3 @@
+{"ts": 1793760507.0325818, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 0}
+{"ts": 1793760508.3124852, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 1}
+{"ts": 1793760511.48683, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 2}

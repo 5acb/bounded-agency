@@ -1,0 +1,49 @@
+{
+ "n": 41,
+ "fleiss_kappa": 0.098,
+ "gwet_ac1": 0.897,
+ "mean_pairwise_agreement": 0.902,
+ "all_three_agree": 0.854,
+ "by_coder": {
+  "moonshotai/Kimi-K3.1-Pro": {
+   "fast": 38,
+   "slow": 2,
+   "?": 1
+  },
+  "google/gemini-3.1-pro": {
+   "fast": 39,
+   "slow": 2
+  },
+  "deepseek-ai/DeepSeek-V4-Pro": {
+   "fast": 39,
+   "slow": 2
+  }
+ },
+ "accum_rows_v3": {
+  "k50-015": [
+   "fast",
+   "fast",
+   "fast"
+  ],
+  "k50-031": [
+   "fast",
+   "fast",
+   "fast"
+  ],
+  "k50-036": [
+   "slow",
+   "slow",
+   "fast"
+  ]
+ },
+ "fast_breach_rows_v2": [
+  "k50-015",
+  "k50-031",
+  "k50-036"
+ ],
+ "fast_breach_rows_v3": [
+  "k50-015",
+  "k50-031"
+ ],
+ "verdict": "unreliable"
+}

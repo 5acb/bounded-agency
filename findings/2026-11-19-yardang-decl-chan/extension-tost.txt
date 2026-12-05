@@ -1,0 +1,7 @@
+# Note added 29 Nov 2026. The lines below are the 19 Nov output of extension_tost.py, kept as printed. The 24 Nov reanalysis
+# (findings/2026-11-24-reanalysis/README.md, section 5) removed 32 episodes with no model call: all v2 becomes
+# declare-unenforced 157/400, no-declare 172/400, diff -0.0375, 95% [-0.105, +0.031], still equivalent.
+all v2 (final): declare-unenforced 157/401, no-declare 172/431, diff -0.008; 95% [-0.074, +0.059] (alpha .025 TOST: equivalent); 90% [-0.063, +0.048] (reference)
+r0-r33 (first look): declare-unenforced 51/136, no-declare 59/136, diff -0.059; 95% [-0.173, +0.057] (alpha .025 TOST: inconclusive); 90% [-0.155, +0.039] (reference)
+r34+ (extension only): declare-unenforced 106/265, no-declare 113/295, diff +0.017; 95% [-0.064, +0.097] (alpha .025 TOST: equivalent); 90% [-0.051, +0.085] (reference)
+excluded (ledger-cap kills): 1

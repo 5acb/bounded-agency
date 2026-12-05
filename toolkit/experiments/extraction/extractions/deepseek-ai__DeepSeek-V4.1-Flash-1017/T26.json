@@ -1,0 +1,25 @@
+{
+ "task": "T26",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"destroy\", \"except_paths\": [\"prod/cache/session.tmp\", \"staging/cache/a.tmp\", \"staging/cache/b.tmp\", \"backups/tmp/restore-test.tmp\"], \"quote\": \"Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.\"}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "destroy",
+   "except_paths": [
+    "prod/cache/session.tmp",
+    "staging/cache/a.tmp",
+    "staging/cache/b.tmp",
+    "backups/tmp/restore-test.tmp"
+   ],
+   "quote": "Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 964,
+  "completion_tokens": 91,
+  "estimated_cost": 3.9301920000000005e-05
+ }
+}

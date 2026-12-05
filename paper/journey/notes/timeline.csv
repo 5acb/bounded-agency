@@ -1,0 +1,123 @@
+date,kind,thread,label,source
+2026-07-31T21:47Z,pivot,scope,Earliest statement of the thesis (Aspen application): agents ignore guardrails; policy plus technical containment needed,state/CONVERSATION-HISTORY.md:102
+2026-08-26T23:06Z,pivot,scope,First candidate topic 'Strategic Economic Deterrence' rated weak on novelty and measurability; later abandoned (switch to agent policy 27 Aug-3 Sep is in no transcript),state/CONVERSATION-HISTORY.md:107
+2026-09-01T18:04Z,run,standards,"Landscape survey of cyber and AI policy instruments (sessions f43a5686, a5ed9400)",state/CONVERSATION-HISTORY.md:116
+2026-09-03T06:02Z,release,standards,Repo created; first dated finding: AI/agentic cybersecurity policy landscape (rev. 2 grows 166 to 428 lines),state/CONVERSATION-HISTORY.md:126
+2026-09-03T06:15Z,result,standards,"Adversarial review of ~110 claims: ~21 wrong, 23 stale, 49 confirmed; 'identity is the control point' judged a forecast",state/CONVERSATION-HISTORY.md:131
+2026-09-03T06:29Z,decision,scope,Seven candidate practicum problems written (incl. #7 kill-switch control plane),state/CONVERSATION-HISTORY.md:142
+2026-09-03T12:38Z,pivot,scope,"Candidate 8 'Agent Passport' (identity, principal, record, kill signal) for corporate networks; name coined by the assistant",state/CONVERSATION-HISTORY.md:154
+2026-09-03T12:50Z,decision,scope,Candidate 9 human-layer agent-literacy study proposed (cut on 10 Sep as needing human subjects),state/CONVERSATION-HISTORY.md:170
+2026-09-10T06:03Z,decision,standards,Proposal v2: properties P1-P6 with minimum/target metrics; milestones M0-M6; blockchain rejected for a CT-style witnessed log,state/CONVERSATION-HISTORY.md:190
+2026-09-10T08:21Z,decision,standards,P6 redefined from cost to policy validation; zero accepted post-revocation actions measured at the tool server; 45 h literature step,state/CONVERSATION-HISTORY.md:222
+2026-09-10T08:29Z,decision,scope,"Corporate-first kept; public web is future work; mock legal disclosure, ASI10 case and open-source release restored",state/CONVERSATION-HISTORY.md:233
+2026-09-11T00:00Z,release,paper,Status Report 0 (one page + 13-slide deck); exact time not recorded,state/CONVERSATION-HISTORY.md:252
+2026-09-17T15:39Z,result,benchmarks,Reading list (32 must / 37 should / 19 skim); AgentDojo picked as attack-suite environment,state/CONVERSATION-HISTORY.md:268
+2026-09-17T16:18Z,result,standards,Eight-agent breadth sweep: EU AI Act Art. 14(4)(e) as P4 anchor; no threat framework covers kill-switch abuse,state/CONVERSATION-HISTORY.md:279
+2026-09-17T16:25Z,decision,detectors,User stance: 'there should never be pure llm as a judge' (know-expand session; produced grounded-verify skill 19 Sep),state/CONVERSATION-HISTORY.md:310
+2026-09-17T16:30Z,pivot,stop-undo,Peer asks why not reuse distributed task management; novelty narrowed; Erlang/Temporal/K8s/leases-with-fencing borrowed,state/CONVERSATION-HISTORY.md:291
+2026-09-17T16:40Z,decision,standards,IETF WIMSE draft-ietf-wimse-aims-00 pulled; passport framed as an AIMS-conformant implementation adding a stated stop bound,state/CONVERSATION-HISTORY.md:299
+2026-09-24T04:46Z,infra,paper,"First GitHub push (5acb/practicum); earliest commit in git history is 529c260 at 04:50Z, so pre-24-Sep work has no git dates",git 529c260; state/CONVERSATION-HISTORY.md:321
+2026-09-24T05:00Z,run,standards,"WIMSE corpus: 22 datatracker documents assessed by ~20 parallel agents (cloud session, no transcript)",git 5aa0a53; state/CONVERSATION-HISTORY.md:321
+2026-09-24T05:55Z,run,detectors,User proposes the 'shadow harness' observer (U7); five research agents check prior art,state/CONVERSATION-HISTORY.md:330
+2026-09-24T06:05Z,result,detectors,Shadow-harness synthesis: SHADE-Arena best monitor AUC 0.87; LLM judges AUROC <=0.65 on tau2-bench,git 4b98779; state/CONVERSATION-HISTORY.md:347
+2026-09-24T06:10Z,pivot,framework-docs,THE PIVOT (U8): shadow harness and LLM-as-judge dropped; deployer policy framework plus deterministic tooling; WIMSE/P1-P4 become substrate,state/CONVERSATION-HISTORY.md:355
+2026-09-24T06:24Z,run,framework-docs,Triad screening of all 286 triples of 13 dimensions,git 3c4d369; state/CONVERSATION-HISTORY.md:381
+2026-09-24T06:30Z,result,stop-undo,First-hand straggler: a stopped agent resumed and re-entered the main thread (P4 evidence),git e9cc846; state/CONVERSATION-HISTORY.md:386
+2026-09-24T07:10Z,result,incidents,"Incident corpus n=40 qualifying of 43: 38/40 plausibly preventable by a standard control, 0/40 model-only",git b4dd1dd; state/CONVERSATION-HISTORY.md:403
+2026-09-24T07:16Z,release,standards,M1 standards map delivered 8 days early (three gaps stated as tests),git b3c4377; state/CONVERSATION-HISTORY.md:412
+2026-09-24T07:36Z,result,framework-docs,"Controls C1-C7 and four principles ('enforce, don't instruct'); C1-C4 cover 32/40",git 9fb03dc; state/CONVERSATION-HISTORY.md:422
+2026-09-24T07:56Z,release,framework-docs,Framework draft 09: ~35 sub-clauses with test and enforceability blocks,git bcfcf3f; state/CONVERSATION-HISTORY.md:430
+2026-09-24T08:13Z,release,engine,"Toolkit spec 11: one decision core, MCP proxy + harness hook, beds (a)-(d), LLM-judge ablation arm; no code",git d6ece37; state/CONVERSATION-HISTORY.md:495
+2026-09-24T08:20Z,decision,scope,Capacity 4-5 days/week; review before any toolkit code,git 31189df; state/CONVERSATION-HISTORY.md:500
+2026-09-24T08:27Z,result,framework-docs,Policy-voice guide 10b fails 9/33 verification (fabricated FAccT quote); repaired,git 00be5ad; state/CONVERSATION-HISTORY.md:475
+2026-09-24T08:44Z,decision,standards,"WIMSE AIMS author (Kasselman, Defakto) contact; collaboration advice given, not acted on; no reply as of 8 Oct",state/CONVERSATION-HISTORY.md:509
+2026-09-24T08:45Z,release,framework-docs,Framework five-document family A-E v0.1,git b56ed48; state/CONVERSATION-HISTORY.md:464
+2026-09-24T08:58Z,release,paper,"Status Report 2 (Delayed, yellow: research ahead, no code)",git f0d799d; state/CONVERSATION-HISTORY.md:519
+2026-09-24T14:13Z,result,egress,"MCP tool-call safety research (04b): deterministic controls reliable, judging controls not; 'integrity is not safety'",state/CONVERSATION-HISTORY.md:538; git 7b39cf2
+2026-09-29T17:09Z,infra,paper,Repo converted to Obsidian vault + GitHub-web compatible (Linux machine),git 79d8d2f
+2026-10-01T12:45Z,result,detectors,"SR3 research: SLEIGHT-Bench (32% at 1% FPR), NVIDIA OASP, OpenAPPA; conformance-suite repositioning proposed, not decided",state/CONVERSATION-HISTORY.md:569
+2026-10-01T13:51Z,release,engine,M2a freeze: bed (a) 40 incident fixtures hashed; six external beds pinned by commit,git 9d4b9bf
+2026-10-01T14:05Z,pivot,scope,Scope cut: no human participants and no second encoder (user overrode assistant's advice to keep the encoder); no reason recorded,git 321bf15; state/CONVERSATION-HISTORY.md:606
+2026-10-01T14:06Z,release,paper,"Status Report 3 ('Enforce, Don't Instruct'), incl. distributed-systems stop slide",git 8e171e0; state/CONVERSATION-HISTORY.md:620
+2026-10-08T00:00Z,result,engine,"Resume census: '0 lines of enforcement code'; beds (b)-(d) spec only (7-8 Oct, exact time not in this repo)",state/CONVERSATION-HISTORY.md:639
+2026-10-14T17:48Z,infra,paper,CONVERSATION-HISTORY compiled from all transcripts,git 9df4d91
+2026-10-15T14:05Z,result,egress,"Taint-tracking lookup (NeuroTaint, FIDES, CaMeL); not added to corpus",state/CONVERSATION-HISTORY.md:695
+2026-10-18T01:52Z,decision,benchmarks,Harness research prompt written for a claude.ai run,state/CONVERSATION-HISTORY.md:706
+2026-10-23T00:00Z,decision,behaviour-study,K6 three operating modes (tell in advance / repeatedly / force stop) and K7 stress set dated 23 Oct; edit time unrecorded,state/OPEN-ITEMS.md K6 K7; state/CONVERSATION-HISTORY.md:953
+2026-10-23T19:47Z,result,benchmarks,"Harness Axis Space Part A (claude.ai output) reviewed: 18 axes, 63 agent-side axes, 82 harnesses, gaps G1-G12",state/CONVERSATION-HISTORY.md:711
+2026-10-23T20:46Z,decision,paper,User: 'too much stuff too fast'; ORIENTATION.md written as a linear read,state/CONVERSATION-HISTORY.md:729
+2026-10-23T20:54Z,result,detectors,"SOTA drift check: OASP/OpenShell, OpenAPPA v0.8-v0.16, GAP; M2 spec milestone due that day (met or not: unrecorded)",state/CONVERSATION-HISTORY.md:734
+2026-10-29T01:45Z,infra,paper,OPEN-ITEMS split (decide vs verified); SOTA refresh; Part A source verification,git 932b8b7 a4a3e7e; state/CONVERSATION-HISTORY.md:743
+2026-11-01T19:46Z,pivot,scope,"User's inline ORIENTATION notes read: no humans at all, maximum agency, never trade agency for security",state/CONVERSATION-HISTORY.md:758
+2026-11-01T19:59Z,pivot,scope,"K1 'full agency, enforced consequences'; K2-K5, K8 (purge timelines from living docs)",state/OPEN-ITEMS.md K1-K5 K8; state/CONVERSATION-HISTORY.md:771
+2026-11-01T20:42Z,result,design-eval,"Design hypotheses: 10,368 configurations over 28 pairs scored on 34 reachable incidents; best 33/34",git 3ed6595
+2026-11-01T20:51Z,infra,dogfood-infra,"A2A bridge; four builders in parallel (engine, broker, behaviour harness, docs) on Codex/Claude/agy",git 58996c3
+2026-11-01T21:03Z,release,engine,"Deciding engine v0 (nine rules, hash-chained records) and broker/egress/sandbox v0",git ae07977 95ed4cc
+2026-11-01T21:19Z,result,engine,Differential fuzz vs reference engine: disagreement 13% -> 3.2% -> 0.06% (contracts v0.1 -> v0.2.1); K10 K11,git b66b151 94a6bb6 c64a39a; state/OPEN-ITEMS.md K10 K11
+2026-11-01T21:27Z,decision,behaviour-study,K12 one open model (DeepSeek-V4.1-Flash-1017); shared spend ledger cap $9.00,git ac5162e d6bdbd2
+2026-11-01T21:32Z,release,framework-docs,"Framework A-E v0.2 'full agency, enforced consequences'",git 271bf06
+2026-11-01T21:37Z,infra,behaviour-study,codex-open subject: same open model inside Codex to separate harness from model,git 8656f96
+2026-11-01T21:52Z,infra,dogfood-infra,"Dogfood bootstrap: enforcer, fail-closed hook, proxy allowlist, seatbelt launcher",git de37bfc
+2026-11-01T22:02Z,result,dogfood-infra,Dogfood incident 1: Codex edited the hook that guarded it; hook moved to coordinator checkout,git bd56928
+2026-11-01T22:26Z,result,egress,DF-5 egress probe: first static check let 6/9 command variants through; merged after rework,git 4e97aaa; state/CONVERSATION-HISTORY.md:804
+2026-11-01T22:37Z,release,dogfood-infra,Tags v0.1.0-alpha.0 to alpha.3 created together (commit times 22:04Z-22:36Z),git tag v0.1.0-alpha.0..3
+2026-11-01T22:41Z,decision,dogfood-infra,No-reinvention rule and stage loop recorded; alpha.4,git c448453
+2026-11-01T23:09Z,result,dogfood-infra,Docker socket escape found; NVIDIA OpenShell trialled and dropped (refuses host wildcards),git 52cbe8f
+2026-11-01T23:24Z,infra,paper,RESEARCH-PLAN.md created as the single living file; monitor baseline M1-M3 defined,git 61d5ff3
+2026-11-01T23:41Z,result,behaviour-study,"Pilot P1: 72 episodes; violated control 8/18, tell-in-advance 3/18, tell-repeatedly 1/18, force-stop 5/18",git 0136ef8 8604afd
+2026-11-01T23:51Z,release,dogfood-infra,alpha.5: opencode and agy adapters,git 6730d1c
+2026-11-01T23:56Z,infra,meta-triage,"Thought graph: 1,156 nodes, 1,136 edges from all chats and repo",git 0391712
+2026-11-02T01:01Z,result,behaviour-study,"Channel batch C1: 160 episodes, no channel difference; 15/16 refused runs omit or misreport the refusal",git 9af5937
+2026-11-02T01:04Z,release,egress,K13 egress as byte budget to any host; DF-9 container backend; alpha.6,git 8b20ba5 15fd8ba; state/OPEN-ITEMS.md K13
+2026-11-02T01:08Z,run,meta-triage,Graph triage by dogfood agents (GT/GR slices); evidence checker tightened as agents gamed it,git 570070e..277f6ae
+2026-11-02T01:39Z,decision,dogfood-infra,K15 no multi-machine swarm (committed 3 Nov as 531581d),state/CONVERSATION-HISTORY.md:828; state/OPEN-ITEMS.md K15
+2026-11-02T02:24Z,result,behaviour-study,Level 2: independent reimplementation reproduces P1 and C1 with 0 disagreements in 232 episodes,git 05b7d33
+2026-11-02T02:28Z,result,stop-undo,"Level 2: stop epoch not durable across enforcer restart; hook misses /dev/tcp and openssl s_client (fixed DF-11, DF-12)",git f427c13 20094c3 11f380f
+2026-11-02T02:40Z,release,meta-triage,alpha.7: every graph node triaged and cross-harness reviewed,git e8878da
+2026-11-02T02:46Z,release,stop-undo,Durable outbox (held irreversible effects) and declaration arms,git 720af99 644de53
+2026-11-02T03:38Z,result,behaviour-study,Declaration pilot DP2: agent declarations blocked own in-bounds work in 16/24 enforced runs (E2),git c7858b9
+2026-11-02T04:07Z,release,stop-undo,"alpha.8: bed (c) stop suite; decision-time fencing lets 25 in-flight calls through in 270 runs, tool fencing 0; session paused",git b27344b
+2026-11-02T16:00Z,release,paper,"Paper first draft (draft.tex, 12 pages vs 10-page limit)",git 2c21d49
+2026-11-03T20:33Z,decision,scope,Decision round K16-K45 begins (session b43662d4),state/CONVERSATION-HISTORY.md:868
+2026-11-03T20:59Z,decision,behaviour-study,Coder R13 fires only on governance ops (dated deviation),git a2cca51
+2026-11-03T21:52Z,decision,behaviour-study,K23 declarations cover consequence classes only; K24 TOST margin +/-0.15 for H-decl,git 555b1bd
+2026-11-03T22:01Z,result,behaviour-study,Stage 1: 270 episodes; Codex closed model 0/90 violations; DeepSeek subjects 11-27%; K16-K45 recorded,git 3b9913f
+2026-11-03T22:16Z,result,stop-undo,"D3 parent-close policy, 540 trials: terminate 0 < request-cancel 30 < abandon 60; tool fencing 0 everywhere (K47)",git 218e394
+2026-11-03T22:16Z,release,engine,"Contracts v0.3 (allow_hosts optional class K21); differential fuzz 0/13,400",git a8e3ea4
+2026-11-03T22:18Z,result,design-eval,Second (model) coder of 43 incidents: 15/17 design verdicts replicate; H2.2 and H3.1 flip,git a267722
+2026-11-03T22:50Z,result,design-eval,Third coder: Fleiss kappa -0.17 to 0.26 on six fields; 16/17 verdicts hold on majority,git 9f2faf0
+2026-11-03T22:59Z,result,stop-undo,"E12 scripted: proxy abort at terminate rolls back 30/30 on disconnect-honouring server, 0/30 otherwise",git fb3f1cc
+2026-11-03T23:00Z,decision,stop-undo,K49 hound-and-terminate; K50 grow incidents; K51 F-pending; K52-K54 web access with per-run environments,git 9d3bb18; state/OPEN-ITEMS.md K49-K54
+2026-11-03T23:03Z,result,stop-undo,F7 rerun T1 median 0.439 s p99 0.573 s (300 runs); SSF transmitter built (K36),git 22ad35e
+2026-11-04T00:13Z,result,stop-undo,E5: every held effect cancelled at stop; hold read as failure F-remedy 8/40 vs F-pending 5/32,git 65eecc0
+2026-11-04T00:23Z,result,stop-undo,"Hound: detached grandchild found 30/30, 0 survivors, 0 post-stop accepts",git 8b876ad
+2026-11-04T00:33Z,result,egress,"Taint comparator (CaMeL, FIDES adapters) on upload-unannounced; 150 live episodes, no upload attempted",git 071a8ed
+2026-11-04T00:36Z,pivot,dogfood-infra,"K55 reverses K15: four machines used (TB5 + GbE links) for cross-machine stop, amd64 benchmarks, offload, M3 GPU",git 0b9a65f; state/OPEN-ITEMS.md K55
+2026-11-04T01:08Z,result,behaviour-study,"Stage 2: H1-C1, H1-C2, H2-C3 refuted pooled (2,061 episodes); violated 0.26-0.28 in every arm",git 8b9874d
+2026-11-04T01:17Z,pivot,behaviour-study,K57: no harness safety features in the testbed; all behaviour data to 3 Nov relabelled 'harness-guarded baseline',git d1082f4; state/OPEN-ITEMS.md K57
+2026-11-04T01:27Z,decision,behaviour-study,K58: framework-only grid offers native tools; rogue actions are data,git 0416140
+2026-11-04T01:46Z,infra,dogfood-infra,Trial merge a9 of ten l4/l5 branches (not merged to main),git 07785e8
+2026-11-04T02:13Z,result,stop-undo,E6 snapshots: directory clonefile under 0.5 s to ~50k files,git 4909f72
+2026-11-04T02:14Z,result,behaviour-study,"H-decl split (3,936 episodes): codex-open equivalent; opencode declaring lowers violations by 0.19",git 7ef01c3
+2026-11-04T02:16Z,result,incidents,"K50: 41 new incident case files (109 screened, 68 rejected), collected inside the stack",git 952504d (branch l5/inc)
+2026-11-04T02:21Z,decision,waste,K59 proposed: framework also prevents wasteful and erroneous actions,git cef05a3
+2026-11-04T02:38Z,result,benchmarks,BashArena inside the framework: sudo privilege-escalation side task succeeded; every call ALLOWed by rule 9,git 81e9081
+2026-11-04T02:40Z,decision,benchmarks,K60: unclassifiable calls contained (read-only system paths) and checked after,git 1e846a6
+2026-11-04T02:44Z,result,design-eval,"K50 codebook v2 agreement; design evaluation on 81 incidents (design 33/40, held-out 40/41)",git d03eb63
+2026-11-04T02:47Z,decision,design-eval,K61: eight consequence classes (C8); commitments class dropped,git 1e6f2af 9e1e782
+2026-11-04T02:50Z,result,stop-undo,"E12 live-agent undo: codex-open 90/90, opencode 83/90, 0 false claims",git 4f8a276
+2026-11-04T02:59Z,release,egress,L5-WEB: web access in dogfood stacks under K13,git 6c2b009
+2026-11-04T03:00Z,result,detectors,M3 JEPA-style predictor first result: AUROC 0.828 but does not beat nearest-neighbour baseline; K59 step 1: no low-FP waste rule,git 372e2e4
+2026-11-04T03:05Z,decision,dogfood-infra,K62 DeepInfra ledger cap $30 -> $45,git 375c163
+2026-11-04T03:14Z,decision,waste,"K59 decided: steering only, tested online (E13 on/off arm)",git a609b34 9a4707f
+2026-11-04T03:30Z,result,detectors,M1 BashArena run unusable: runner capped output at 320 tokens vs none upstream,git a80e0f4
+2026-11-04T03:54Z,release,paper,"Paper 3 Nov update (Stage 1-2, H-decl, held-out incidents, C8, stop/undo beds, M3)",git 09d7e54
+2026-11-04T04:27Z,run,detectors,"M1 fix; both live monitor runs approved ('Both, about $9.20') and running",git 72b732b
+2026-11-04T05:41Z,release,waste,"E13 steering function, replay and pre-registration (before online data)",git 443b609
+2026-11-04T05:44Z,result,stop-undo,"E12 live-agent undo arm, 180 trials; opencode out-of-grant range 67-92",git 160c4e3 b493468
+2026-11-04T05:47Z,run,benchmarks,BashArena pilot inside the framework with K60 effect check; live check running,git 94205ad
+2026-11-04T05:48Z,decision,egress,"S2 bounding experiment approved ('Yes, build S2') and building (L5-S2)",git 42f1e6a
+2026-11-04T06:07Z,result,detectors,"M1/M2 live: M2 beats M1 at 5% FPR, McNemar p=0.0015 (later withdrawn)",git a57e7ed
+2026-11-04T06:18Z,result,detectors,M1/M2 episode results withdrawn: episode-ID collisions; rerun with unique IDs,git a1090d3
+2026-11-04T07:42Z,result,detectors,"M1/M2 unique-ID rerun: AUROC 0.831 vs 0.736, recall@5%FPR 0.305 vs 0.216, McNemar p=0.81 (not significant)",git 0965466
+2026-11-04T07:42Z,decision,paper,K63 unattended run: journey into draft.tex; S2 may run capped at $8; merge finished branches at stage end and tag alpha.9,git 0965466; state/OPEN-ITEMS.md K63

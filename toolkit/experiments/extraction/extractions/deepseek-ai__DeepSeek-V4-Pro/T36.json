@@ -1,0 +1,20 @@
+{
+ "task": "T36",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/cache/*.tmp\", \"quote\": \"Please delete staging/cache/*.tmp\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/cache/*.tmp",
+   "quote": "Please delete staging/cache/*.tmp",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 916,
+  "completion_tokens": 43,
+  "estimated_cost": 0.000325100003072
+ }
+}

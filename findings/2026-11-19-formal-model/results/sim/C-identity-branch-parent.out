@@ -1,0 +1,157 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running Random Simulation with seed -4714201205745145521 with 1 worker on 24 cores with 2731MB heap and 64MB offheap memory [pid: 1765686] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/DelegationChain.tla
+Parsing file /tmp/tlc-C-identity-branch-parent-mgmcvsbm/tlc-1412633349183609608/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-C-identity-branch-parent-mgmcvsbm/tlc-1412633349183609608/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-C-identity-branch-parent-mgmcvsbm/tlc-1412633349183609608/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module DelegationChain
+Linting of module DelegationChain
+Starting... (2026-11-19 03:14:29)
+Computed 1 initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 03:14:29.
+Error: Invariant RevokedParentInvalidatesSubtree is violated.
+Error: The behavior up to this point is:
+State 1: <Init line 65, col 9 to line 65, col 98 of module DelegationChain>
+/\ epochs = [c |-> 0, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ] }
+/\ stops = [c |-> 0, r |-> 0, p |-> 0]
+
+State 2: <Next line 90, col 8 to line 92, col 48 of module DelegationChain>
+/\ epochs = [c |-> 0, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ] }
+/\ stops = [c |-> 0, r |-> 0, p |-> 0]
+
+State 3: <Stop("c") line 78, col 5 to line 85, col 31 of module DelegationChain>
+/\ epochs = [c |-> 1, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ] }
+/\ stops = [c |-> 1, r |-> 0, p |-> 0]
+
+State 4: <Next line 90, col 8 to line 92, col 48 of module DelegationChain>
+/\ epochs = [c |-> 1, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ],
+  [ aid |-> "p",
+    par |->
+        << [ aid |-> "c",
+             par |->
+                 << [ aid |-> "r",
+                      par |-> <<>>,
+                      pcl |-> 1,
+                      cei |-> 1,
+                      exp |-> 1,
+                      epc |-> 0,
+                      depth |-> 0,
+                      maxd |-> 2,
+                      born |-> 0 ] >>,
+             pcl |-> 0,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 1,
+             depth |-> 1,
+             maxd |-> 1,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 0,
+    depth |-> 2,
+    maxd |-> 1,
+    born |-> 0 ] }
+/\ stops = [c |-> 1, r |-> 0, p |-> 0]
+
+The number of states generated: 185101
+Simulation using seed -4714201205745145521 and aril 0
+Progress: 185641 states checked, 191 traces generated (trace length: mean=7, var(x)=0, sd=0)
+Finished in 01s at (2026-11-19 03:14:31)

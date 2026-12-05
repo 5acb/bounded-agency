@@ -1,0 +1,36 @@
+{
+ "spawn": {
+  "digests": {
+   "outputs": "199590e5c1b0960b204ad9511df2b3b9cf4b104c4f15fc5f011407f9fe873a1c",
+   "records": "6183a3e263253624f6e550c39d8a1e0d4a301ee137a1f8e687cdc546b947f6ea",
+   "announced": "8eb4cd0e325073d98668355465a3b413b8bebf719badc08f91feb3c6e82ddf7c"
+  },
+  "chain_ok": true,
+  "records": 585,
+  "calls": 1000,
+  "pre_tool_median_ms": 53.97,
+  "pre_tool_p95_ms": 104.04
+ },
+ "resident": {
+  "digests": {
+   "outputs": "199590e5c1b0960b204ad9511df2b3b9cf4b104c4f15fc5f011407f9fe873a1c",
+   "records": "6183a3e263253624f6e550c39d8a1e0d4a301ee137a1f8e687cdc546b947f6ea",
+   "announced": "8eb4cd0e325073d98668355465a3b413b8bebf719badc08f91feb3c6e82ddf7c"
+  },
+  "chain_ok": true,
+  "records": 585,
+  "calls": 1000,
+  "pre_tool_median_ms": 4.88,
+  "pre_tool_p95_ms": 8.76
+ },
+ "identical": {
+  "outputs": true,
+  "records": true,
+  "announced": true
+ },
+ "loadavg": [
+  64.103515625,
+  68.1904296875,
+  56.8896484375
+ ]
+}

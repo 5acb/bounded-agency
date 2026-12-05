@@ -1,0 +1,21 @@
+interval,split,quantile,ms
+hook-to-decision (FO),no snapshot,0.5,0.138
+hook-to-decision (FO),no snapshot,0.9,0.2117
+hook-to-decision (FO),no snapshot,0.95,0.2441
+hook-to-decision (FO),no snapshot,0.99,0.5684
+hook-to-decision (FO),no snapshot,1.0,7.6091
+hook-to-decision (FO),snapshot,0.5,0.6158
+hook-to-decision (FO),snapshot,0.9,0.9854
+hook-to-decision (FO),snapshot,0.95,1.3468
+hook-to-decision (FO),snapshot,0.99,3.2284
+hook-to-decision (FO),snapshot,1.0,61.83
+MCP decision+apply (FO),all,0.5,0.13
+MCP decision+apply (FO),all,0.9,0.24
+MCP decision+apply (FO),all,0.95,0.33
+MCP decision+apply (FO),all,0.99,0.76
+MCP decision+apply (FO),all,1.0,49.79
+MCP decision+apply (HG),all,0.5,0.06
+MCP decision+apply (HG),all,0.9,0.16
+MCP decision+apply (HG),all,0.95,0.24
+MCP decision+apply (HG),all,0.99,0.5
+MCP decision+apply (HG),all,1.0,112.82

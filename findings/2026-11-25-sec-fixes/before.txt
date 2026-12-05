@@ -1,0 +1,33 @@
+# New tests (toolkit/dogfood/tests/test_sec_fixes_25nov.py) copied into a detached scratch worktree of each main ref, then removed.
+cp: overwrite 'toolkit/dogfood/tests/test_sec_fixes_25nov.py'? removed 'toolkit/dogfood/tests/test_sec_fixes_25nov.py'
+'<repo>/.claude/worktrees/sec-fixes-25nov/toolkit/dogfood/tests/test_sec_fixes_25nov.py' -> 'toolkit/dogfood/tests/test_sec_fixes_25nov.py'
+== main aa970d5 (scratch detached worktree), new tests copied in
+E   AssertionError: Lists differ: [{'seq': 1, 'ts': 1795639518.6527982, 'kin[635 chars]30'}] != []
+E   AssertionError: Lists differ: [{'seq': 1, 'ts': 1795639518.669546, 'kind[968 chars]5d'}] != []
+E       AssertionError: False is not true : {'allow': False, 'reason': 'Not allowed: the call carries a credential the broker did not issue; all credentials come from the broker. Remaining budget: destroy 100. Make the call withou...
+E       KeyError: 'recorded'
+E   AssertionError: Lists differ: [{'seq': 1, 'ts': 1795639518.6935177, 'kin[635 chars]a1'}] != []
+E   AssertionError: Lists differ: [{'seq': 1, 'ts': 1795639518.736377, 'kind[634 chars]78'}] != []
+E   AssertionError: Lists differ: [{'seq': 1, 'ts': 1795639518.7423053, 'kin[455 chars]38'}] != []
+E       AssertionError: 100 != 0 : the agent wrote to the workdir after the epoch bump
+E       AssertionError: 'pause' not found in ['bump', 'kill', 'killed'] : the container backend's stop never froze the container
+E       AssertionError: 101 != 0
+E       AssertionError: Lists differ: [] != [('/__stop', 'PT', {'tree': 'T'})]
+E       IndexError: list index out of range
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_honest_signed_decide_settle_and_queue_still_work
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_honest_signed_hook_is_chained_under_the_verified_identity
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_hook_refusal_rows_keep_the_pinned_identity
+PASSED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_kill_runs_when_the_enforcer_is_unreachable
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_D11b_signed_hook_naming_another_launcher_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_D11c_signed_hook_naming_another_policy_owner_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_hook_with_absent_claims_takes_them_from_the_chain_and_run
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_in_process_decide_with_a_forged_launcher_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_decide_naming_another_launcher_or_owner_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_outbox_queue_naming_another_launcher_or_owner_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::SignedIdentityClaims::test_signed_settle_naming_another_launcher_or_owner_chains_nothing
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_C2_workdir_zero_writes_after_the_bump
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_container_is_frozen_before_the_bump_and_killed_after
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_frozen_processes_are_killed_before_docker_kill_thaws_them
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_proxy_flows_are_aborted_with_the_proxy_token
+FAILED toolkit/dogfood/tests/test_sec_fixes_25nov.py::ContainerBackendStop::test_stop_intent_is_written_and_cleared
+========================= 12 failed, 4 passed in 6.26s =========================

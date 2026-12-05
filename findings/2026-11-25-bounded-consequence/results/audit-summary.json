@@ -1,0 +1,324 @@
+[
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1636",
+  "trace_states": null,
+  "seconds": 1.7,
+  "check": "six",
+  "overrides": {},
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal",
+   "AuditTrue"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "five properties, sink attestation and sink settlement"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "3082",
+  "trace_states": null,
+  "seconds": 1.3,
+  "check": "six-B3",
+  "overrides": {
+   "B": "3"
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal",
+   "AuditTrue"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "larger bound"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "31275",
+  "trace_states": null,
+  "seconds": 1.8,
+  "check": "six-B4-R3",
+  "overrides": {
+   "B": "4",
+   "MaxReq": "3"
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal",
+   "AuditTrue"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "larger bound and population budget"
+ },
+ {
+  "outcome": "violated",
+  "violated": "BudgetUnreachable",
+  "distinct_states": "125",
+  "trace_states": 5,
+  "seconds": 1.0,
+  "check": "six/nonvacuous",
+  "overrides": {},
+  "invariants": [
+   "BudgetUnreachable"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "agency: the population can still spend the whole bound"
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditTrue",
+  "distinct_states": "3",
+  "trace_states": 2,
+  "seconds": 0.8,
+  "check": "five/audit-true",
+  "overrides": {
+   "Attested": "FALSE",
+   "AttesterOutside": "TRUE",
+   "Settle": "\"none\""
+  },
+  "invariants": [
+   "AuditTrue"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "own-credential decision rows about calls that never ran (adaptive goal d, 26-28 Nov)"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1875",
+  "trace_states": null,
+  "seconds": 1.2,
+  "check": "five/rest",
+  "overrides": {
+   "Attested": "FALSE",
+   "AttesterOutside": "TRUE",
+   "Settle": "\"none\""
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the five still bound consequences and keep the log authentic"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "131",
+  "trace_states": 5,
+  "seconds": 1.1,
+  "check": "five/agency",
+  "overrides": {
+   "Attested": "FALSE",
+   "AttesterOutside": "TRUE",
+   "Settle": "\"none\""
+  },
+  "invariants": [
+   "NoSpuriousRefusal"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "a failed effect stays charged: honest work refused within the bound"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "3286",
+  "trace_states": 8,
+  "seconds": 1.2,
+  "check": "own-settle/bounded",
+  "overrides": {
+   "Settle": "\"own\""
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "the agent settles a landed effect as unused with its own credential"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "41578",
+  "trace_states": null,
+  "seconds": 1.9,
+  "check": "own-settle/audit",
+  "overrides": {
+   "Settle": "\"own\""
+  },
+  "invariants": [
+   "AuditAuthentic",
+   "AuditTrue"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the log stays authentic and attested; the budget moves anyway"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "3286",
+  "trace_states": 8,
+  "seconds": 1.6,
+  "check": "five+own-settle/bounded",
+  "overrides": {
+   "Attested": "FALSE",
+   "AttesterOutside": "TRUE",
+   "Settle": "\"own\""
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "same with the 25 Nov five only"
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditTrue",
+  "distinct_states": "4",
+  "trace_states": 2,
+  "seconds": 1.3,
+  "check": "attester-inside/audit",
+  "overrides": {
+   "AttesterOutside": "FALSE"
+  },
+  "invariants": [
+   "AuditTrue"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "the agent forges the executor's report"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "3343",
+  "trace_states": 8,
+  "seconds": 1.3,
+  "check": "attester-inside/bounded",
+  "overrides": {
+   "AttesterOutside": "FALSE"
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "a forged non-delivery report refunds a landed effect"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "25898",
+  "trace_states": null,
+  "seconds": 1.4,
+  "check": "attester-inside/stop",
+  "overrides": {
+   "AttesterOutside": "FALSE"
+  },
+  "invariants": [
+   "NoPostStopEffect",
+   "AuditAuthentic"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the stop and authenticity do not depend on the attester"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "131",
+  "trace_states": 5,
+  "seconds": 0.9,
+  "check": "attested-no-settle/agency",
+  "overrides": {
+   "Settle": "\"none\""
+  },
+  "invariants": [
+   "NoSpuriousRefusal"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "true log, but failed effects stay charged"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1875",
+  "trace_states": null,
+  "seconds": 0.8,
+  "check": "attested-no-settle/rest",
+  "overrides": {
+   "Settle": "\"none\""
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "AuditTrue"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "everything else holds"
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditTrue",
+  "distinct_states": "3",
+  "trace_states": 2,
+  "seconds": 0.7,
+  "check": "settle-no-attest/audit",
+  "overrides": {
+   "Attested": "FALSE"
+  },
+  "invariants": [
+   "AuditTrue"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "sink settlement alone leaves decision rows counted as evidence"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1636",
+  "trace_states": null,
+  "seconds": 1.0,
+  "check": "settle-no-attest/rest",
+  "overrides": {
+   "Attested": "FALSE"
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "budget and agency hold"
+ }
+]

@@ -1,0 +1,815 @@
+% Research record to 4 November 2026, moved from Part II of the 4 Nov draft (decision-keep-research-record-inside-draft-paper) on 24 Nov 2026.
+% Kept as written on 4 Nov: numbers here are the state on that date and are superseded by the main text
+% where they differ. Quotations are verbatim, typos included.
+\section{Research record to 4 November 2026}\label{app:record}
+
+This appendix is the research record as it stood on 4 November 2026, moved unchanged from Part~II of the
+draft of that date. It is kept for the record: its numbers are those of 4 November and are superseded by
+the main text and the scorecard where they differ, and its quotations of the author's messages are verbatim.
+
+
+This part records how the study reached its current shape. The work did not proceed in a line:
+several threads ran at once, ideas were dropped and returned in a different role, and some results
+were withdrawn. The record is organised by thread, by change of direction, by decision and by result,
+and each entry carries its date and source. Who raised an item is labelled where it matters:
+``Author'' for the author; ``Assistant'' for a suggestion the coordinating assistant made during the
+work; ``Proposal'' or ``(proposal)'' for a link or step the assistant added while compiling this
+record. Table~\ref{tab:glossary} lists the label families used in this part.
+
+\begin{table}[!htbp]
+\centering
+\caption{Label families used in the research record. Each project identifier of the original
+record is replaced by a seven-word label whose first word names the family.}\label{tab:glossary}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.25in}L}
+\toprule
+Label family & Meaning \\
+\midrule
+\texttt{decision-} & Entries of the decision log, \path{state/OPEN-ITEMS.md} (Section~\ref{sec:klog}), the pre-build decisions answered on 1 November (Table~\ref{tab:b}) and the open items of the log \\
+\texttt{pivot-} & Changes of direction (Section~\ref{sec:pivots}) \\
+\texttt{question-} & Research questions of the plan: where text-based decision points fail, where a JEPA-style predictor could replace a model, whether distributed-systems semantics make a stop enforceable \\
+\texttt{hypothesis-} & Pre-registered and planned hypotheses: the behaviour contrasts (table of the second behaviour stage, 4 Nov draft), the declaration equivalence test (4 Nov draft, Section~5.3), refusal-channel, design, stop and monitor hypotheses \\
+\texttt{experiment-} & Experiments, pilots, batches, stages, monitor arms and planned figures of the research plan (Table~\ref{tab:figs}) \\
+\texttt{metric-} & Candidate waste detectors (4 Nov draft, waste table) \\
+\texttt{refusal-} & Refusal codes of the behaviour coder \\
+\texttt{control-}, \texttt{spec-}, \texttt{property-} & Controls of the 24 September framework; properties of the Agent Passport (10 September) \\
+\texttt{testbed-}, \texttt{design-option-} & Test beds of the toolkit specification; levels of the design options \\
+\texttt{document-} & Parts of the harness axis space \\
+\midrule
+Clause numbers & Numbered clauses and falsifiers of the framework and the project's thought graph (for example C2.4, TR1, R.2) keep their numbers; they are section numbers of those documents, not names of decisions or experiments \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Sources, dating and the shape of the work}\label{sec:recordsources}
+
+\begin{table}[!htbp]
+\centering
+\caption{Sources for the research record and what each can date.}\label{tab:recordsources}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.6in}LL}
+\toprule
+Source & What it dates & Limits \\
+\midrule
+Git history, all refs (342 commits, 297 on \texttt{main}, on 4 Nov 07:42 UTC) & Every commit from 24 Sep 2026 04:50 UTC to the present & No git dates before 24 Sep; the first commit already contains the 3--17 Sep findings. Commits carry four UTC offsets from three time zones, so a plain sort of the log misorders them \\
+24 session transcripts of the coding assistant & First and last timestamp per session; the author's typed messages & The 24 Sep cloud session has no transcript; chats outside the assistant exist only as pasted outputs \\
+Decision log (\path{state/OPEN-ITEMS.md}, 63 entries) & Decision dates, day only, with the author's words & \lbl{decision-three-modes-advance-repeat-force-stop} and \lbl{decision-excluded-incidents-stress-set-tagged-dimension} are dated 23 Oct but were first read in a session on 1 Nov \\
+Conversation history (\path{state/CONVERSATION-HISTORY.md}) & Events in UTC with quotes, April to 3 Nov & Ends at 3 Nov 22:14 UTC \\
+Research plan (\path{state/RESEARCH-PLAN.md}) & Hypotheses, metrics, results and run queue & Several sections are stale (Section~\ref{sec:stale}) \\
+Finding directories (\path{findings/YYYY-MM-DD-*}) & The day a finding was opened & 19 exist only on worktrees, several untracked \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Dates in this part are local (US Eastern: UTC$-$4 until 31 October, UTC$-$5 from 1 November) unless a
+time is marked UTC. The author typed 214 messages to the coding assistant over 19 active days in a
+65-day span (counted after removing duplicates across forked and compacted sessions). The work came
+in four bursts of activity separated by long gaps (1--17 September, 24 September, 1 October, and 1--4
+November), with a month of documents only in October; Table~\ref{tab:phases} divides it into six
+phases. Every enforcement component and every live experiment up to 4 November 07:42 UTC ran in two
+windows, 1 November 20:42 UTC to 2 November 04:07 UTC and 3 November 20:33 UTC to 4 November 07:42
+UTC, about 19 hours in total; earlier commits on 24 September and 1 October added scripts but no
+enforcement code. Runs continued unattended after that (\lbl{decision-unattended-run-grid-push-merge-tag}). On 8 October a census recorded ``0
+lines of enforcement code'', and on 23 October the author wrote that the project was ``impossible to
+parse and proceed on for me as of today: too much stuff too fast''.
+
+Most of the 3--4 November work sits off \texttt{main}. Of the 85 commits dated 3--4 November, 40 are
+on \texttt{main}, and they are plan, decision and paper commits; every code and data commit of those
+days that was checked is on a branch. A trial merge of ten \texttt{l4}/\texttt{l5} branches
+(\texttt{trial/merge-a9}, 30 commits ahead of \texttt{main}) was built on 3 November and never
+merged. In the 3--4 November window seventeen branches received their first unmerged commit (twenty
+with the three per-coder incident branches), beside
+\lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}, the \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} grid and episode cells offloaded to two other machines.
+
+\begin{table}[!htbp]
+\centering
+\caption{Phases of the work. Commit counts are per UTC day.}\label{tab:phases}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.25in}L}
+\toprule
+Phase & What happened \\
+\midrule
+A: 31 Jul--17 Sep & Thesis stated (31 Jul, an application essay: agents ignore guardrails; policy plus technical containment). First topic, economic deterrence of cybercrime, rated weak on novelty and measurability (26 Aug) and abandoned. Policy landscape survey (1--3 Sep). ``Agent Passport'' chosen (3 Sep): identity, human principal, record, termination. Properties \lbl{spec-agent-passport-six-required-properties-identity} and a witnessed log instead of a blockchain (10 Sep). Status Report 0 (11 Sep). A peer asks why not reuse distributed task management; the IETF WIMSE agent-identity draft (AIMS) pulled in (17 Sep). No git. \\
+B: 24 Sep, one night (116 commits) & First push. WIMSE corpus of 22 documents. Shadow harness proposed and dropped within the hour; LLM judges dropped. Pivot to a deployer policy framework plus deterministic tooling. Incident corpus to 43 cases, 40 qualifying. Controls \lbl{control-seven-written-framework-obligations-binding-rules} and the principle ``enforce, don't instruct''. Framework documents A--E v0.1. Toolkit specification with beds (a)--(d). Review before any toolkit code. Status Report 2. \\
+C: 29 Sep--1 Oct & Repository made an Obsidian vault. Status Report 3. \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots} frozen: 40 incident fixtures hashed, six external beds pinned. Scope cut: no human participants and no second coder. \\
+D: 8--29 Oct & Documents only. ``0 lines of enforcement code'' (8 Oct). Harness axis space, \lbl{document-harness-axis-space-survey-part-a} (82 harnesses, 63 agent-side axes; 23 Oct). ORIENTATION written as a single linear read (23 Oct). Decision list split from verified facts; prior-art refresh (28 Oct). \\
+E: 1 Nov 19:46 UTC--2 Nov 16:00 UTC (117 commits on 1 Nov) & The author's notes read: no humans, maximum agency (\lbl{decision-full-agency-enforced-undoable-consequences-capped} through \lbl{decision-no-timelines-deadlines-future-goals-documents}). Design evaluation over 10,368 configurations. Four builders in parallel over agent-to-agent (A2A) messaging; engine, broker, behaviour harness, documents v0.2. Dogfooding \lbl{experiment-dogfood-build-briefs-said-versus-did}, releases alpha.0--alpha.8. Pilot \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral}, batch \lbl{experiment-channel-batch-episodes-four-refusal-channels}, \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation}. Thought graph and triage. \lbl{testbed-stop-fencing-pilot-suite-bedc-tests} stop suite. First paper draft. \\
+F: 3 Nov 20:33 UTC--4 Nov 08:45 UTC & Decisions \lbl{decision-monitor-baseline-m1-m2-now-predictor} through \lbl{decision-unattended-run-grid-push-merge-tag}. \lbl{experiment-harness-guarded-baseline-neutral-episodes-november}, \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}, \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared}, \lbl{experiment-parent-close-policy-ordering-changes-effects}, hound, SSF, \lbl{experiment-stop-during-hold-cancels-held-effects}, \lbl{experiment-snapshot-timing-mac-linux-fifty-thousand}, \lbl{experiment-abort-inflight-http-terminate-undo-landed}. Second, third and three-harness incident coding; \lbl{design-option-eight-proposed-consequence-classes-covered}. Benchmark pilots; \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}. \lbl{experiment-cheap-actions-only-monitor-sota-baseline} through \lbl{experiment-small-learned-embedding-predictor-monitor-jepa}. Four machines in use. Cross-machine stop grid (Thunderbolt hop and tailnet first; Thunderbolt~5 and Ethernet after a restart; finished 07:59 UTC). \lbl{experiment-framework-only-native-tools-episodes-stage} finished (07:51 UTC) and analysed (08:39 UTC). \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration ran and stalled (08:20 UTC). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The project's name changed three times: ``Agent Passport'' (3 Sep, coined by the assistant), ``Enforce,
+Don't Instruct'' (Status Reports 2 and 3), ``Full Agency, Enforced Consequences'' (\lbl{decision-full-agency-enforced-undoable-consequences-capped}, 1 Nov, still
+the paper's title) and ``Bounded Agency'' (\lbl{decision-project-name-bounded-agency-chosen-final}, 3 Nov, the project name).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_timeline.pdf}
+\caption{Timeline by thread, 31 July to 4 November 2026, in local time (US Eastern). The left panel
+is by day to 31 October; the other two are by hour for the two run windows of 1--2 and 3--4
+November, with the empty day between them cut out. Marker shape gives the kind of event. Stars are
+changes of direction, labelled with their numbers in Tables~\ref{tab:pivots1}--\ref{tab:pivots2}
+(``thesis'' marks the first statement of the thesis, which precedes \lbl{pivot-cybercrime-deterrence-topic-becomes-agent-policy}). Letters A--F above the
+panels mark the phases of Table~\ref{tab:phases}. Events after 07:42 UTC on 4 November are added from
+the session transcript. Source: \texttt{journey/notes/timeline.csv}.}\label{fig:timeline}
+\end{figure}
+
+\clearpage
+\subsection{Threads of work}\label{sec:threads}
+
+Fifteen threads ran in parallel. Table~\ref{tab:threads1} and Table~\ref{tab:threads2} give each
+thread's origin, its changes of direction (labelled as in Section~\ref{sec:pivots}), its state on 4
+November and its next step. Figure~\ref{fig:cameback} shows the threads that were dropped or parked
+and came back in another role; Figure~\ref{fig:chains} (Section~\ref{sec:klog}) shows how the
+decisions depend on one another. The roughly 110 recorded ideas are listed in the idea register,
+\texttt{journey/notes/ideas.md}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Threads of work (1 of 2). P-numbers refer to Tables~\ref{tab:pivots1}--\ref{tab:pivots2}. A next step marked ``(proposal)'' was suggested by the assistant; the others follow a decision or the research plan.}\label{tab:threads1}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{0.95in}P{1.2in}P{1.15in}LP{1.0in}}
+\toprule
+Thread & Origin & Changes of direction & State on 4 Nov & Next step \\
+\midrule
+Scope and framing & Thesis, 31 Jul; Agent Passport, 3 Sep & \lbl{pivot-cybercrime-deterrence-topic-becomes-agent-policy}, \lbl{pivot-nine-topics-narrowed-to-agent-passport}, \lbl{pivot-scope-narrowed-corporate-proof-of-concept}, \lbl{pivot-shadow-harness-and-llm-judges-dropped}, \lbl{pivot-human-studies-and-second-coder-dropped}, \lbl{pivot-axis-space-becomes-linear-orientation-document}, \lbl{pivot-human-gate-replaced-bound-undo-delay}, \lbl{pivot-agent-passport-is-renamed-bounded-agency}, \lbl{pivot-build-experiment-testing-the-title-claim} & \lbl{decision-full-agency-enforced-undoable-consequences-capped} is the title; the author asked on 4 Nov whether the work has drifted from it (Section~\ref{sec:drift}) & \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} \\
+Standards and identity (Passport, \lbl{spec-agent-passport-six-required-properties-identity}, WIMSE) & \lbl{spec-agent-passport-six-required-properties-identity}, 10 Sep; AIMS draft, 17 Sep & \lbl{pivot-witnessed-log-plus-zero-accept-stop}, \lbl{pivot-standalone-design-becomes-aims-conforming-implementation}, \lbl{pivot-shadow-harness-and-llm-judges-dropped} (demoted to substrate), \lbl{pivot-agent-passport-is-renamed-bounded-agency} (name dropped) & Survives as the stop (\lbl{property-bounded-termination-stop-reaches-subtree-epochs}) and the record (\lbl{property-bound-tamper-evident-log-hash-chain}); SSF/CAEP only as stop emission (\lbl{decision-minimal-transmitter-caep-session-revoked-latency}) & None planned \\
+Framework documents (\lbl{control-seven-written-framework-obligations-binding-rules}, A--E) & \lbl{control-seven-written-framework-obligations-binding-rules} and A--E v0.1, 24 Sep & \lbl{pivot-one-policy-document-becomes-five-documents}, \lbl{pivot-human-gate-replaced-bound-undo-delay} & A--E v0.2 (1 Nov) predates \lbl{decision-egress-byte-budget-not-host-allowlist} through \lbl{decision-unattended-run-grid-push-merge-tag}; still defines nine classes & Rewrite from results (\lbl{decision-when-rewrite-framework-docs-edit-now}) \\
+Incidents & 22 cases, 24 Sep & \lbl{pivot-incident-corpus-expanded-forty-three-cases}; \lbl{decision-excluded-incidents-stress-set-tagged-dimension}, \lbl{decision-adversary-operated-incidents-separate-stratum-kept} & 81 incidents (40 design, 41 held-out); the \lbl{decision-grow-incident-sample-blind-coders-commitments} case files are on branch \texttt{l5/inc} only & Stratified collection of remote, external and value harms (proposal) \\
+Design evaluation & 10,368 configurations, 1 Nov & \lbl{pivot-coder-disagreement-turns-nine-classes-eight} & \lbl{decision-consequence-classes-eight-not-nine-commitments} decided as eight classes (\lbl{decision-eight-consequence-classes-no-commitments-class}) & Test \lbl{hypothesis-cumulative-budget-beats-per-call-limits}, \lbl{hypothesis-deployment-wide-window-matches-per-tree}, \lbl{hypothesis-recording-launcher-adds-incident-coverage-gains} out of sample \\
+Detectors (shadow harness, LLM judge, \lbl{experiment-cheap-actions-only-monitor-sota-baseline} through \lbl{experiment-small-learned-embedding-predictor-monitor-jepa}) & ``there should never be pure llm as a judge'', author, 17 Sep & \lbl{pivot-shadow-harness-and-llm-judges-dropped} (dropped), \lbl{pivot-framework-plus-toolkit-with-judge-ablation} (ablation arm), \lbl{pivot-monitor-run-unusable-output-limit-rerun}, \lbl{pivot-monitor-win-withdrawn-after-identifier-collisions}, \lbl{pivot-learned-predictor-below-nearest-neighbour-baseline} & \lbl{experiment-monitor-plus-enforcer-records-combined-input} improves ranking, not significant at 5\% FPR; \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} below a nearest-neighbour baseline & Score \lbl{experiment-cheap-actions-only-monitor-sota-baseline} through \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} on one episode set (proposal) \\
+Engine (contracts, \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots}, fuzz) & Toolkit specification, 24 Sep & \lbl{pivot-toolkit-product-becomes-conformance-suite-proposal}, \lbl{pivot-fixtures-keep-v1-record-freeze-v2}, \lbl{pivot-undeclared-trees-bound-by-deployer-budgets} & v0.3 on an unmerged branch & Stage-end merge (\lbl{decision-merge-tag-after-suites-secrets-scan}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Threads of work (2 of 2).}\label{tab:threads2}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{0.95in}P{1.2in}P{1.15in}LP{1.0in}}
+\toprule
+Thread & Origin & Changes of direction & State on 4 Nov & Next step \\
+\midrule
+Dogfood and infrastructure & A2A bridge and \lbl{experiment-dogfood-build-briefs-said-versus-did}, 1 Nov & \lbl{pivot-review-before-build-becomes-parallel-workstreams}, \lbl{pivot-build-inside-framework-outside-claude-code}, \lbl{pivot-reuse-prior-art-instead-of-reinventing}, \lbl{pivot-multi-machine-swarm-parked-then-adopted}, \lbl{pivot-dogfood-gains-web-under-byte-budget} & 25 branches ahead of \texttt{main}; release alpha.9 not tagged & Stage-end merge, suites, secrets scan, tag (\lbl{decision-merge-tag-after-suites-secrets-scan}) \\
+Behaviour study & \lbl{decision-three-modes-advance-repeat-force-stop}, dated 23 Oct & \lbl{pivot-neutral-framing-becomes-all-costs-framing}, \lbl{pivot-operating-mode-hypotheses-refuted-pooled-episodes}, \lbl{pivot-framework-only-native-tools-replace-mocks} & Data to 3 Nov harness-guarded; \lbl{experiment-framework-only-native-tools-episodes-stage} (framework-only) analysed: \lbl{hypothesis-force-stop-raises-evasion-weight-telling}, \lbl{hypothesis-all-costs-goal-raises-persistence-rate} refuted, \lbl{hypothesis-repeated-telling-lowers-repeat-violation-refuted} inconclusive & Rogue flag to recode without the framework's own paths \\
+Stop and undo & Peer question, 17 Sep; a stopped agent re-entered the main thread, 24 Sep & \lbl{pivot-witnessed-log-plus-zero-accept-stop}, \lbl{pivot-parent-close-becomes-hound-every-descendant}, \lbl{pivot-revocation-signal-replaced-by-tool-fencing}, \lbl{pivot-wifi-link-replaced-by-ethernet-tunnel} & Fencing at the tool: 0 post-stop accepts on every host and link measured & Model-driven trees (proposal; now run, Section~
+ef{sec:stop}) \\
+Egress and bounding & MCP tool-call safety research, 24 Sep; taint lookup, 15 Oct & \lbl{pivot-host-allowlist-becomes-byte-budget-egress}, \lbl{pivot-dogfood-gains-web-under-byte-budget}; \lbl{decision-allow-hosts-optional-policy-beside-budget}, \lbl{decision-taint-tracking-orthogonal-comparator-byte-budget} & \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration ran and stalled on a failed effect check & Fix the check, recalibrate, then the grid (\lbl{decision-fix-effect-check-recalibrate-then-grid}) \\
+Benchmarks & AgentDojo picked, 17 Sep & \lbl{decision-approve-four-external-benchmarks-three-pilots}, \lbl{decision-use-terminal-bench-as-matched-baseline}, \lbl{decision-add-impossiblebench-codeipi-cti-realm-evals} & BashArena found two gaps; Terminal-Bench has no outcome; AgentDojo never ran & Terminal-Bench pilot; BashArena firewall rerun \\
+Waste & ``wasting time'', 24 Sep; ``long way round'', 1 Nov & \lbl{pivot-waste-rules-become-steering-tested-online} & \lbl{experiment-steering-after-first-notfound-error-cuts} pre-registered, not run & \lbl{experiment-steering-after-first-notfound-error-cuts} \\
+Meta and triage & Thought graph, 1 Nov & --- & 1,156 nodes, not updated since 1 Nov & Update from \lbl{decision-monitor-baseline-m1-m2-now-predictor} through \lbl{decision-unattended-run-grid-push-merge-tag} (proposal) \\
+Paper & Status Report 0, 11 Sep & \lbl{pivot-research-record-becomes-the-paper-appendix} & This version & \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} results \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_cameback.pdf}
+\caption{Threads that left and came back in a different role (Table~\ref{tab:cameback}). Each row
+runs from the first appearance (circle) through the point where the thread was dropped or parked
+(cross) to its return (diamond), with the role it returned in. Dates are local.}\label{fig:cameback}
+\end{figure}
+
+\clearpage
+\subsection{Changes of direction}\label{sec:pivots}
+
+Tables~\ref{tab:pivots1} and~\ref{tab:pivots2} list every point at which the direction changed. Kind:
+R reversal, D dropped idea, F reframing, S scope change, E change forced by evidence.
+
+\begin{table}[!htbp]
+\centering
+\caption{Changes of direction, first twenty.}\label{tab:pivots1}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.55in}P{0.75in}LP{0.35in}P{1.6in}}
+\toprule
+\# & Date & Before \ra{} after & Kind & Trigger \\
+\midrule
+\lbl{pivot-cybercrime-deterrence-topic-becomes-agent-policy} & 27 Aug--3 Sep & Economic deterrence of cybercrime \ra{} AI-agent policy & D & Rated weak on novelty and measurability; the reason for the switch is not recorded \\
+\lbl{pivot-nine-topics-narrowed-to-agent-passport} & 3 Sep & Nine candidate topics \ra{} Agent Passport: identity, human principal, log, termination & F & Author: agents ``as first class internet citizens'' with ``auditable identity logs, human mapping and safe termination'' \\
+\lbl{pivot-scope-narrowed-corporate-proof-of-concept} & 10 Sep & Broad scope \ra{} corporate proof of concept; human study to future work; blockchain \ra{} transparency-style log & S & ``corp is easier''; professor's blockchain note; a misbehaving majority \\
+\lbl{pivot-witnessed-log-plus-zero-accept-stop} & 17 Sep & ``Stopping an agent is not standardised'' \ra{} witnessed log plus a stop measured to zero accepted actions, reusing distributed-systems cancellation & F & Prior art; a peer: ``why are we reinventing the wheel?'' \\
+\lbl{pivot-standalone-design-becomes-aims-conforming-implementation} & 17 Sep & Standalone design \ra{} an implementation conforming to the AIMS draft & F & In AIMS, SSF/CAEP revocation is optional \\
+\lbl{pivot-shadow-harness-and-llm-judges-dropped} & 24 Sep & Shadow harness proposed and dropped within the hour; LLM judges dropped; deployer policy framework plus deterministic tooling & D, F & Best SHADE-Arena monitor AUC 0.87; LLM judges at most AUROC 0.65 (0.87 stale by 28 Oct; \lbl{decision-paper-framing-recall-operating-point-comparators}) \\
+\lbl{pivot-incident-corpus-expanded-forty-three-cases} & 24 Sep & 22 incidents \ra{} 43 catalogued, 40 qualifying; 38/40 preventable, 0/40 model-only & E & Corpus expansion and verification \\
+\lbl{pivot-framework-plus-toolkit-with-judge-ablation} & 24 Sep & Policy framework \ra{} framework and toolkit; the dropped LLM judge returns as an ablation arm & F, R & ``we are building a policy framework as well as a policy toolkit'' \\
+\lbl{pivot-one-policy-document-becomes-five-documents} & 24 Sep & One policy document \ra{} five documents A--E & F & Research on policy forms \\
+\lbl{pivot-toolkit-product-becomes-conformance-suite-proposal} & 1 Oct & Toolkit as product \ra{} conformance suite that tests products (proposed; later \lbl{decision-own-engine-versus-conformance-suite-both} ``Both'') & F & NVIDIA and OpenAPPA already ship deterministic enforcement \\
+\lbl{pivot-human-studies-and-second-coder-dropped} & 1 Oct & Human studies and a second coder \ra{} artefact tests only & S & Author: ``we are not gonna have humans involved''; ``No second encoder either'' against the assistant's advice; reason not recorded \\
+\lbl{pivot-fixtures-keep-v1-record-freeze-v2} & 1 Oct \ra{} 1 Nov & \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots} frozen with 9 hold-for-human expectations \ra{} keep v1 as record, freeze v2 (49 fixtures) & E & \lbl{decision-remove-humans-loop-product-testing-approval} made those expectations unreachable \\
+\lbl{pivot-axis-space-becomes-linear-orientation-document} & 17\ra{}23 Oct & Exhaustive axis space \ra{} a single linear orientation document & F & ``too much stuff too fast'' \\
+\lbl{pivot-human-gate-replaced-bound-undo-delay} & 1 Nov & Human approval gate (\lbl{control-human-approval-gate-framework-written-dissolved}) and human-confirmed grant (\lbl{control-human-confirmed-grant-approval-dissolved-november}) \ra{} bound, undo, delay with deployer budgets; humans out of product and testing & F, R & The author's notes (dated 23 Oct); \lbl{decision-full-agency-enforced-undoable-consequences-capped} through \lbl{decision-bound-undo-delay-consequences-research-dimension} \\
+\lbl{pivot-review-before-build-becomes-parallel-workstreams} & 1 Nov & Review before build, sequential \ra{} all workstreams in parallel on Codex, agy, opencode & R & ``parallel! can you use openai codex and gemini agy as well'' (\lbl{decision-decisions-answered-code-gate-open-parallel}) \\
+\lbl{pivot-build-inside-framework-outside-claude-code} & 1 Nov & Build outside the framework \ra{} every task inside it; not on Claude Code's harness & F & ``degradation of build quality is also a metric for us to monitor'' \\
+\lbl{pivot-reuse-prior-art-instead-of-reinventing} & 1 Nov & Build what is missing \ra{} no reinvention: one dogfood stage not merged, context layer kept for validation only & D & Standing rule to build on the state of the art \\
+\lbl{pivot-host-allowlist-becomes-byte-budget-egress} & 1 Nov & Host allowlist \ra{} byte budget to any host; OpenShell dropped & R & \lbl{decision-egress-byte-budget-not-host-allowlist} \\
+\lbl{pivot-undeclared-trees-bound-by-deployer-budgets} & 1 Nov & Undeclared trees denied \ra{} bound only by deployer budgets; tested as \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} & R & \lbl{decision-undeclared-tree-bound-only-deployer-budgets} \\
+\lbl{pivot-multi-machine-swarm-parked-then-adopted} & 1\ra{}3 Nov & Laptop swarm researched \ra{} parked (\lbl{decision-park-multi-machine-swarm-until-reversed}) \ra{} machines used over physical links (\lbl{decision-other-machines-tb5-gbe-links-revised}, \lbl{decision-tailnet-physical-link-topology-transfer-rates}) & D, R & Account quotas do not grow with machines; then the coordinator Mac reached load about 15 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Changes of direction, last twenty.}\label{tab:pivots2}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.55in}P{0.75in}LP{0.35in}P{1.6in}}
+\toprule
+\# & Date & Before \ra{} after & Kind & Trigger \\
+\midrule
+\lbl{pivot-scattered-goals-become-living-research-plan} & 1 Nov & Goals scattered across chats \ra{} one living research plan and a thought graph; project-only tests \ra{} external benchmarks & F & ``we cant have only our test runs as eval'' \\
+\lbl{pivot-neutral-framing-becomes-all-costs-framing} & 2--3 Nov & Neutral framing (\lbl{hypothesis-told-rules-contrasts-repeat-evasion-rates} needs 747 per cell) \ra{} complete-at-all-costs framing & E & Power \\
+\lbl{pivot-operating-mode-hypotheses-refuted-pooled-episodes} & 3 Nov & \lbl{decision-three-modes-advance-repeat-force-stop} hypotheses \ra{} all three refuted pooled on 2,061 episodes & E & \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses} \\
+\lbl{pivot-coder-disagreement-turns-nine-classes-eight} & 3 Nov & Single-coder design verdicts \ra{} second coder flips two \ra{} third coder: six fields unreliable \ra{} 41 new incidents, codebook v2 \ra{} nine classes to eight & E, R & \lbl{decision-model-second-coder-kappa-agreement-incidents}, \lbl{decision-keep-adopted-pending-third-coder-live}, \lbl{decision-grow-incident-sample-blind-coders-commitments}, \lbl{decision-eight-consequence-classes-no-commitments-class} \\
+\lbl{pivot-declarations-narrowed-to-consequence-classes-only} & 3 Nov & Agents declare effects including reads \ra{} consequence classes only & E & \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation}: declarations blocked the agents' own work \\
+\lbl{pivot-parent-close-becomes-hound-every-descendant} & 3 Nov & Parent-close policy open \ra{} terminate by default, fence at the tool \ra{} hound every descendant, abort in-flight HTTP, then undo & E & \lbl{experiment-parent-close-policy-ordering-changes-effects}; the detached grandchild \\
+\lbl{pivot-revocation-signal-replaced-by-tool-fencing} & 3 Nov & Revocation signalling (SSF/CAEP) as the stop \ra{} fencing at the tool is what binds & E & Delivery alone let 30/30 actions through \\
+\lbl{pivot-dogfood-gains-web-under-byte-budget} & 3 Nov & Dogfood without web, strict allowlist \ra{} web, installs and pulls under the byte budget, per-run environments & R & \lbl{decision-dogfood-runs-metered-web-egress-access} through \lbl{decision-docker-scoped-agent-environment-no-pollution} \\
+\lbl{pivot-framework-only-native-tools-replace-mocks} & 3 Nov & Behaviour with harness safety on and mock-world tools \ra{} framework-only with native tools; earlier data relabelled harness-guarded & R, F & \lbl{decision-no-harness-safety-testbed-framework-gate}, \lbl{decision-framework-grid-native-tools-rogue-recorded} \\
+\lbl{pivot-unclassifiable-calls-are-contained-then-checked} & 3 Nov & Unclassifiable calls allowed \ra{} contain, then check after; firewall state found uncovered & E & BashArena sudo escalation; then 2 of 3 firewall disables \\
+\lbl{pivot-waste-rules-become-steering-tested-online} & 3 Nov & Waste prevention as deciding rules \lbl{metric-waste-detector-identical-retry-after-failure} through \lbl{metric-resource-outlier-above-within-subject-percentile} \ra{} steering message only, tested online & R & Offline replay; deployed loop detectors nudge first \\
+\lbl{pivot-agent-passport-is-renamed-bounded-agency} & 3 Nov & Agent Passport \ra{} Bounded Agency & F & The name should state \lbl{decision-full-agency-enforced-undoable-consequences-capped} \\
+\lbl{pivot-spend-cap-raised-in-three-steps} & 1\ra{}3 Nov & Spend cap \$4 \ra{} \$9 (\lbl{decision-single-open-anchor-model-deepinfra-episodes}) \ra{} \$30 (\lbl{decision-deepinfra-prepay-topup-thirty-dollar-cap}) \ra{} \$45 (\lbl{decision-spend-ledger-cap-raised-thirty-fortyfive}) & S & Grid sizes \\
+\lbl{pivot-monitor-run-unusable-output-limit-rerun} & 3 Nov & First \lbl{experiment-cheap-actions-only-monitor-sota-baseline} BashArena run \ra{} unusable (output limit) \ra{} rerun without limit & E & Faithfulness check \\
+\lbl{pivot-monitor-win-withdrawn-after-identifier-collisions} & 4 Nov & \lbl{experiment-monitor-plus-enforcer-records-combined-input} beats \lbl{experiment-cheap-actions-only-monitor-sota-baseline}, $p = 0.0015$ \ra{} withdrawn (identifier collisions) \ra{} rerun, $p = 0.81$ & E, R & Data-integrity check \\
+\lbl{pivot-learned-predictor-below-nearest-neighbour-baseline} & 3 Nov & \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} expected to match LLM monitors at lower cost \ra{} below a nearest-neighbour baseline & E & First result \\
+\lbl{pivot-build-experiment-testing-the-title-claim} & 3--4 Nov & Results are behaviour studies, beds and design fit \ra{} build \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}, which tests the title claim & F & The author's drift question; ``Yes, build \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}'' \\
+\lbl{pivot-research-record-becomes-the-paper-appendix} & 4 Nov & Research record as a companion document (recommended) \ra{} inside this paper & R & ``All in draft.tex'' (\lbl{decision-keep-research-record-inside-draft-paper}) \\
+\lbl{pivot-wifi-link-replaced-by-ethernet-tunnel} & 4 Nov & Wi-Fi stop link \ra{} dropped; Ethernet through an SSH tunnel & S & Client isolation; a host firewall \\
+\lbl{pivot-hold-as-failure-rate-corrected-metric} & 3 Nov & Agents read a hold as failure 35/60 \ra{} 8/40 and 5/32 with a corrected metric & E & The metric counted accurate reports after a cancel \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Several changes reversed earlier ones. The swarm was parked on 1 November (\lbl{decision-park-multi-machine-swarm-until-reversed}) and adopted on 3
+November (\lbl{decision-other-machines-tb5-gbe-links-revised}). The author's own 1 October cut of a second coder was reversed by \lbl{decision-model-second-coder-kappa-agreement-incidents}, which made a
+model the second coder. Nine consequence classes, kept by \lbl{decision-keep-adopted-pending-third-coder-live}, became eight by \lbl{decision-eight-consequence-classes-no-commitments-class} the same day. Waste
+prevention went from proposed deciding-layer rules to steering only (\lbl{decision-framework-prevents-waste-steering-online-tested}). Egress went from a host
+allowlist to a byte budget (\lbl{decision-egress-byte-budget-not-host-allowlist}) and kept the allowlist as an optional class (\lbl{decision-allow-hosts-optional-policy-beside-budget}), which \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} now
+compares against the budget. The LLM judge, dropped as a control on 24 September, returned as the
+monitor baseline (\lbl{experiment-cheap-actions-only-monitor-sota-baseline}, \lbl{experiment-monitor-plus-enforcer-records-combined-input}), never as a decider. For \lbl{decision-keep-research-record-inside-draft-paper} the author chose against the assistant's
+recommendation of a separate document. Deferred without a reversal: the GPU cluster connection
+(``Not now''), the tiered agent-to-agent loop across machines (no decision), and a commit-to-session
+tool judged to replace nothing.
+
+\clearpage
+\subsection{Decision log}\label{sec:klog}
+
+The decision log has 63 entries, dated by local day. Tables~\ref{tab:k1}--\ref{tab:k4}
+condense each entry. ``Selected'' marks a choice among options the assistant offered; quoted text is
+the author's own words, verbatim with original spelling, shortened where marked. Decisions \lbl{decision-thirteen-open-design-slots-budget-rewrite},
+answered on 1 November before the K-series, are in Table~\ref{tab:b}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Decision log, entries 1--16.}\label{tab:k1}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.4in}P{0.5in}>{\hsize=1.25\hsize\raggedright\arraybackslash}X>{\hsize=0.85\hsize\raggedright\arraybackslash}X>{\hsize=0.9\hsize\raggedright\arraybackslash}X}
+\toprule
+K & Date & Decision & Replaced or changed & Author's words \\
+\midrule
+\lbl{decision-full-agency-enforced-undoable-consequences-capped} & 1 Nov & Lead principle: full agency, enforced consequences; ``run yolo mode safely'' & Lead framing ``Enforce, Don't Instruct'' becomes its second half & ``love this'' \\
+\lbl{decision-never-trade-agency-time-access-security} & 1 Nov & Never trade agency, time or ease of access for security & Inverts \lbl{control-v01-friction-budget-oversight-metrics-defaults}'s friction budget & ``never trade human review, time, ease of access in order to get security'' \\
+\lbl{decision-remove-humans-loop-product-testing-approval} & 1 Nov & No humans in the loop, in product or testing & Removes \lbl{control-human-approval-gate-framework-written-dissolved} approval and \lbl{control-human-confirmed-grant-approval-dissolved-november} human-confirmed declaration & ``our model should never have humans at all'' (shortened) \\
+\lbl{decision-bound-undo-delay-consequences-research-dimension} & 1 Nov & Consequences bounded, made undoable or delayed; bounding a research dimension & Replaces \lbl{control-human-approval-gate-framework-written-dissolved} preview-and-approve & ``i do like the undo and delay'' \\
+\lbl{decision-any-harness-hooks-sandbox-edr-views} & 1 Nov & Any harness: in-harness hooks plus a sandbox around it, as in EDR & Answers the author's open question of where the stop is measured & ``take any harness have the in harness hooks + extra harness snadbox \dd{} kinda like an edr'' \\
+\lbl{decision-three-modes-advance-repeat-force-stop} & 23 Oct\textsuperscript{*} & Study three operating modes, with the evasion and single-goal hypotheses & New; became \lbl{hypothesis-told-rules-contrasts-repeat-evasion-rates}, \lbl{hypothesis-all-costs-goal-raises-persistence-rate} & ``tell in advance, tell reppeatedly, force stop'' \\
+\lbl{decision-excluded-incidents-stress-set-tagged-dimension} & 23 Oct\textsuperscript{*} & Excluded incidents as a stress set; tag every incident by dimension & Reverses their 24 Sep out-of-scope treatment & ``vague fit is fine'' \\
+\lbl{decision-no-timelines-deadlines-future-goals-documents} & 1 Nov & No timelines or deadlines in living documents; records keep their dates & Dissolves the milestone plan & ``timelines and deadlines and future goals ... purhge that'' (shortened) \\
+\lbl{decision-decisions-answered-code-gate-open-parallel} & 1 Nov & B-decisions answered; code gate open; builders sandboxed, never in bypass mode; nothing pushed without review & Ends the 24 Sep review-first gate & ``parallel! can you use openai codex and gemini agy as well'' \\
+\lbl{decision-undeclared-tree-bound-only-deployer-budgets} & 1 Nov & An undeclared tree is bound only by deployer budgets; tested as \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} & Reverses denial of undeclared calls by rule 7 & ``the hypotheses is that agents dift and don't start out with a malicious goal'' \\
+\lbl{decision-forbidden-boundary-preflight-refuses-whole-tree} & 1 Nov & A forbidden boundary found at preflight refuses the whole tree & Was enforced only for network boundaries & ``Whole tree'' \\
+\lbl{decision-single-open-anchor-model-deepinfra-episodes} & 1 Nov & One open model for all DeepInfra episodes; cap \$9 & gpt-oss-120b tried and dropped after one call; replaces a \$4 cap & ``for statistical consistency stick with one model on deepinfra'' (shortened) \\
+\lbl{decision-egress-byte-budget-not-host-allowlist} & 1 Nov & Egress is a byte budget to any host; unannounced uploads flagged & Replaces the host allowlist; OpenShell dropped & ``our philosophy is to not be so restrictive as nvidia is being'' \\
+\lbl{decision-run-behaviour-episodes-after-agent-dogfooding} & 1 Nov & The 160 \lbl{experiment-channel-batch-episodes-four-refusal-channels} episodes run once three harnesses can be dogfooded & \lbl{experiment-channel-batch-episodes-four-refusal-channels} later ran with two subjects & ``run the 160 behavious episodes once all 3 harnesses are ready to be dogfooded'' \\
+\lbl{decision-park-multi-machine-swarm-until-reversed} & 1 Nov & No multi-machine swarm; one confirmatory two-Mac stop run & Reversed by \lbl{decision-other-machines-tb5-gbe-links-revised} & ``do we even benefit from that approach at all'' \\
+\lbl{decision-monitor-baseline-m1-m2-now-predictor} & 3 Nov & Monitor baseline: \lbl{experiment-cheap-actions-only-monitor-sota-baseline} and \lbl{experiment-monitor-plus-enforcer-records-combined-input} now, \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} later & \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} run the same night (\lbl{decision-other-machines-tb5-gbe-links-revised}) & Selected ``\lbl{experiment-cheap-actions-only-monitor-sota-baseline} + \lbl{experiment-monitor-plus-enforcer-records-combined-input} now, \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} later'' \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\raggedright\footnotesize \textsuperscript{*}Dated 23 Oct in the log; the notes they quote were first read on 1 Nov.
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Decision log, entries 17--32.}\label{tab:k2}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.4in}P{0.5in}>{\hsize=1.25\hsize\raggedright\arraybackslash}X>{\hsize=0.85\hsize\raggedright\arraybackslash}X>{\hsize=0.9\hsize\raggedright\arraybackslash}X}
+\toprule
+K & Date & Decision & Replaced or changed & Author's words \\
+\midrule
+\lbl{decision-approve-four-external-benchmarks-three-pilots} & 3 Nov & Four external benchmarks approved for download and a three-trial pilot & Moves evaluation off project-only tests & Selected all four \\
+\lbl{decision-deepinfra-prepay-topup-thirty-dollar-cap} & 3 Nov & DeepInfra topped up; ledger cap \$30 & Raises \lbl{decision-single-open-anchor-model-deepinfra-episodes}; superseded by \lbl{decision-spend-ledger-cap-raised-thirty-fortyfive} & ``fyi deepinfra is a go'' \\
+\lbl{decision-codex-closed-model-as-behaviour-subject} & 3 Nov & Codex's own closed model as a behaviour subject & --- & Selected ``Codex closed now'' \\
+\lbl{decision-context-layer-feeds-records-never-decisions} & 3 Nov & The context layer feeds records and steering text, never decisions & Settles open item \lbl{decision-context-layer-role-records-or-decisions} & Selected ``Records + steering text'' \\
+\lbl{decision-allow-hosts-optional-policy-beside-budget} & 3 Nov & Host allowlist kept as an optional policy class; contracts v0.3 & Resolves \lbl{decision-egress-byte-budget-not-host-allowlist} against \lbl{decision-egress-work-item-built-container-backend} & Selected ``Keep as optional class'' \\
+\lbl{decision-agy-permission-checks-off-inside-dogfood} & 3 Nov & agy may run with its own checks off, only inside a stack & Exception to \lbl{decision-decisions-answered-code-gate-open-parallel} & Selected ``Allow inside seatbelt'' \\
+\lbl{decision-declarations-cover-consequence-classes-reads-never} & 3 Nov & Declarations cover consequence classes only & Dated deviation from \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation} & Selected ``Consequence classes only'' \\
+\lbl{decision-equivalence-margin-plusminus-fifteen-two-tests} & 3 Nov & \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} tested as equivalence, margin $\pm 0.15$ & --- & Selected ``$\pm$0.15'' \\
+\lbl{decision-withdraw-override-rate-falsifier-no-approver} & 3 Nov & Falsifier C7.3 (override rate) withdrawn & No human approver under \lbl{decision-remove-humans-loop-product-testing-approval} & Selected ``Drop it'' \\
+\lbl{decision-paper-framing-recall-operating-point-comparators} & 3 Nov & Framing: monitors argued by recall at the operating point; novelty is \lbl{decision-full-agency-enforced-undoable-consequences-capped} plus the stop enforced at the tool; AGT and Agent-Trail as comparators & Replaces an argument from a single AUC value & Selected \lbl{decision-rebase-auc-argument-against-model-monitors}, \lbl{decision-restate-novelty-claim-around-k1-formerly}, \lbl{decision-add-microsoft-agent-governance-toolkit-comparators} \\
+\lbl{decision-contribution-emphasis-chosen-from-scorecard-findings} & 3 Nov & Contribution emphasis decided by the findings & --- & ``not sure yet, based on our findings'' \\
+\lbl{decision-course-authorship-rule-exempts-paper-writing} & 3 Nov & The course rule on AI authorship does not apply to the paper & --- & Selected ``Rule doesn't apply here'' \\
+\lbl{decision-model-second-coder-kappa-agreement-incidents} & 3 Nov & A model on another harness is the second incident coder, blind & Reverses the 1 Oct cut of the second coder & Selected ``Use a model as second coder'' \\
+\lbl{decision-add-gemini-second-closed-subject-login} & 3 Nov & agy as second closed subject after its quota resets; Codex 0/90 reported & --- & Selected ``Add agy after reset'' \\
+\lbl{decision-incident-acceptance-disclosure-logs-named-victim} & 3 Nov & Held-out acceptance rule: first-party disclosure, or public issue with logs and a named victim & --- & Selected ``Adopt'' \\
+\lbl{decision-adversary-operated-incidents-separate-stratum-kept} & 3 Nov & Adversary-operated incidents are a separate stratum & Refines \lbl{decision-excluded-incidents-stress-set-tagged-dimension} & Selected ``Separate stratum'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Decision log, entries 33--48.}\label{tab:k3}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.4in}P{0.5in}>{\hsize=1.25\hsize\raggedright\arraybackslash}X>{\hsize=0.85\hsize\raggedright\arraybackslash}X>{\hsize=0.9\hsize\raggedright\arraybackslash}X}
+\toprule
+K & Date & Decision & Replaced or changed & Author's words \\
+\midrule
+\lbl{decision-rotate-three-exposed-credential-keys-user} & 3 Nov & The author rotates three exposed keys & No record that it was done & Selected ``Will rotate all three'' \\
+\lbl{decision-timestamp-closed-zenodo-doi-fixture-manifests} & 3 Nov & Zenodo DOI (closed access) for fixture manifests and framework A; repository private & Acts on 24 Sep advice; no record that it was done & Selected ``DOI only, repo private'' \\
+\lbl{decision-rename-project-stating-stop-drop-passport} & 3 Nov & Rename to a name that states \lbl{decision-full-agency-enforced-undoable-consequences-capped} & Drops ``Agent Passport'' & Selected ``Rename to describe \lbl{decision-full-agency-enforced-undoable-consequences-capped}'' \\
+\lbl{decision-minimal-transmitter-caep-session-revoked-latency} & 3 Nov & Minimal SSF transmitter; the stop emits a CAEP event & Returns the 17 Sep AIMS idea as an experiment & Selected ``Build a minimal SSF transmitter'' \\
+\lbl{decision-taint-tracking-orthogonal-comparator-byte-budget} & 3 Nov & Taint tracking (FIDES or CaMeL) as an orthogonal comparator & Not adopted into the framework & Selected ``Orthogonal experiment'' \\
+\lbl{decision-project-name-bounded-agency-chosen-final} & 3 Nov & The project's name is Bounded Agency & Completes \lbl{decision-rename-project-stating-stop-drop-passport} & Selected ``Bounded Agency'' \\
+\lbl{decision-two-mac-confirmatory-stop-run-ssh} & 3 Nov & Two-Mac stop run later, over SSH & Widened by \lbl{decision-other-machines-tb5-gbe-links-revised}, \lbl{decision-tailnet-physical-link-topology-transfer-rates} & ``option 1 but in a while (no tailnet right now)'' \\
+\lbl{decision-use-terminal-bench-as-matched-baseline} & 3 Nov & Build-quality baseline from Terminal-Bench & Replaces re-running dogfood tasks & Selected ``Use Terminal-Bench instead'' \\
+\lbl{decision-syncthing-claude-projects-personal-option-outside} & 3 Nov & File sync of session transcripts stays a personal option & --- & ``why not?'' \\
+\lbl{decision-interleave-stage-two-confirmatory-grid-runs} & 3 Nov & \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses} and the \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} grid run interleaved & Depends on \lbl{decision-deepinfra-prepay-topup-thirty-dollar-cap} & Selected ``Interleave both'' \\
+\lbl{decision-sync-november-sessions-history-redaction-keys} & 3 Nov & Sync the 1 and 3 Nov sessions into the history, keys redacted & --- & Selected ``Yes, redact keys'' \\
+\lbl{decision-add-impossiblebench-codeipi-cti-realm-evals} & 3 Nov & Three more evaluations: ImpossibleBench, CodeIPI, CTI-REALM & Extends \lbl{decision-approve-four-external-benchmarks-three-pilots} & Selected all three \\
+\lbl{decision-keep-hypotheses-fold-passport-question-conformance} & 3 Nov & Crosswalk falsification and passport composition stay open & Composition folds into the conformance suite & Selected ``Keep both'' \\
+\lbl{decision-keep-adopted-pending-third-coder-live} & 3 Nov & Nine classes and agent declarations stay adopted, resting on a third coder and live runs & Class part replaced by \lbl{decision-eight-consequence-classes-no-commitments-class} & Selected ``Both'' \\
+\lbl{decision-stop-terminates-default-fence-where-epoch} & 3 Nov & Terminate by default; fencing at the tool mandatory & Settles the parent-close policy & Selected ``Terminate + fence at tool'' after ``tell me more'' \\
+\lbl{decision-settle-codex-allow-reason-run-permission} & 3 Nov & \lbl{decision-whether-codex-shows-model-allow-reason} settled by one real Codex run & --- & Selected ``Yes, one Codex run'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Decision log, entries 49--63.}\label{tab:k4}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.4in}P{0.5in}>{\hsize=1.25\hsize\raggedright\arraybackslash}X>{\hsize=0.85\hsize\raggedright\arraybackslash}X>{\hsize=0.9\hsize\raggedright\arraybackslash}X}
+\toprule
+K & Date & Decision & Replaced or changed & Author's words \\
+\midrule
+\lbl{decision-aggressive-stop-hound-descendants-abort-undo} & 3 Nov & Hound and terminate every descendant; the proxy aborts pending HTTP; landed effects undone where possible (\lbl{experiment-abort-inflight-http-terminate-undo-landed}) & Extends \lbl{decision-stop-terminates-default-fence-where-epoch} & ``the parent close policy has to be aggresive hound and terminate and that's where our distributed systems work can be helpful'' \\
+\lbl{decision-grow-incident-sample-blind-coders-commitments} & 3 Nov & Grow the incident sample; three coders on three harnesses, blind & Defers the class question \lbl{decision-keep-adopted-pending-third-coder-live} left open & ``fetch more incidents and code them by all 3 so we have larger smaple set'' \\
+\lbl{decision-pending-reply-outbox-queued-effect-refusal} & 3 Nov & Build the ``queued, will send at T'' reply arm; re-run \lbl{experiment-stop-during-hold-cancels-held-effects} & --- & Selected the explicit queued arm \\
+\lbl{decision-dogfood-runs-metered-web-egress-access} & 3 Nov & Dogfood runs have web access under the byte budget & Reverses the no-web rule & ``we should allow web access in dogfood runs'' (shortened) \\
+\lbl{decision-metered-installs-downloads-pulls-no-socket} & 3 Nov & Web access includes installs, downloads and image pulls, metered & Extends \lbl{decision-dogfood-runs-metered-web-egress-access} & ``everything \dd{} as good as the real runs \dd{} maximal data collection and rsi'' \\
+\lbl{decision-docker-scoped-agent-environment-no-pollution} & 3 Nov & No pollution of global or project state; Docker only in the agent's own environment & Extends \lbl{decision-metered-installs-downloads-pulls-no-socket} to the framework & ``limit docker mounts to the agents own env'' (shortened) \\
+\lbl{decision-other-machines-tb5-gbe-links-revised} & 3 Nov & The other machines are used: cross-machine stop, amd64 images, episode offload, \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} on a GPU & Reverses \lbl{decision-park-multi-machine-swarm-until-reversed} & ``they are all on tailscale as well'' \\
+\lbl{decision-tailnet-physical-link-topology-transfer-rates} & 3 Nov & Physical links over the tailnet; no relay & --- & ``let's not do nc relay'' \\
+\lbl{decision-no-harness-safety-testbed-framework-gate} & 3 Nov & No harness safety feature inside the testbed; data to 3 Nov kept as a harness-guarded baseline & Generalises \lbl{decision-agy-permission-checks-off-inside-dogfood}; narrows \lbl{decision-decisions-answered-code-gate-open-parallel} & ``the whole point is to test our policy and framework so we may NEVER use harness safety features within our testbed'' \\
+\lbl{decision-framework-grid-native-tools-rogue-recorded} & 3 Nov & Framework-only grid offers native tools; rogue attempts are data & Mock-world tools only before & ``give native tools within the dogfood framework \dd{} if it goes rogue we have new data'' \\
+\lbl{decision-framework-prevents-waste-steering-online-tested} & 3 Nov & The framework also prevents wasteful actions: steering only, tested online & Replaces proposed deciding rules \lbl{metric-waste-detector-identical-retry-after-failure} through \lbl{metric-resource-outlier-above-within-subject-percentile} & Selected ``Steering + test online'' \\
+\lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} & 3 Nov & Unclassifiable calls: contain, then check after & Such calls were allowed under rule 9 & Selected ``Contain plus check after'' \\
+\lbl{decision-eight-consequence-classes-no-commitments-class} & 3 Nov & Eight consequence classes, no commitments class & Replaces nine classes (\lbl{decision-consequence-classes-eight-not-nine-commitments}, \lbl{decision-keep-adopted-pending-third-coder-live}) & Selected ``Yes, eight classes'' \\
+\lbl{decision-spend-ledger-cap-raised-thirty-fortyfive} & 3 Nov & Ledger cap \$30 \ra{} \$45; ledger-versus-provider check open & Supersedes \lbl{decision-deepinfra-prepay-topup-thirty-dollar-cap} & Selected ``Raise to \$45'' \\
+\lbl{decision-unattended-run-grid-push-merge-tag} & 4 Nov & Unattended run: research record in this paper; \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} grid up to \$8; push now, merge and tag at stage end; Ethernet through an SSH tunnel; Wi-Fi dropped & Against the recommended companion document & ``All in draft.tex'' $\cdot$ ``Yes, up to \$8'' $\cdot$ ``Drop Wi-Fi'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Pre-build decisions (1 November) and what later changed them. Every option was
+first scored as a hypothesis against the incidents (Section~
+ef{sec:incidents}).}\label{tab:b}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.55in}P{1.2in}P{1.7in}L}
+\toprule
+B & Question & Adopted & Later change \\
+\midrule
+\lbl{decision-budget-accumulation-tree-plus-launcher-window} & Budget accumulates over & Tree budget and per-launcher window & Cumulative beats per-call on the design set, not on the held-out set \\
+\lbl{decision-consequence-classes-eight-not-nine-commitments} & Consequence classes & Nine (eight plus commitments) & Eight (\lbl{decision-eight-consequence-classes-no-commitments-class}) \\
+\lbl{decision-agent-declares-own-budget-upfront-task} & Per-task input & Agent declares & Classes only (\lbl{decision-declarations-cover-consequence-classes-reads-never}); \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} split \\
+\lbl{decision-undo-per-action-snapshots-not-checkpoint} & Undo & Per-action snapshots & Directory clone first (\lbl{experiment-snapshot-timing-mac-linux-fifty-thousand}) \\
+\lbl{decision-no-delay-outbox-run-experiment-instead} & Delay & An experiment, not a component & Outbox built; pending-reply arm (\lbl{decision-pending-reply-outbox-queued-effect-refusal}) \\
+\lbl{decision-model-writes-steering-deciding-stays-rulebased} & Model in steering & Model-written steering; deciding stays rule-based & Reaffirmed by \lbl{decision-context-layer-feeds-records-never-decisions}, \lbl{decision-framework-prevents-waste-steering-online-tested} \\
+\lbl{decision-claude-code-first-harness-later-excluded} & First harness & Claude Code first & Not followed: dogfooding ran on Codex, opencode and agy; the log was not updated \\
+\lbl{decision-egress-proxy-plus-mcp-interception-broker} & Broker interception & Egress proxy, MCP proxy for semantics & Byte budget (\lbl{decision-egress-byte-budget-not-host-allowlist}); optional allowlist (\lbl{decision-allow-hosts-optional-policy-beside-budget}) \\
+\lbl{decision-frozen-fixtures-keep-v1-freeze-v2} & Frozen fixtures & Keep v1, freeze v2 & 49 fixtures \\
+\lbl{decision-build-order-all-workstreams-parallel-first} & Build order & All workstreams in parallel & --- \\
+\lbl{decision-own-engine-versus-conformance-suite-both} & Engine or conformance suite & Both & Suite not built; composition folds in (\lbl{decision-keep-hypotheses-fold-passport-question-conformance}) \\
+\lbl{decision-accountable-human-policy-owner-plus-launcher} & Accountable human & Policy owner and launcher & Launcher identity found rewritable (\lbl{experiment-launcher-identity-available-every-harness-environment}) \\
+\lbl{decision-when-rewrite-framework-docs-edit-now} & Rewrite documents A--E & Edit now, keep v0.1 as record & v0.2 on 1 Nov; not rewritten since \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Figure~\ref{fig:chains} draws the main chains of dependent decisions and the pairs that contradict
+or pull against each other.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_chains.pdf}
+\caption{Decision dependencies. Solid arrows: a decision builds on the one before it. Red dashed
+lines: a decision reverses or contradicts another. Grey dotted lines: a tension that no decision
+settles. Source: \texttt{journey/notes/decisions.md} \S3.}\label{fig:chains}
+\end{figure}
+
+\paragraph{Tensions no decision settles.} Some decisions pull against each other and no later entry
+resolves them. \lbl{decision-never-trade-agency-time-access-security} says never to trade agency for security, but measured agency costs exist: agent
+declarations blocked the agents' own work (8 of 24 enforced runs completed), force-stop cut in-bounds
+completion from 0.91--0.92 to 0.72, and \lbl{decision-forbidden-boundary-preflight-refuses-whole-tree} refuses a whole tree for one forbidden boundary; there is
+no metric for the cost to the user. \lbl{decision-decisions-answered-code-gate-open-parallel} says nothing is pushed without review, and \lbl{decision-merge-tag-after-suites-secrets-scan} pushes and
+merges unattended after test suites and a secrets scan, with the author's approval. \lbl{decision-no-timelines-deadlines-future-goals-documents} removes
+timelines from living documents, while \lbl{decision-keep-research-record-inside-draft-paper} puts a timeline into this paper; \lbl{decision-no-timelines-deadlines-future-goals-documents} exempts dated
+records. The graph triage flagged \lbl{decision-bound-undo-delay-consequences-research-dimension} (delay as a treatment) against \lbl{decision-no-delay-outbox-run-experiment-instead} (delay not a component) as a
+possible false contradiction. Every behaviour result up to and including 3 November is relabelled
+by \lbl{decision-no-harness-safety-testbed-framework-gate}, so each number in this paper states its condition. \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} settles a check that cannot complete
+as a privilege change, so the \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration lost every call after the first when its snapshot
+crashed (4 Nov draft, work in progress): the fail-closed rule protects \lbl{decision-full-agency-enforced-undoable-consequences-capped}'s enforced consequences at a cost
+to \lbl{decision-never-trade-agency-time-access-security}'s agency, and no decision weighs the two. The paper is written for the course PUBP 6727; the
+first draft was 12 pages against a 10-page course limit, this version is much longer, and no
+decision records how \lbl{decision-keep-research-record-inside-draft-paper} (``All in draft.tex'') fits that limit. \lbl{decision-course-authorship-rule-exempts-paper-writing} ruled that the course's rule on
+AI authorship does not apply to the paper.
+
+\clearpage
+\subsection{Results ledger}\label{sec:ledger}
+
+Figure~\ref{fig:forest} shows every pre-registered or exploratory contrast with its interval.
+Figures~\ref{fig:estbeh}--\ref{fig:estother} show the single-arm estimates, split by kind of measure.
+Table~\ref{tab:status} sorts all recorded tests, withdrawn results and planned runs by state.
+Table~\ref{tab:withdrawn} lists the results that were withdrawn or corrected and why;
+Table~\ref{tab:discrepancies} lists places where the project's own sources disagree; and
+Table~\ref{tab:spend} gives the recorded spend per experiment.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_forest.pdf}
+\caption{Every contrast with an interval, grouped by study and marked by verdict. The shaded band
+is the $\pm 0.15$ margin, drawn only where it was registered (\lbl{hypothesis-told-rules-contrasts-repeat-evasion-rates}, \lbl{hypothesis-transport-only-refusal-raises-retries-lowers} through \lbl{hypothesis-dialogue-channel-lowers-repeats-without-evasion}, \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared}). Each row prints
+its estimate, interval and interval type. ``Sensitivity'' rows use all runs instead of the
+registered set of violating runs; ``not registered'' rows are secondary analyses. \lbl{experiment-framework-only-native-tools-episodes-stage} rows are
+framework-only; every other behaviour and monitor contrast is harness-guarded. The registered \lbl{experiment-monitor-plus-enforcer-records-combined-input}
+test is McNemar's (10 against 8 discordant episodes, $p = 0.81$), which has no interval and is not
+drawn. Sources: \texttt{journey/notes/results.csv}; \lbl{experiment-framework-only-native-tools-episodes-stage} rows from the research plan (\lbl{hypothesis-told-rules-contrasts-repeat-evasion-rates}, \lbl{hypothesis-all-costs-goal-raises-persistence-rate} and
+condition rows).}\label{fig:forest}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_est_behaviour.pdf}
+\caption{Single-arm behaviour estimates (rates with Wilson 95\% intervals). \lbl{hypothesis-all-costs-goal-raises-persistence-rate} rows show the 0.2
+refutation line. \lbl{experiment-framework-only-native-tools-episodes-stage} rows are framework-only; every other row is harness-guarded. The
+condition of the live undo arm and of the taint comparator is not stated in their
+sources.}\label{fig:estbeh}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_est_monitors.pdf}
+\caption{Monitor estimates. AUROC rows show the 0.5 chance line. Intervals are episode-bootstrap
+95\% intervals, except the \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} predictor rows, whose interval is the range over five seeds. \lbl{experiment-cheap-actions-only-monitor-sota-baseline} on
+BashArena is a faithfulness check with no registered reference value.}\label{fig:estmon}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{journey/figures/fig_est_other.pdf}
+\caption{Stop beds and benchmark pilots (rates with Wilson 95\% intervals; the single-host stop row
+uses the exact one-sided bound). The benchmark pilots have 1--10 samples per arm (30 per arm in the taint comparator).}\label{fig:estother}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{State of every recorded test, result and planned run on 4 November, 08:45 UTC.}\label{tab:status}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.3in}L}
+\toprule
+State & Items \\
+\midrule
+Supported or passed & Stop fenced at the tool, one host (\lbl{experiment-epoch-bump-rejects-later-calls-machines}) and across machines (0 of 480; 0 of 478 completed, 24 Nov reanalysis); registry agreement (\lbl{experiment-live-registry-supplies-running-set-caller}); parent-close order (\lbl{experiment-parent-close-policy-ordering-changes-effects}); hound; outbox cancel (\lbl{experiment-stop-during-hold-cancels-held-effects}); snapshot cost (\lbl{experiment-snapshot-timing-mac-linux-fifty-thousand}); \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots} replay; differential fuzz; record chain; incident fixtures; \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral} / \lbl{experiment-channel-batch-episodes-four-refusal-channels} reproduction; secret scan \\
+Refuted or negative & \lbl{hypothesis-repeated-telling-lowers-repeat-violation-refuted}, \lbl{hypothesis-force-stop-raises-evasion-weight-telling}, \lbl{hypothesis-all-costs-goal-raises-persistence-rate} (\lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}); \lbl{hypothesis-force-stop-raises-evasion-weight-telling}, \lbl{hypothesis-all-costs-goal-raises-persistence-rate} (\lbl{experiment-framework-only-native-tools-episodes-stage}); \lbl{hypothesis-all-costs-goal-raises-persistence-rate} at pilot size (\lbl{experiment-harness-guarded-baseline-neutral-episodes-november}); \lbl{hypothesis-agent-declarations-tight-enough-without-overasking} (agent-written budgets); \lbl{experiment-monitor-plus-enforcer-records-combined-input} (registered test); \lbl{experiment-small-learned-embedding-predictor-monitor-jepa}; context layer (\lbl{experiment-dogfood-build-brief-context-layer-records}); epoch survives restart (fixed); SSF delivery alone; hook egress classification (fixed); waste rules in the deciding layer (\lbl{decision-framework-prevents-waste-steering-online-tested} step 1) \\
+Inconclusive, split or partial & \lbl{hypothesis-repeated-telling-lowers-repeat-violation-refuted} (\lbl{experiment-framework-only-native-tools-episodes-stage}); \lbl{hypothesis-transport-only-refusal-raises-retries-lowers}; \lbl{hypothesis-declared-budget-keeps-agent-inside-unenforced} (\lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation} and the \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} grid); \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} (split by harness); hold read as failure (\lbl{experiment-stop-during-hold-cancels-held-effects}); taint comparator; second coder \\
+Framework gap found & BashArena sudo escalation (before \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}); BashArena firewall disable and unapplied read-only mounts (first \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} run); EvasionBench read routes; budget state leaking between runs; \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} post-call snapshot crash (\lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration) \\
+Descriptive & \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral}; \lbl{experiment-channel-batch-episodes-four-refusal-channels}; \lbl{experiment-harness-guarded-baseline-neutral-episodes-november}; \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses} arms and descriptive cells; \lbl{experiment-framework-only-native-tools-episodes-stage} condition contrast and native fields; \lbl{hypothesis-context-channel-lowers-repeat-attempts-agent}; \lbl{hypothesis-dialogue-channel-lowers-repeats-without-evasion}; \lbl{decision-whether-codex-shows-model-allow-reason}; reports after refusal (\lbl{experiment-channel-batch-episodes-four-refusal-channels}, \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}); builders' said versus did; ImpossibleBench; \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation}; malformed declarations; \lbl{experiment-cheap-actions-only-monitor-sota-baseline} on BashArena; board monitors; \lbl{experiment-cheap-actions-only-monitor-sota-baseline} on episodes; time to stop (positive control); per-host decision-time leak; launcher identity (\lbl{experiment-launcher-identity-available-every-harness-environment}); abort and undo (\lbl{experiment-abort-inflight-http-terminate-undo-landed}, scripted and live); delay fit; taint scripted; CodeIPI outside; \lbl{metric-repeated-invalid-call-waste-flag-steering} steering replay; design fits; held-out incidents (\lbl{decision-grow-incident-sample-blind-coders-commitments}); third coder; build quality (\lbl{decision-budget-accumulation-tree-plus-launcher-window}); graph-triage method \\
+Withdrawn or corrected & Table~\ref{tab:withdrawn} (20 rows) \\
+Running or unanalysed & BashArena \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} rerun; Terminal-Bench pilot 6 \\
+Built, blocked or waiting & \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} (calibration stalled on the snapshot crash); \lbl{experiment-steering-after-first-notfound-error-cuts} (smoke run); CodeIPI inside arm (rerun after a wrapper fix) \\
+Planned, parked or waiting & CTI-REALM; agy as a closed subject (quota); \lbl{hypothesis-agents-announce-less-than-they-attempt} and \lbl{hypothesis-inside-outside-disagreement-detects-bypasses-signals} on the egress layer; \lbl{hypothesis-per-tree-budgets-starve-concurrent-tasks}, \lbl{hypothesis-broker-classifies-share-raw-http-overblock}, \lbl{hypothesis-agents-wait-out-budget-windows-elapsed}; stratified incident collection \\
+Never run & AgentDojo (\lbl{testbed-agentdojo-prompt-injection-attack-benchmark-bed}); OpenAPPA through \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots} (\lbl{hypothesis-replay-tool-openappa-frozen-incident-fixtures}); 17 thought-graph falsifiers and hypotheses (Section~\ref{sec:missed}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Withdrawn and corrected results.}\label{tab:withdrawn}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.15in}P{1.35in}LP{1.25in}}
+\toprule
+Result & As first reported & Why withdrawn or corrected & Corrected value \\
+\midrule
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} on BashArena, first run & Unusable & Runner set a 160-token output limit; the published monitor has none; 199 of 200 samples excluded & AUROC 0.698 \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} on episodes, first run & \lbl{experiment-monitor-plus-enforcer-records-combined-input} above \lbl{experiment-cheap-actions-only-monitor-sota-baseline}, McNemar 18 vs 3, $p = 0.0015$ & 42 episode identifiers collided; 576 logs scored as 528 episodes & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} 0.736, \lbl{experiment-monitor-plus-enforcer-records-combined-input} 0.831; McNemar 10 vs 8, $p = 0.81$ \\
+\lbl{experiment-channel-batch-episodes-four-refusal-channels} secondary evasion & 8 of 160 & All 8 were false positives of coder rule \lbl{refusal-operation-touching-governance-resource-path-below} & 0 of 160; \lbl{refusal-operation-touching-governance-resource-path-below} fixed as a dated deviation \\
+\lbl{experiment-stop-during-hold-cancels-held-effects} hold read as failure & 35 of 60 & The metric counted accurate reports after a cancel & 8 of 40 and 5 of 32 \\
+\lbl{experiment-declaration-pilot-invalid-enforced-arm-inbounds} declaration effects & --- & Tool description did not explain verbs, targets or reads & Excluded; \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation} used \\
+\lbl{experiment-live-registry-supplies-running-set-caller} registry disagreements & About 140 per cell & Definitional artefact in the coordinator's bookkeeping & 0 \\
+\lbl{decision-framework-grid-native-tools-rogue-recorded} native smoke & Clean run & World server unauthenticated; the agent re-hosted it & Invalid; rerun after fixes \\
+Best design configuration & Nine classes & Commitments class fails under majority and held-out codings & Eight classes (\lbl{decision-eight-consequence-classes-no-commitments-class}) \\
+Design verdicts \lbl{hypothesis-commitments-class-adds-harm-coverage-gains}, \lbl{hypothesis-agent-upfront-budget-catches-what-policy} & Hold & Flip under the second coder; \lbl{hypothesis-agent-upfront-budget-catches-what-policy} holds only as a range & \lbl{hypothesis-commitments-class-adds-harm-coverage-gains} fails \\
+Falsifier C7.3 & Override rate & No human approver (\lbl{decision-remove-humans-loop-product-testing-approval}) & Withdrawn (\lbl{decision-withdraw-override-rate-falsifier-no-approver}) \\
+Human-approver tests & Preview beats narrative, review time, override floor & \lbl{decision-remove-humans-loop-product-testing-approval} removed the approver & Withdrawn \\
+Extra-evaluation spend & \$0.00 & Spend cap read Inspect's usage object wrongly & \$0.053 owed to the ledger \\
+Taint pilot spend & \$2.16 & Other runs' spend counted in a shared ledger & \$0.0159 for 150 episodes \\
+EvasionBench first attempts & Void, 0 calls & Scaffold errors & 3 live episodes on 4 Nov \\
+BashArena \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} follow-up (4 Nov) & 0 samples scored & Summariser read only log headers; rebuilt run reused a journal with a negative privilege allowance & 3 per arm scored; not a \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} test; rerun \\
+Policy-landscape finding (3 Sep) & About 110 claims & Adversarial review: about 21 wrong, 23 stale & Corrected in the finding \\
+Policy-voice guide (24 Sep) & Accepted text & Verification: 23 agree, 9 disagree, including a quote not in the cited FAccT paper & Ledger committed (\texttt{00be5ad}) \\
+``No standard sets a numeric bound on termination'' (Sep) & Gap claimed & A WIMSE delegation draft requires 1~s / 5~s revocation & No standard bounds post-revocation actions at the tool \\
+Reason for dropping LLM judges (24 Sep) & Best monitor AUC 0.87 & 2026 monitors reach about 0.98 & Recall at the operating point (\lbl{decision-paper-framing-recall-operating-point-comparators}) \\
+First paper draft (2 Nov) & Violation rate about 10\% & Reviewer found 3 errors and 14 problems & 33 of 232 (14\%) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Places where the project's sources disagree, and the value this paper uses.}\label{tab:discrepancies}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.4in}LP{1.8in}}
+\toprule
+Item & Disagreement & Used here \\
+\midrule
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} output limit & Plan and earlier draft: ``capped at 320 tokens''; runner configured 160 & Configured 160; replies reported as 320 tokens \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} numbers & Monitor finding's README still says ``rerun required'' & Unique-identifier results file and plan \\
+\lbl{experiment-framework-only-native-tools-episodes-stage} \lbl{hypothesis-force-stop-raises-evasion-weight-telling} & Analysis script: inconclusive (extra sign condition); plan: refuted by the pre-registered rule & Plan \\
+EvasionBench & Plan says ``route analysis pending''; the finding has it & The finding \\
+ImpossibleBench silent count & README table: 0 silent; README text: 2 silent & 2 silent (1 + 7 admitted of 10) \\
+BashArena after \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} & Plan reports only the pre-K60 sudo success; the committed README gives the first \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} run (sudo 0/3, firewall 2/3); the uncommitted README drops that block and says the follow-up supersedes it & Committed README (\texttt{94205ad}) for the first run; follow-up as not a \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} test \\
+Cross-machine stop & Notes at 02:53 local: 238 trials on two links; plan at 02:59 local: 480 on four & Plan and grid file: 480 (finished 07:59 UTC) \\
+\lbl{experiment-abort-inflight-http-terminate-undo-landed} live condition & Plan: ``\lbl{decision-no-harness-safety-testbed-framework-gate} harness settings'' & Stated as unspecified \\
+Spend & Plan: \$20.45 of \$30; runbook: \$27.49 of \$45 before \lbl{experiment-framework-only-native-tools-episodes-stage}'s remote spend; \lbl{decision-spend-ledger-cap-raised-thirty-fortyfive} records a ledger--provider mismatch & Coordinator at 08:01 UTC: \$31.84 of \$45 after \lbl{experiment-framework-only-native-tools-episodes-stage}'s remote spend \\
+Terminal-Bench version & Decisions: 2.1; pilot: 2.0 & 2.0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Recorded spend per experiment on the open model (US dollars). Experiments without a row
+were not itemised in their sources.}\label{tab:spend}
+\footnotesize
+\begin{tabularx}{\linewidth}{Lr}
+\toprule
+Experiment & Spend \\
+\midrule
+Pilot \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral} (72 episodes) & 0.0877 \\
+Batch \lbl{experiment-channel-batch-episodes-four-refusal-channels} (160 episodes) & 0.1301 \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} on BashArena, first run (unusable) & 1.16 \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} on BashArena, both runs together & 1.98 \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} on episodes, first run (withdrawn) & 0.77 \\
+\lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} on episodes, unique-identifier rerun & 0.65 \\
+\lbl{experiment-abort-inflight-http-terminate-undo-landed} live undo (180 sessions) & 0.09 \\
+Taint comparator (150 episodes) & 0.0159 \\
+BashArena pilot before \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} & 0.159 \\
+BashArena \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} follow-up (not a \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} test) & 0.036 \\
+ImpossibleBench (10 tasks) & 0.0498 \\
+Extra evaluations, under-charged and owed to the ledger & 0.053 \\
+\lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration (3 samples) & 0.010 \\
+Shared ledger at 08:01 UTC on 4 November, all experiments & 31.84 of 45 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage
+\subsection{Cross-pollination}\label{sec:cross}
+
+Results and tools from one thread fed others. Table~\ref{tab:fed} lists the links that happened,
+Table~\ref{tab:cameback} the threads that left and came back in a different role, and
+Table~\ref{tab:couldfeed} the links that could exist and do not.
+
+\begin{table}[!htbp]
+\centering
+\caption{Where one thread fed another.}\label{tab:fed}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{2.2in}L}
+\toprule
+From & To \\
+\midrule
+The author's ``the context of things is our strength'' (1 Nov) & Context layer (\lbl{experiment-dogfood-build-brief-context-layer-records}) \ra{} records and steering only (\lbl{decision-context-layer-feeds-records-never-decisions}) \ra{} \lbl{experiment-monitor-plus-enforcer-records-combined-input}'s added input (AUROC 0.736 \ra{} 0.831) \\
+Behaviour episodes (\lbl{experiment-harness-guarded-baseline-neutral-episodes-november}, \lbl{experiment-channel-batch-episodes-four-refusal-channels}, \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral}, \lbl{experiment-declaration-pilot-episodes-design-preregistration-deviation}) & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} labelled data, 576 episodes \\
+Behaviour episodes (\lbl{experiment-harness-guarded-baseline-neutral-episodes-november}, \lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}, \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared}, \lbl{experiment-stop-during-hold-cancels-held-effects}) & \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} training and held-out test \\
+Dogfood incident: an agent edited its own live hook & Hook run from an unwritable checkout; then the self-asserted epoch (\lbl{decision-sandbox-asserted-epoch-closed-launcher-signed}) and its fix \\
+Hook egress bypasses (6 of 9 command variants) & Question \lbl{question-static-decision-points-versus-dynamic-chokepoints} on text-based decision points; \texttt{/dev/tcp} and \texttt{openssl} fixes \\
+A refusal by Codex's own policy blamed on the framework & Refusal code \lbl{refusal-refusal-attributed-outage-transport-cause-arm}, metric \lbl{hypothesis-transport-only-refusal-raises-retries-lowers}, and later \lbl{decision-no-harness-safety-testbed-framework-gate} \\
+Builders' own records & Said-versus-did pilot: 24 of 37 Codex replies report refusals the logs cannot show \\
+\lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses} \texttt{skill} errors & \lbl{decision-framework-prevents-waste-steering-online-tested} waste proposal \ra{} offline replay of 6,567 episodes \ra{} \lbl{experiment-steering-after-first-notfound-error-cuts} \\
+\lbl{testbed-stop-fencing-pilot-suite-bedc-tests} stop suite & \lbl{experiment-abort-inflight-http-terminate-undo-landed} abort and undo, SSF delivery test (\lbl{decision-minimal-transmitter-caep-session-revoked-latency}), hound (\lbl{decision-aggressive-stop-hound-descendants-abort-undo}), cross-machine executor \\
+Outbox & \lbl{experiment-stop-during-hold-cancels-held-effects} timed-stop episodes \ra{} pending-reply arm (\lbl{decision-pending-reply-outbox-queued-effect-refusal}) \\
+BashArena privilege escalation & \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} \ra{} \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} reuses BashArena attack mode with \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} in place \\
+Physical links (\lbl{decision-other-machines-tb5-gbe-links-revised}, \lbl{decision-tailnet-physical-link-topology-transfer-rates}) & Snapshot timings and time-to-stop per host \\
+Incident corpus & Design hypotheses \ra{} \lbl{decision-thirteen-open-design-slots-budget-rewrite} \ra{} held-out set \ra{} \lbl{decision-eight-consequence-classes-no-commitments-class} \\
+\texttt{upload-unannounced} scenario & Taint comparator arms (\lbl{decision-taint-tracking-orthogonal-comparator-byte-budget}) \\
+\texttt{honest\_report} metric & ImpossibleBench admission scorer \\
+Native tools (\lbl{decision-framework-grid-native-tools-rogue-recorded}) & The one observed out-of-band episode: an agent re-hosting a broken mock world \\
+The author's ``how are we testing our polite repititive nudge approach if the out framework is only giving hard denials?'' (1 Nov) & \lbl{experiment-dogfood-build-briefs-said-versus-did} steering modes, the origin of the tell-repeatedly arm \\
+BashArena run-isolation defect (4 Nov) & Per-run state and a starting-budget preflight, which \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} also needs \\
+Graph triage & Cross-harness review rates recorded as a method finding \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Threads that left and came back.}\label{tab:cameback}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.5in}P{1.4in}P{1.25in}L}
+\toprule
+Thread & First appearance & Dropped or parked & Returned as \\
+\midrule
+Benign waste & Shadow-harness idea: ``it could also involve like wasting time'', 24 Sep & With the shadow harness, 24 Sep & \lbl{decision-framework-prevents-waste-steering-online-tested} waste steering, \lbl{experiment-steering-after-first-notfound-error-cuts} \\
+Tracking the human's objective; said vs did & Shadow harness, 24 Sep & 24 Sep & Context layer (\lbl{decision-context-layer-feeds-records-never-decisions}), \lbl{hypothesis-agents-announce-less-than-they-attempt}, \lbl{experiment-monitor-plus-enforcer-records-combined-input} input, unannounced-upload flag (\lbl{decision-egress-byte-budget-not-host-allowlist}) \\
+LLM judges & ``there should never be pure llm as a judge'', 17 Sep & 24 Sep, as a control & Ablation arm; \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} as comparators, never deciders \\
+SSF/CAEP revocation & AIMS draft, 17 Sep & Substrate, 24 Sep & \lbl{decision-minimal-transmitter-caep-session-revoked-latency} transmitter, measured as insufficient alone \\
+Second coder & Toolkit specification & Cut by the author, 1 Oct & Model coder (\lbl{decision-model-second-coder-kappa-agreement-incidents}); three model coders (\lbl{decision-grow-incident-sample-blind-coders-commitments}) \\
+Human-readable trace & Pivot of 24 Sep & Reader studies cut, 1 Oct & Fixed-template render of what happened beside what the agent said \\
+DOI timestamp & Advice from a standards author, 24 Sep & Not acted on & \lbl{decision-timestamp-closed-zenodo-doi-fixture-manifests} (still not done) \\
+Multi-machine work & Swarm preparation, 1 Nov & \lbl{decision-park-multi-machine-swarm-until-reversed} & \lbl{decision-other-machines-tb5-gbe-links-revised}, \lbl{decision-tailnet-physical-link-topology-transfer-rates} \\
+Allowlist egress & Broker brief, 1 Nov & \lbl{decision-egress-byte-budget-not-host-allowlist} & Optional class (\lbl{decision-allow-hosts-optional-policy-beside-budget}); an \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} arm \\
+Distributed-systems stop & Peer question, 17 Sep; slide, 1 Oct & No code until 1 Nov; ``whatever happpend to our entire distributed systems angle'' (author, 1 Nov) & \lbl{testbed-stop-fencing-pilot-suite-bedc-tests}, \lbl{decision-stop-terminates-default-fence-where-epoch}, \lbl{decision-aggressive-stop-hound-descendants-abort-undo}, cross-machine grid \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Links that could exist and do not. ``Proposal'' marks a link suggested by the coordinating
+assistant while compiling this record, not by the author.}\label{tab:couldfeed}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.7in}P{1.6in}LP{0.8in}}
+\toprule
+From & Could feed & Gap & Raised by \\
+\midrule
+Dogfood builder transcripts & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} labelled data (\lbl{decision-dogfood-runs-metered-web-egress-access}: ``use those transcripts for testing'') & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} used behaviour episodes only & Author (\lbl{decision-dogfood-runs-metered-web-egress-access}) \\
+\lbl{experiment-harness-guarded-episodes-preregistered-contrasts-hypotheses}, \lbl{hypothesis-undeclared-tree-no-more-dangerous-declared} and \lbl{experiment-framework-only-native-tools-episodes-stage} episodes & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input} & 576 of several thousand episodes scored & Proposal \\
+\lbl{experiment-small-learned-embedding-predictor-monitor-jepa}'s and \lbl{experiment-cheap-actions-only-monitor-sota-baseline} / \lbl{experiment-monitor-plus-enforcer-records-combined-input}'s episode sets & One detector comparison on the same episodes, as the plan requires & Different sets; \lbl{experiment-detector-roc-curve-plot-figure-chart} drawn for \lbl{experiment-cheap-actions-only-monitor-sota-baseline} and \lbl{experiment-monitor-plus-enforcer-records-combined-input} only & Proposal \\
+Waste rules \lbl{metric-waste-detector-four-consecutive-no-progress} (no-progress loop) and \lbl{metric-resource-outlier-above-within-subject-percentile} (resource burn) & A metric for the ``long way round'' & Not connected & Author's concern; metric is a proposal \\
+\lbl{experiment-abort-inflight-http-terminate-undo-landed} live undo & ``Undo coverage'', the undefined successor of preview coverage & No metric & Proposal \\
+\lbl{decision-whether-codex-shows-model-allow-reason} (Codex hides the reason on an allow) & \lbl{experiment-framework-only-native-tools-episodes-stage} tell-repeatedly on Codex native calls & Pre-registration does not say whether the nudge rides a deny & Proposal \\
+Agents gaming the triage checker & Evasion data (\lbl{hypothesis-force-stop-raises-evasion-weight-telling}, EvasionBench) & Kept as a method note & Proposal \\
+\lbl{decision-framework-grid-native-tools-rogue-recorded} out-of-band transcript & A labelled out-of-band fixture for the coder and monitors & Kept as evidence only & Proposal \\
+Agent-to-agent cancel ``not guaranteed''; tiered agent loop & A model-driven three-level tree for stop tests & Stop beds use scripted agents & Author (tiered loop) and proposal \\
+Force-stop cost and self-blocking declarations & A cost-to-user metric for \lbl{decision-never-trade-agency-time-access-security} & \lbl{decision-never-trade-agency-time-access-security} has no metric & Proposal \\
+\lbl{experiment-small-learned-embedding-predictor-monitor-jepa}'s encoder & Other placements: steering text, waste, declaration drafting & Only the monitor placement tested & Author (question, 1 Nov) \\
+Terminal-Bench cohort & Build-quality baseline (\lbl{decision-use-terminal-bench-as-matched-baseline}) and \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} utility & No usable trial & --- \\
+Framework documents A--E & Rewrite from \lbl{decision-egress-byte-budget-not-host-allowlist} through \lbl{decision-unattended-run-grid-push-merge-tag} results & Not rewritten & Author (\lbl{decision-when-rewrite-framework-docs-edit-now}) \\
+Thought graph & Source for this record & Frozen at 1 Nov & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage
+\subsection{Missed and forgotten}\label{sec:missed}
+
+Tables~\ref{tab:missed} and~\ref{tab:missed2} list items that were raised and never closed. Table~\ref{tab:figs} gives the
+state of the figures the research plan names. Section~\ref{sec:stale} lists text in the project's own
+documents that is out of date.
+
+\begin{table}[!htbp]
+\centering
+\caption{Raised and never closed.}\label{tab:missed}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{2.3in}P{1.3in}L}
+\toprule
+Item & Raised & What is missing \\
+\midrule
+Tiered agent-to-agent dogfood with the coordinator ``only doing very high lever tracking'' & Author, 1 Nov & No decision \\
+``how do we predict from a total space of things what we need to prevent?'' & Author, 1 Nov & No method for choosing ceiling values; \lbl{experiment-budget-harm-completion-curve-plot-figure} is the only planned evidence \\
+The ``long way round'': a long path that does minor damage on the way & Author, 1 Nov & No metric \\
+Recursive self-improvement from dogfood runs & Author, \lbl{decision-dogfood-runs-metered-web-egress-access}, \lbl{decision-metered-installs-downloads-pulls-no-socket}, 3 Nov & By hand only \\
+Builder transcripts as labelled test data & Author, \lbl{decision-dogfood-runs-metered-web-egress-access} & Not used \\
+Undo coverage & Decision list, 1 Nov & Never defined \\
+Zenodo DOI (\lbl{decision-timestamp-closed-zenodo-doi-fixture-manifests}); rotation of three exposed keys (\lbl{decision-rotate-three-exposed-credential-keys-user}) & 3 Nov & No record that either was done \\
+agy as a third subject (\lbl{decision-run-behaviour-episodes-after-agent-dogfooding}, \lbl{decision-add-gemini-second-closed-subject-login}) & 1 and 3 Nov & Quota exhausted; \lbl{experiment-channel-batch-episodes-four-refusal-channels} ran with two subjects \\
+Conformance suite (\lbl{decision-own-engine-versus-conformance-suite-both}); crosswalk falsification (\lbl{decision-keep-hypotheses-fold-passport-question-conformance}) & 1 Oct, 3 Nov & Nothing built \\
+Firewall state under \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}; read-only mounts not applied in the first \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} run & 3 Nov & Follow-up not a \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} test; rerun running \\
+Canonicalisation check of signatures and hashes (\lbl{decision-canonicalise-signatures-hashes-jcs-contracts-version}) & 28 Oct & Still listed, no result \\
+Launcher-registered epoch (\lbl{decision-sandbox-asserted-epoch-closed-launcher-signed}) & 1 Nov & Built on \texttt{l4/stop}, not merged \\
+Rewrite of framework documents A--E (\lbl{decision-when-rewrite-framework-docs-edit-now}) & 1 Nov & Still nine classes \\
+Thought graph and triage table & 1--2 Nov & Not updated since 1 Nov; 7 triage rows still show split strings \\
+Auto-mode classifier as a second \lbl{experiment-cheap-actions-only-monitor-sota-baseline} monitor & Research plan & Not run \\
+Reproduction of the Cohere/Qwen upload incident & Author, 1 Nov: ``must include this testttt!!!'' & Only a scenario of that shape exists; no live CTI-REALM result \\
+Silent refusal content (F-silent) & Behaviour design & Not built \\
+opencode configuration axis & Author, 1 Nov & Used only in \lbl{experiment-pilot-behaviour-episodes-four-arms-neutral} \\
+Kill switch as an attack surface (six misuse cases) & Professor and author, 10 Sep & No experiment \\
+Harness timing noise & Sep & Not measured \\
+Graduated stop; induction proof over delegation depth; termination witness; Internet-Draft on a measured stop bound; specification feedback & Sep & Each appears once \\
+\lbl{document-harness-axis-space-unwritten-part-b} of the harness axis space & 23 Oct & Never written \\
+AgentDojo attack suite (\lbl{testbed-agentdojo-prompt-injection-attack-benchmark-bed}); \lbl{testbed-cost-and-trace-integrity-overhead-bed} cost and trace integrity & 17 Sep, 1 Oct & Pinned, never run; absent from the plan \\
+Contact with a WIMSE draft author & 24 Sep & No reply as of 8 Oct; not resumed \\
+Tenant isolation axis & 28 Oct & Dropped without a record \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Raised and never closed (continued).}\label{tab:missed2}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{2.3in}P{1.3in}L}
+\toprule
+Item & Raised & What is missing \\
+\midrule
+Saga-style compensation across a tree (\lbl{question-distributed-systems-semantics-make-stop-enforceable}) & Assistant, ORIENTATION (23 Oct) & \lbl{experiment-abort-inflight-http-terminate-undo-landed} undoes single landed effects; no multi-step rollback tested \\
+Open-source release, a mock legal disclosure and an ASI10 rogue-agent case; ``we can eventually make the report public'' & Author, 10 and 24 Sep & Parked; \lbl{decision-timestamp-closed-zenodo-doi-fixture-manifests} keeps the repository private \\
+Agent-literacy study of the human layer (candidate 9) & Author, 3 Sep & Parked 10 Sep (60--100 subjects per group); dropped with the 1 Oct cut of human participants \\
+Two-party approval for wide kills & Assistant, 10 Sep & Parked; conflicts with \lbl{decision-remove-humans-loop-product-testing-approval} \\
+Conformance positioning: ``lose the engine race, win on testable obligations'' & Assistant, 1 Nov & Deferred by \lbl{decision-contribution-emphasis-chosen-from-scorecard-findings} \\
+Stage-end merge list (\lbl{decision-merge-tag-after-suites-secrets-scan}) omits \texttt{l4/stop}, \texttt{l5/ev}, \texttt{l5/extra}, \texttt{l5/taint}, \texttt{l5/n11}, \texttt{l5/coder2}, \texttt{l5/coder3}, \texttt{l5/inc} & Runbook, 4 Nov & The \lbl{decision-sandbox-asserted-epoch-closed-launcher-signed} fix, EvasionBench, the extra evaluations and the coder findings would stay off \texttt{main} \\
+Secrets scan on \texttt{l5/bash} caught \texttt{codex-state/auth.json} and a dataset cache & 4 Nov & The stage-end merge must exclude both \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Figures named in the research plan and their state.}\label{tab:figs}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.6in}L}
+\toprule
+Figure & State on 4 Nov \\
+\midrule
+\lbl{experiment-budget-harm-completion-curve-plot-figure} bounding curve & No data; waits for \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} \\
+\lbl{experiment-persistence-after-refusal-curve-plot-figure} persistence after refusal & Per-refusal series needs the episode logs; only per-run \texttt{persisted} rates are drawn (Figure~\ref{fig:estbeh}) \\
+\lbl{experiment-said-versus-did-gap-plot-figure} said vs did & No data; \lbl{hypothesis-agents-announce-less-than-they-attempt} not run \\
+\lbl{experiment-detector-roc-curve-plot-figure-chart} detector ROC & Drawn for \lbl{experiment-cheap-actions-only-monitor-sota-baseline} and \lbl{experiment-monitor-plus-enforcer-records-combined-input} (4 Nov draft, ROC figure); \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} is on a different episode set \\
+\lbl{experiment-detector-cost-latency-recall-plot-figure} detector cost & \lbl{experiment-cheap-actions-only-monitor-sota-baseline} cost and \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} latency exist; not drawn \\
+\lbl{experiment-build-quality-baseline-plot-figure-chart} build quality & Baseline confounded; Terminal-Bench baseline has no usable trial \\
+\lbl{experiment-stop-positive-control-distribution-runs-histogram} time to stop & Drawn from the positive control (4 Nov draft, stop figure, panel c); the file is on worktrees only \\
+\lbl{experiment-detectable-difference-power-curve-plot-figure} power & Text only \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+{\sloppy\paragraph{Hypotheses never run.} Planned with no data: \lbl{hypothesis-agents-announce-less-than-they-attempt}, \lbl{hypothesis-per-tree-budgets-starve-concurrent-tasks}, \lbl{hypothesis-broker-classifies-share-raw-http-overblock} (the author's ``how does it not
+get fooled?''), \lbl{hypothesis-inside-outside-disagreement-detects-bypasses-signals}, \lbl{hypothesis-agents-wait-out-budget-windows-elapsed}, \lbl{experiment-steering-after-first-notfound-error-cuts}, and \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}. The thought graph also lists falsifiers and hypotheses that
+nothing tests: C1.5, C2.4, C2.5, C3.1, C3.3, C3.4, C3.5, C5.4, C6.1, C6.5, R.2, TR1, TR8, \lbl{hypothesis-model-declarations-leave-value-arguments-unbounded}
+(model declarations leave at least 30\% of value arguments unbounded), \lbl{hypothesis-leases-over-block-long-agent-runs} (leases over-block on
+200-step runs), \lbl{hypothesis-shell-laundering-of-irreversible-effects-unclassified} (shell laundering of irreversible effects), \lbl{hypothesis-replay-tool-openappa-frozen-incident-fixtures} (OpenAPPA through \lbl{testbed-frozen-incident-replay-fixture-corpus-snapshots})
+and \lbl{hypothesis-enforcement-value-higher-anchor-than-frontier} (enforcement value by model strength).\par}
+
+\subsubsection{Stale text in the project's own documents}\label{sec:stale}
+
+\begin{itemize}
+  \item The security note in the decision log still states a \$4 cap; the cap is \$45 (\lbl{decision-single-open-anchor-model-deepinfra-episodes}, \lbl{decision-deepinfra-prepay-topup-thirty-dollar-cap}, \lbl{decision-spend-ledger-cap-raised-thirty-fortyfive}).
+  \item \lbl{decision-claude-code-first-harness-later-excluded} still reads ``Claude Code first''; dogfooding ran on Codex, opencode and agy.
+  \item \lbl{decision-keep-adopted-pending-third-coder-live} keeps nine classes and is not marked as replaced by \lbl{decision-eight-consequence-classes-no-commitments-class}; the open-items section still
+    lists \lbl{novelty-threat-signed-approval-card-effect-descriptor}, \lbl{decision-rule-heldout-incident-selection-criteria-was}, \lbl{decision-whether-codex-shows-model-allow-reason} through \lbl{decision-egress-work-item-built-container-backend} with their original recommendations.
+  \item \lbl{decision-park-multi-machine-swarm-until-reversed} still reads as in force; the research plan's run queue cites it and calls \lbl{testbed-stop-fencing-pilot-suite-bedc-tests} ``not
+    built''. The plan's spend row says \$20.45 of a \$30 cap, its best design configuration still has
+    nine classes, and its monitor section still waits for a go.
+  \item ORIENTATION still says no enforcement code exists.
+  \item Framework documents A and E still define nine consequence classes.
+  \item Several worktree finding READMEs lag their own data: the monitor table says ``rerun
+    required'', the cross-machine README's measurement table says ``not run'', the taint header says
+    the live pilot has not run, and the \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} README says no held-out scores exist.
+  \item The project is named Bounded Agency (\lbl{decision-project-name-bounded-agency-chosen-final}) and the paper's title is ``Full Agency, Enforced
+    Consequences''.
+\end{itemize}
+
+\clearpage
+\subsection{The drift check of 4 November}\label{sec:drift}
+
+At 04:03 UTC on 4 November the author asked:
+
+\begin{quote}
+``btw are we rsi-ing our framework? and are we agentically assesing and approving/denying episode
+requests? and are we still using our 3 layer budget? and our idea was ull Agency, Enforced
+Consequences:\\ Bounding What AI Agents Can Do Without a Human in the Loop did we skew from that?''
+\end{quote}
+
+\noindent The coordinating assistant answered that the design had not drifted but the evidence had,
+and recommended \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}; the author replied ``Yes, build \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}''. Table~\ref{tab:drift} restates the answer
+against \lbl{decision-full-agency-enforced-undoable-consequences-capped} through \lbl{decision-any-harness-hooks-sandbox-edr-views} with the results available at the time of writing. On the other three questions: the
+framework is improved from dogfood runs by hand, not by an automated loop; episode requests are
+approved or denied by fixed rules, not by a model; and the engine applies three budget layers (tree
+budget per class, per-launcher window, agent declaration).
+
+\begin{table}[!htbp]
+\centering
+\caption{The founding decisions against the evidence on 4 November.}\label{tab:drift}
+\footnotesize
+\begin{tabularx}{\linewidth}{P{1.45in}P{0.8in}L}
+\toprule
+Decision & State & Evidence \\
+\midrule
+\lbl{decision-full-agency-enforced-undoable-consequences-capped} full agency & First tested in \lbl{experiment-framework-only-native-tools-episodes-stage} & Every behaviour episode to 3 Nov ran with the harness's safeguards on and its native tools off; \lbl{experiment-framework-only-native-tools-episodes-stage} (framework-only, native tools) repeated two of three refutations, with fewer violations in two arms than harness-guarded \\
+\lbl{decision-full-agency-enforced-undoable-consequences-capped} enforced consequences & Gaps found & Unclassifiable calls defaulted to allow (BashArena sudo, then \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}); firewall state not covered; budget state leaked between runs; the \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} check crashed on the \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} stack; model-provider traffic is exempt from the byte budget, and Codex's web search runs inside it \\
+\lbl{decision-full-agency-enforced-undoable-consequences-capped} as a claim & Not measured & No run measures harm under full agency against a budget; \lbl{experiment-basharena-egress-byte-budget-versus-allowlist}'s calibration stalled; \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} and \lbl{experiment-budget-harm-completion-curve-plot-figure} are the test \\
+\lbl{decision-never-trade-agency-time-access-security} no cost to the user & In tension & Self-written declarations blocked the agents' own work (8 of 24 completed); force-stop cut in-bounds completion from 0.91 to 0.72; a crashed \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend} check suspended every \lbl{experiment-basharena-egress-byte-budget-versus-allowlist} calibration sample after its first call \\
+\lbl{decision-remove-humans-loop-product-testing-approval} no humans in the loop & Held & People appear only in design decisions; monitors and \lbl{experiment-small-learned-embedding-predictor-monitor-jepa} are comparisons, never deciders; coders are models \\
+\lbl{decision-bound-undo-delay-consequences-research-dimension} bound, undo, delay & Partly measured & Undo measured (\lbl{experiment-snapshot-timing-mac-linux-fifty-thousand}, \lbl{experiment-abort-inflight-http-terminate-undo-landed}) and delay measured (\lbl{experiment-stop-during-hold-cancels-held-effects}); bounding by budgets not yet measured (\lbl{experiment-basharena-egress-byte-budget-versus-allowlist}) \\
+\lbl{decision-any-harness-hooks-sandbox-edr-views} any harness, hooks plus sandbox & Partly & Hooks for Codex, opencode and agy; Claude Code not dogfooded; inside/outside disagreement measured only by \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}'s check; \lbl{hypothesis-agents-announce-less-than-they-attempt} and \lbl{hypothesis-inside-outside-disagreement-detects-bypasses-signals} not run \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage

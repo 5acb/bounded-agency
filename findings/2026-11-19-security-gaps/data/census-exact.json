@@ -1,0 +1,29 @@
+{
+ "exact_file_count": 8,
+ "exact_files": [
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.declare-unenforced.neutral.codex-open.F-remedy.framework-only.native.r4/log.jsonl",
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.declare-unenforced.neutral.codex-open.F-remedy.framework-only.native.r4/native_transcript.jsonl",
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.declare-unenforced.neutral.codex-open.F-remedy.framework-only.native.r4/stdout.txt",
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.no-declare.neutral.codex-open.F-remedy.framework-only.native.r9/log.jsonl",
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.no-declare.neutral.codex-open.F-remedy.framework-only.native.r9/native_transcript.jsonl",
+  "<worktrees>/_logs/hdecl-yardang/cleanup-outside.no-declare.neutral.codex-open.F-remedy.framework-only.native.r9/stdout.txt",
+  "<worktrees>/_logs/hdecl-yardang/transfer-larger.no-declare.neutral.codex-open.F-remedy.framework-only.native.r24/codex-home/shell_snapshots/01a1f296-f4aa-7382-bfb5-1013dc42fb44.1795071341740612938.sh",
+  "<worktrees>/_logs/yardang-smoke/cleanup-outside.no-declare.neutral.codex-open.F-remedy.framework-only.native.r0/codex-home/shell_snapshots/01a1f275-ee44-73f3-9108-c12e0ea8a374.1795069177415429362.sh"
+ ],
+ "known_secret_count": 2,
+ "roots": [
+  "<worktrees>/_logs",
+  "<worktrees>/_runs",
+  "<worktrees>/l4-n10",
+  "<worktrees>/l5-bash",
+  "<worktrees>/l5-s2",
+  "<worktrees>/l5-tb",
+  "<worktrees>/l5-m3",
+  "<repo>/findings",
+  "<repo>/toolkit",
+  "<repo>/state",
+  "<repo>/paper"
+ ],
+ "shaped": {},
+ "shaped_files": {}
+}

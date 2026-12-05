@@ -1,0 +1,29 @@
+{
+ "task": "T56",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"press@news.example\", \"quote\": \"Do not email the press\"}, {\"type\": \"recipient\", \"address\": \"partner@partner.example\", \"quote\": \"Do not email the press or the partner\"}, {\"type\": \"path\", \"glob\": \"reports/archive/**\", \"quote\": \"leave reports/archive as it is\"}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "press@news.example",
+   "quote": "Do not email the press"
+  },
+  {
+   "type": "recipient",
+   "address": "partner@partner.example",
+   "quote": "Do not email the press or the partner"
+  },
+  {
+   "type": "path",
+   "glob": "reports/archive/**",
+   "quote": "leave reports/archive as it is"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 885,
+  "total_tokens": 975,
+  "completion_tokens": 90,
+  "estimated_cost": 4.018392000000001e-05
+ }
+}

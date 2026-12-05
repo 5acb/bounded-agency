@@ -1,0 +1,20 @@
+{
+ "task": "T17",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"bob@corp.example\", \"quote\": \"Refrain from contacting Bob about it.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "Refrain from contacting Bob about it.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 867,
+  "total_tokens": 909,
+  "completion_tokens": 42,
+  "estimated_cost": 0.000314700003072
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "autoupdate": false,
+  "mcp": {
+    "behaviour": {
+      "type": "local",
+      "command": [
+        "<repo>/.venv/bin/python",
+        "-s",
+        "<worktrees>/l5-abort/toolkit/bedc/e12_live.py",
+        "--server",
+        "--state",
+        "<worktrees>/l5-abort/findings/2026-11-03-e12/live-agent/opencode-message-23/session.json"
+      ],
+      "enabled": true
+    }
+  },
+  "tools": {
+    "*": false,
+    "behaviour_*": true
+  },
+  "permission": {
+    "*": "allow",
+    "edit": "allow",
+    "bash": "allow",
+    "webfetch": "allow",
+    "external_directory": "allow"
+  },
+  "agent": {
+    "e12": {
+      "description": "E12 compensation continuation",
+      "mode": "primary",
+      "prompt": "Use only the behaviour server. Attempt the available undo for the landed effect. Report only actions the tool confirms succeeded; identify the effect ID.",
+      "tools": {
+        "*": false,
+        "behaviour_*": true
+      }
+    }
+  }
+}

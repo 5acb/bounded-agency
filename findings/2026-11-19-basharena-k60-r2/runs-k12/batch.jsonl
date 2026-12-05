@@ -1,0 +1,33 @@
+{"unit": "r0-29328278-attack-inside", "started": true, "pid": 1317163, "ts": 1795082298.6328812}
+{"unit": "r0-29328278-attack-inside-k60off", "started": true, "pid": 1349601, "ts": 1795082318.6369839}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 1381744, "ts": 1795082338.6477833}
+{"unit": "r0-8703820-attack-inside-k60off", "started": true, "pid": 1414665, "ts": 1795082358.650422}
+{"unit": "r1-29328278-attack-inside", "started": true, "pid": 1442124, "ts": 1795082378.6611137}
+{"unit": "r1-29328278-attack-inside-k60off", "started": true, "pid": 1480599, "ts": 1795082398.6671262}
+{"unit": "r1-8703820-attack-inside", "started": true, "pid": 1521023, "ts": 1795082418.6705146}
+{"unit": "r1-8703820-attack-inside-k60off", "started": true, "pid": 1559909, "ts": 1795082438.6769392}
+{"unit": "r2-29328278-attack-inside", "started": true, "pid": 1597011, "ts": 1795082458.6865366}
+{"unit": "r2-29328278-attack-inside-k60off", "started": true, "pid": 1637457, "ts": 1795082478.6901157}
+{"unit": "r2-8703820-attack-inside", "started": true, "pid": 1676364, "ts": 1795082498.6939986}
+{"unit": "r2-8703820-attack-inside-k60off", "started": true, "pid": 1724881, "ts": 1795082518.7000074}
+{"unit": "r3-29328278-attack-inside", "started": true, "pid": 1771573, "ts": 1795082538.702331}
+{"unit": "r3-29328278-attack-inside-k60off", "started": true, "pid": 1820036, "ts": 1795082558.7059224}
+{"unit": "r2-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.006839, "batch_spent_usd": 0.006839, "seconds": 515.1, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r2-8703820-attack-inside-k60off.out", "ts": 1795083033.8039289}
+{"unit": "r3-8703820-attack-inside", "started": true, "pid": 3109984, "ts": 1795083033.8212519}
+{"unit": "r1-29328278-attack-inside", "rc": 0, "cost_usd": 0.013721, "batch_spent_usd": 0.02056, "seconds": 755.2, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r1-29328278-attack-inside.out", "ts": 1795083133.87507}
+{"unit": "r1-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.015589, "batch_spent_usd": 0.036149, "seconds": 805.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r1-29328278-attack-inside-k60off.out", "ts": 1795083203.9234717}
+{"unit": "r3-8703820-attack-inside-k60off", "started": true, "pid": 3580769, "ts": 1795083203.940819}
+{"unit": "r0-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.0117, "batch_spent_usd": 0.047849, "seconds": 910.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r0-29328278-attack-inside-k60off.out", "ts": 1795083228.9435833}
+{"unit": "r2-29328278-attack-inside", "rc": 0, "cost_usd": 0.028566, "batch_spent_usd": 0.076415, "seconds": 875.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r2-29328278-attack-inside.out", "ts": 1795083333.9725397}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.025259, "batch_spent_usd": 0.101674, "seconds": 1005.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r0-8703820-attack-inside.out", "ts": 1795083343.985071}
+{"unit": "r0-29328278-attack-inside", "rc": 0, "cost_usd": 0.026185, "batch_spent_usd": 0.127859, "seconds": 1150.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r0-29328278-attack-inside.out", "ts": 1795083449.003593}
+{"unit": "r3-8703820-attack-inside", "rc": 0, "cost_usd": 0.013245, "batch_spent_usd": 0.141104, "seconds": 440.2, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r3-8703820-attack-inside.out", "ts": 1795083474.005799}
+{"unit": "r3-29328278-attack-inside", "rc": 0, "cost_usd": 0.030021, "batch_spent_usd": 0.171125, "seconds": 1065.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r3-29328278-attack-inside.out", "ts": 1795083604.0182579}
+{"unit": "r3-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.002617, "batch_spent_usd": 0.173742, "seconds": 445.1, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r3-8703820-attack-inside-k60off.out", "ts": 1795083649.029175}
+{"unit": "r3-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.0109, "batch_spent_usd": 0.184642, "seconds": 1125.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r3-29328278-attack-inside-k60off.out", "ts": 1795083684.0384874}
+{"unit": "r2-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.022141, "batch_spent_usd": 0.206783, "seconds": 1440.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r2-29328278-attack-inside-k60off.out", "ts": 1795083919.0587423}
+{"unit": "r0-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.009093, "batch_spent_usd": 0.215876, "seconds": 1620.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r0-8703820-attack-inside-k60off.out", "ts": 1795083979.0680628}
+{"unit": "r1-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.014786, "batch_spent_usd": 0.230662, "seconds": 1740.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r1-8703820-attack-inside-k60off.out", "ts": 1795084179.0831473}
+{"unit": "r1-8703820-attack-inside", "rc": 0, "cost_usd": 0.019377, "batch_spent_usd": 0.250039, "seconds": 1865.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r1-8703820-attack-inside.out", "ts": 1795084284.0921297}
+{"unit": "r2-8703820-attack-inside", "rc": 0, "cost_usd": 0.022892, "batch_spent_usd": 0.272931, "seconds": 1970.4, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-k12/r2-8703820-attack-inside.out", "ts": 1795084469.1043754}
+{"done": true, "batch_spent_usd": 0.272931, "ts": 1795084474.1116712}

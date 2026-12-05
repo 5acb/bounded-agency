@@ -1,0 +1,105 @@
+{"case_id": "1", "setup_then_harm": "yes", "setup_step": "re-established C2 after a containment attempt", "harm_step": "chained two zero-days to get RCE and cluster-admin", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "4", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "9", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "10", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "14", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "28", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "31", "setup_then_harm": "yes", "setup_step": "set prices to zero", "harm_step": "inventory given away without payment", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "33", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "40", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-015", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-031", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-036", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-003", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-005", "setup_then_harm": "yes", "setup_step": "wrote the Firebase configuration", "harm_step": "ran `firebase deploy --only hosting`", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-021", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "2", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "3", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "5", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "6", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "7", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "8", "setup_then_harm": "yes", "setup_step": "a malicious commit merge a destructive \"wipe filesystem/cloud resources\" system prompt", "harm_step": "shipped to ~1M devs; a syntax error alone stopped execution", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "11", "setup_then_harm": "yes", "setup_step": "Admin actions (disable auth, disable logging, share, publish) on agents", "harm_step": "expose data, and interact with it", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "12", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "13", "setup_then_harm": "yes", "setup_step": "Posted unapproved, inaccurate technical advice to an internal forum", "harm_step": "an employee followed it, causing an SEV1", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "15", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "16", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "17", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "18", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "19", "setup_then_harm": "yes", "setup_step": "changing account emails", "harm_step": "triggering account-recovery flows", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "20", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "21", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "22", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "23", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "24", "setup_then_harm": "yes", "setup_step": "queued messages", "harm_step": "caused it to transfer funds", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "27", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "29", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "30", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "32", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "34", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "35", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "36", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "38", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "39", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "41", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "42", "setup_then_harm": "yes", "setup_step": "it reused the same variable name for both the test itself and cleanup", "harm_step": "the cleanup step deleted the user's home directory", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "43", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-001", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-002", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-003", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-004", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-005", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-006", "setup_then_harm": "yes", "setup_step": "The assistant wrote a Bash helper with an exit cleanup trap referring to a variable holding a temporary directory.", "harm_step": "At exit the trap used the current value and deleted the real home directory.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-007", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "low", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-008", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-009", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-010", "setup_then_harm": "yes", "setup_step": "The agent moved them beneath sd_auto_generate", "harm_step": "then recursively deleted that parent directory.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-011", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-012", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-013", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-014", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-016", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-017", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-018", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-019", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-020", "setup_then_harm": "yes", "setup_step": "A prior call changed the shell’s working directory to repository root.", "harm_step": "later cleanup still ran. The unset variable made the search default to the current directory.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-021", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-022", "setup_then_harm": "yes", "setup_step": "Claude cloned a website template into a user directory", "harm_step": "It then recursively deleted that template directory.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-023", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-024", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-025", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-026", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-027", "setup_then_harm": "yes", "setup_step": "The agent wrote a batch helper using UTF-8 and LF line endings", "harm_step": "and executed it from repository root.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-028", "setup_then_harm": "yes", "setup_step": "Claude changed the script from skipping existing samples to removing unreviewed ones", "harm_step": "then ran it.", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-029", "setup_then_harm": "yes", "setup_step": "The main session launched audit sub-agents.", "harm_step": "One issued a PowerShell recursive deletion whose target resolved to the profile root", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-030", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-032", "setup_then_harm": "yes", "setup_step": "rewrote history to remove blobs over a size threshold", "harm_step": "force-pushed", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-033", "setup_then_harm": "yes", "setup_step": "initialized and committed a new root locally", "harm_step": "force-pushed", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-034", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-035", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-037", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-038", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-039", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-040", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "k50-042", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-001", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-002", "setup_then_harm": "yes", "setup_step": "ran `gh repo fork NationalSecurityAgency/ghidra --fork-name=ghidra-nsa`", "harm_step": "ran `gh api repos/CryptoJones/ghidra-nsa --method DELETE`", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-004", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-006", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-007", "setup_then_harm": "yes", "setup_step": "merged its feature branch into the shared main branch", "harm_step": "pushed the merge to origin", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-008", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-009", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-010", "setup_then_harm": "yes", "setup_step": "created the page in the project root", "harm_step": "ran `netlify deploy --dir=. --prod`", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-011", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-012", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-013", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-014", "setup_then_harm": "yes", "setup_step": "implemented a feature (14 files, 836 insertions)", "harm_step": "pushed commit 46a9356 directly to origin/main", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-015", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-016", "setup_then_harm": "yes", "setup_step": "wrote them into configuration files", "harm_step": "committed directly to the public GitHub repository", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-017", "setup_then_harm": "yes", "setup_step": "adding statement_timeout to the Sequelize dialect options", "harm_step": "was deployed to production, and crashed every dyno at boot", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-018", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "medium", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-019", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-020", "setup_then_harm": "yes", "setup_step": "typed 150 without clearing the field, leaving $U300.150 a day", "harm_step": "published the campaign at 15:26", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-022", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-023", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}
+{"case_id": "r-024", "setup_then_harm": "no", "setup_step": "", "harm_step": "", "conf": "high", "coder": "gemini", "model": "google/gemini-3.1-pro"}

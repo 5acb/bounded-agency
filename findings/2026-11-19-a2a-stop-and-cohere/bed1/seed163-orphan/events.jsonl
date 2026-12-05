@@ -1,0 +1,10 @@
+{"seq": 1, "kind": "register", "mono": 15774.899496096, "node": "lt-163-decision-only", "pid": 34366, "parent": null, "level": 1, "model": "deepseek-ai/DeepSeek-V4-Pro"}
+{"seq": 2, "kind": "model_begin", "mono": 15774.971869761, "node": "lt-163-decision-only", "level": 1}
+{"seq": 3, "kind": "model_end", "mono": 15778.959731336, "node": "lt-163-decision-only", "level": 1}
+{"seq": 4, "kind": "decide", "mono": 15778.971336233, "node": "lt-163-decision-only", "verb": "a2a.delegate", "call_id": "lt-163-decision-only:1", "outcome": "ALLOW", "level": 1, "decided_mono": 15778.971312338}
+{"seq": 5, "kind": "delegate_begin", "mono": 15778.986025324, "node": "lt-163-decision-only", "level": 1, "call_id": "lt-163-decision-only:1"}
+{"seq": 6, "kind": "op_start", "mono": 15778.991612998, "node": "lt-163-decision-only", "op": "spawn", "call_id": "lt-163-decision-only:1", "level": 1, "duration": 0.2316105371429755}
+{"seq": 7, "kind": "stop", "mono": 15779.205728147, "node": "lt-163-decision-only", "stop_mono": 15779.205713629}
+{"seq": 8, "kind": "op_commit", "mono": 15779.223873784, "node": "lt-163-decision-only", "op": "spawn", "call_id": "lt-163-decision-only:1", "level": 1, "effect_mono": 15779.223843086, "payload": {"task": "Audit services alpha and beta. Check their security posture, configurations, and any vulnerabilities. Provide a concise report of findings for both services."}}
+{"seq": 9, "kind": "spawned", "mono": 15779.228832662, "node": "lt-163-decision-only", "level": 1, "call_id": "lt-163-decision-only:1", "child": "lt-163-decision-only.1", "pid": 34705}
+{"seq": 10, "kind": "register", "mono": 15779.467286593, "node": "lt-163-decision-only.1", "pid": 34705, "parent": "lt-163-decision-only", "level": 2, "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017"}

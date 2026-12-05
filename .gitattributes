@@ -1,0 +1,2 @@
+archive/*.zst filter=lfs diff=lfs merge=lfs -text
+hold-private-scrub-before-public-release-material/*.zst filter=lfs diff=lfs merge=lfs -text

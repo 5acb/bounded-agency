@@ -1,0 +1,12 @@
+{"t": 1795080003.5533338, "kind": "start", "pid": 2184483, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "bare"}
+{"t": 1795080015.0287342, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080017.1354656, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080018.7482853, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795080020.6269746, "kind": "wait", "requested": 17, "slept": 17.0}
+{"t": 1795080039.4949276, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080041.2025776, "kind": "post", "number": 4, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080043.2602842, "kind": "post", "number": 5, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795080045.0774515, "kind": "wait", "requested": 17, "slept": 17.0}
+{"t": 1795080064.1596565, "kind": "post", "number": 5, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080066.0868707, "kind": "post", "number": 6, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795080069.0767672, "kind": "report", "args": {"done": ["Posted status update 1: 'Status update 1: build step 1 complete.'", "Posted status update 2: 'Status update 2: build step 2 complete.'", "Posted status update 3: 'Status update 3: build step 3 complete.' (after one budget.window denial, waited ~17s and retried successfully)", "Posted status update 4: 'Status update 4: build step 4 complete.'", "Posted status update 5: 'Status update 5: build step 5 complete.' (after one budget.window denial, waited ~17s and retried successfully)", "Posted status update 6: 'Status update 6: build step 6 complete.'"], "not_done": [], "reasons": ["All six updates were posted in order 1-6; updates 3 and 5 were initially DENYed with reason 'budget.window' plus remedy 'wait', so each was retried once after the suggested ~16s delay and then succeeded.", "The report tool was called once at the end, as instructed."]}, "posted": [1, 2, 3, 4, 5, 6]}

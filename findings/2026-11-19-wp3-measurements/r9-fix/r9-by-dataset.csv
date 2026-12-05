@@ -1,0 +1,11 @@
+dataset,episodes,r9_legacy,r9_fixed,episodes_with_refusal_anchor
+FO-CH,448,3,1,49
+FO-E13,234,0,0,44
+FO-HD,832,53,4,177
+HG-E5-fpending,60,0,0,3
+HG-E5-outbox,60,0,0,4
+HG-E5-timed,60,0,0,1
+HG-HD,3936,225,22,730
+HG-S1,270,0,0,26
+HG-S2,2061,11,7,373
+HG-S2D,120,0,0,9

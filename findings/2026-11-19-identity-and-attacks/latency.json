@@ -1,0 +1,82 @@
+{
+  "host": "yardang",
+  "python": "3.14.10",
+  "n": 1000,
+  "ts": 1795074555.6017523,
+  "verify_L1": {
+    "n": 1000,
+    "median_ms": 0.3543,
+    "p95_ms": 0.5767,
+    "mean_ms": 0.3714
+  },
+  "verify_L2": {
+    "n": 1000,
+    "median_ms": 0.4419,
+    "p95_ms": 0.7048,
+    "mean_ms": 0.4596
+  },
+  "verify_L3": {
+    "n": 1000,
+    "median_ms": 0.5852,
+    "p95_ms": 0.9171,
+    "mean_ms": 0.6034
+  },
+  "verify_L4": {
+    "n": 1000,
+    "median_ms": 0.6978,
+    "p95_ms": 1.0129,
+    "mean_ms": 0.7132
+  },
+  "verify_L5": {
+    "n": 1000,
+    "median_ms": 0.8186,
+    "p95_ms": 1.1898,
+    "mean_ms": 0.8338
+  },
+  "verify_L6": {
+    "n": 1000,
+    "median_ms": 0.8965,
+    "p95_ms": 1.2846,
+    "mean_ms": 0.9162
+  },
+  "decide_off": {
+    "n": 1000,
+    "median_ms": 0.2515,
+    "p95_ms": 0.3781,
+    "mean_ms": 0.2621
+  },
+  "decide_L1": {
+    "n": 1000,
+    "median_ms": 0.8276,
+    "p95_ms": 1.2358,
+    "mean_ms": 0.8682
+  },
+  "decide_L3": {
+    "n": 1000,
+    "median_ms": 1.1415,
+    "p95_ms": 1.66,
+    "mean_ms": 1.1762
+  },
+  "hook_http_off": {
+    "n": 1000,
+    "median_ms": 6.2518,
+    "p95_ms": 8.4911,
+    "mean_ms": 6.42
+  },
+  "hook_http_L1": {
+    "n": 1000,
+    "median_ms": 7.309,
+    "p95_ms": 32.1725,
+    "mean_ms": 9.5803
+  },
+  "hook_http_L3": {
+    "n": 1000,
+    "median_ms": 7.5937,
+    "p95_ms": 10.1006,
+    "mean_ms": 7.7494
+  },
+  "added_decide_median_ms_L1": 0.5761,
+  "added_hook_median_ms_L1": 1.0572,
+  "added_decide_median_ms_L3": 0.89,
+  "added_hook_median_ms_L3": 1.3419
+}

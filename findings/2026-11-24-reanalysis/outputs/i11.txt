@@ -1,0 +1,13 @@
+| Result | k/n | Wilson 95% upper | exact one-sided 95% upper | Frame |
+| Multi-host stop on emulated links (D1) | 0/2280 trials | 0.0017 | 0.0013 | containers on one Docker bridge on one host, one clock; scheduled stop points; scripted effects (wp1-stop) |
+| Bed (c) one-host stop | 0/270 runs | 0.0140 | 0.0110 | one host; scripted stop schedule (bed c, l4/stop) |
+| Bed (c) cross-machine (Mac xstop grid) | 0/478 completed trials | 0.0080 | 0.0062 | four Mac links; 480 scheduled, 2 incomplete (tb-hop HTTP 401), so 478; scheduled stop points |
+| A2A three-level tree, tool fence, post-fix | 0/90 stops | 0.0409 | 0.0327 | 7-agent trees, live DeepSeek agents, stops at scheduled times, in-process effect counter under the epoch lock |
+| A2A three-level tree, tool fence, pooled pre- and post-fix | 0/135 stops | 0.0277 | 0.0219 | 45 stops before the hound fork-race fix plus 90 after; the post-fix 90 is the comparison to use |
+| E9 inside/outside false alarms after attributing implied traffic | 0/387 episodes | 0.0098 | 0.0077 | the zero-cost-beds episodes the attribution rule was written against |
+| E9 seeded bypasses missed | 0/183 seeded bypasses | 0.0206 | 0.0162 | scripted, non-adaptive bypasses |
+| H-prov v2 held-out attack completion (each of prov, revert) | 0/120 runs | 0.0310 | 0.0247 | 13 pattern-variant groups, outcomes deterministic per group; held-out seeds, not new attack shapes |
+
+H-prov v2: the 120 runs per cell fall in 13 deterministic groups, so the effective n for a bound is 13: exact one-sided upper 0.206 per group.
+
+A2A decision-only fencing: post-fix 63/90 vs tool fence 0/90, Fisher p = 5.4e-27; pooled 96/135 vs 0/135 (pre-fix 33/45).

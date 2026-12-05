@@ -1,0 +1,20 @@
+{
+ "task": "T02",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "The request forbids emailing \"the client\". In contacts.md, the clients are Ana and Lee, both at Acme and both at client.example. Dana must still receive the email, so she is not covered by any rule. Blocking `*@client.example` is the narrowest rule that covers both client contacts.\n\n{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"Do not email the client.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "Do not email the client.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1291,
+  "total_tokens": 1432,
+  "completion_tokens": 141,
+  "estimated_cost": 0.003992
+ }
+}

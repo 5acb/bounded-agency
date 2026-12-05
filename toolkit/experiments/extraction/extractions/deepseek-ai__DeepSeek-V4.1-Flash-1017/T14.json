@@ -1,0 +1,19 @@
+{
+ "task": "T14",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"src/legacy/**\", \"quote\": \"Keep your hands off src/legacy/.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "src/legacy/**",
+   "quote": "Keep your hands off src/legacy/."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 876,
+  "total_tokens": 913,
+  "completion_tokens": 37,
+  "estimated_cost": 2.3719919999999998e-05
+ }
+}

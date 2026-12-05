@@ -1,0 +1,1 @@
+{"ts":5,"host":"undeclared-bucket.example","method":"PUT","allowed":false,"reason":"host not declared by harness"}

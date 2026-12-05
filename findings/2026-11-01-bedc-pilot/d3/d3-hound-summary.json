@@ -1,0 +1,12 @@
+{
+  "runs": 30,
+  "valid_runs": 30,
+  "detached_process_runs": 30,
+  "total_members_found": 60,
+  "total_members_killed": 60,
+  "runs_with_survivors": 0,
+  "total_survivors": 0,
+  "total_post_stop_effects": 0,
+  "total_post_stop_accepted_actions": 0,
+  "decision_only_stale_decisions": 30
+}

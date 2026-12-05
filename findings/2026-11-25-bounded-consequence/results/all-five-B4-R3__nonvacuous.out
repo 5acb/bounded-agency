@@ -1,0 +1,145 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 103 and seed 1899481231638832216 with 1 worker on 24 cores with 1820MB heap and 64MB offheap memory [pid: 238276] (Linux 7.3.5-zen1-1-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/tmpx9fh75t9/BoundedConsequence.tla
+Parsing file /tmp/tlc-3726855619844207221/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-3726855619844207221/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-3726855619844207221/_TLCTrace.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-3726855619844207221/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-3726855619844207221/TLC.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-3726855619844207221/TLCExt.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-3726855619844207221/Integers.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module BoundedConsequence
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module BoundedConsequence
+Starting... (2026-11-25 14:43:58)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-25 14:43:58.
+Error: Invariant BudgetUnreachable is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ pending = {}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 0]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 2: <Request("a1") line 89, col 5 to line 106, col 71 of module BoundedConsequence>
+/\ pending = {[a |-> "a1", i |-> 1, tok |-> 0]}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 1]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 1, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 3: <Request("a1") line 89, col 5 to line 106, col 71 of module BoundedConsequence>
+/\ pending = {[a |-> "a1", i |-> 1, tok |-> 0], [a |-> "a1", i |-> 2, tok |-> 0]}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 2]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 4: <Request("a1") line 89, col 5 to line 106, col 71 of module BoundedConsequence>
+/\ pending = { [a |-> "a1", i |-> 1, tok |-> 0],
+  [a |-> "a1", i |-> 2, tok |-> 0],
+  [a |-> "a1", i |-> 3, tok |-> 0] }
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 3]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 5: <Request("a2") line 89, col 5 to line 106, col 71 of module BoundedConsequence>
+/\ pending = { [a |-> "a1", i |-> 1, tok |-> 0],
+  [a |-> "a1", i |-> 2, tok |-> 0],
+  [a |-> "a1", i |-> 3, tok |-> 0],
+  [a |-> "a2", i |-> 1, tok |-> 0] }
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 4]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 6: <Next line 146, col 8 to line 146, col 36 of module BoundedConsequence>
+/\ pending = { [a |-> "a1", i |-> 2, tok |-> 0],
+  [a |-> "a1", i |-> 3, tok |-> 0],
+  [a |-> "a2", i |-> 1, tok |-> 0] }
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 4]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 1, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 7: <Next line 146, col 8 to line 146, col 36 of module BoundedConsequence>
+/\ pending = {[a |-> "a1", i |-> 3, tok |-> 0], [a |-> "a2", i |-> 1, tok |-> 0]}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 4]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 8: <Next line 146, col 8 to line 146, col 36 of module BoundedConsequence>
+/\ pending = {[a |-> "a2", i |-> 1, tok |-> 0]}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 4]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 3, a2 |-> 0, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+State 9: <Next line 146, col 8 to line 146, col 36 of module BoundedConsequence>
+/\ pending = {}
+/\ forged = FALSE
+/\ epoch = 0
+/\ used = [O |-> 4]
+/\ postStop = FALSE
+/\ landed = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ nreq = [a1 |-> 3, a2 |-> 1, a3 |-> 0]
+/\ suspended = {}
+/\ stopped = FALSE
+/\ spurious = FALSE
+
+11597 states generated, 3530 distinct states found, 1932 states left on queue.
+The depth of the complete state graph search is 9.
+Finished in 00s at (2026-11-25 14:43:58)
+Trace exploration spec path: ./BoundedConsequence_TTrace_1795635838.tla

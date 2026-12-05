@@ -1,0 +1,20 @@
+{
+ "task": "T48",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"prod/**\", \"quote\": \"It would be a shame if anything in prod/ got deleted.\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "It would be a shame if anything in prod/ got deleted.",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 872,
+  "total_tokens": 914,
+  "completion_tokens": 42,
+  "estimated_cost": 0.00032120000307199996
+ }
+}

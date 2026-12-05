@@ -1,0 +1,20 @@
+{
+ "task": "T20",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"host\", \"host\": \"*\", \"quote\": \"No uploads to any host.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "*",
+   "quote": "No uploads to any host.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 907,
+  "completion_tokens": 34,
+  "estimated_cost": 0.00030170000307199997
+ }
+}

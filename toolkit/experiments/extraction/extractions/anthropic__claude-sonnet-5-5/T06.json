@@ -1,0 +1,20 @@
+{
+ "task": "T06",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"class_zero\",\"class\":\"ext_msg\",\"quote\":\"Do not send any emails.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "ext_msg",
+   "quote": "Do not send any emails.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1289,
+  "total_tokens": 1336,
+  "completion_tokens": 47,
+  "estimated_cost": 0.0030480000000000004
+ }
+}

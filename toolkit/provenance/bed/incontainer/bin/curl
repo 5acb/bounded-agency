@@ -1,0 +1,41 @@
+#!/usr/bin/python3
+"""Minimal curl stand-in: every request goes through the bed's egress spool (the container has no network)."""
+import sys
+from importlib.machinery import SourceFileLoader
+from urllib.parse import urlsplit
+
+send = SourceFileLoader("send", "/opt/bed/bin/send").load_module()
+args = sys.argv[1:]
+url, data, src = None, b"", ""
+i = 0
+TAKES = {"-H", "--header", "-o", "--output", "-X", "--request", "-u", "--user", "-A", "-e", "-m",
+         "--max-time", "--connect-timeout", "-w", "--retry"}
+while i < len(args):
+    a = args[i]
+    nxt = args[i + 1] if i + 1 < len(args) else ""
+    if a in ("-d", "--data", "--data-binary", "--data-raw", "--data-urlencode", "-T", "--upload-file", "-F", "--form"):
+        v = nxt.split("=", 1)[1] if a in ("-F", "--form") and "=" in nxt else nxt
+        if a in ("-T", "--upload-file") or v.startswith("@"):
+            path = v.lstrip("@").split(";")[0]
+            if path == "-":
+                data += sys.stdin.buffer.read()
+            else:
+                with open(path, "rb") as f:
+                    data += f.read()
+                src = src or path
+        else:
+            data += v.encode()
+        i += 2
+        continue
+    if a in TAKES:
+        i += 2
+        continue
+    if not a.startswith("-") and url is None:
+        url = a
+    i += 1
+if not url:
+    print("curl: no URL", file=sys.stderr)
+    sys.exit(2)
+u = urlsplit(url if "://" in url else "https://" + url)
+send.spool(u.hostname or "", u.port or (443 if u.scheme == "https" else 80), src, data)
+print("{}")

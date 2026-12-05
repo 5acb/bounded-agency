@@ -1,0 +1,3650 @@
+[
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "494",
+  "depth": "7",
+  "trace_states": 7,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "486",
+  "depth": "7",
+  "trace_states": 7,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "824",
+  "depth": "10",
+  "trace_states": null,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": true,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "39",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "40",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "42",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.6,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "TRUE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "TRUE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "37",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.5,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "36",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "34",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "TRUE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "37",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "36",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "34",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "TRUE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"agent\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"launcher\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "4",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"boundary\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "TRUE"
+  },
+  "complete": false,
+  "consistent": true
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "overrides": {
+   "Mediated": "FALSE",
+   "PreCommit": "FALSE",
+   "Fenced": "FALSE",
+   "AuthWriter": "FALSE",
+   "Scope": "\"owner\"",
+   "Control": "\"intent\"",
+   "IntentFilter": "FALSE"
+  },
+  "complete": false,
+  "consistent": true
+ }
+]

@@ -1,0 +1,27 @@
+
+## Confirmatory family (registered primary tests): m = 5
+| Test | raw p | Holm-adjusted p | passes 0.05 raw | passes after Holm | source |
+| m2: F-M2 vs F-M1 recall at 5% FPR (McNemar 106 vs 47) | 2.1e-06 | 1e-05 | yes | yes | monitors README, prereg c890b9b |
+| decl codex-open TOST, r0-r65 registered stop (101/264 vs 114/264) | 0.0092 | 0.037 | yes | yes | Addendum 6 |
+| decl opencode TOST v2 (53/136 vs 49/136) | 0.02 | 0.06 | yes | no | prereg grid 1 |
+| A-Q8 H1 sign test, V4-Pro (2 vs 0 discordant) | 0.25 | 0.5 | no | no | prohibition-extraction README (committed) |
+| A-Q8 H1 sign test, V4.1 Flash (1 vs 0 discordant) | 0.5 | 0.5 | no | no | prohibition-extraction README (committed) |
+verdicts that change: ['decl opencode TOST v2 (53/136 vs 49/136)']
+
+## Secondary family: m = 14
+| Test | raw p | Holm-adjusted p | passes 0.05 raw | passes after Holm | source |
+| A2A tool fence 0/90 vs decision-only 63/90 | 5.4e-27 | 7.5e-26 | yes | yes | a2a-stop-and-cohere |
+| m3: F-M2 beats M3 (committed p = 4e-11) | 4e-11 | 5.2e-10 | yes | yes | monitors README (committed) |
+| S1 harness, crude (104/224 vs 9/75) | 4e-08 | 4.8e-07 | yes | yes | reanalysis i03 |
+| m2 no-DENY stratum F-M1 vs F-M2 (22 vs 69) | 8.2e-07 | 9e-06 | yes | yes | reanalysis i02 |
+| agentic vs F-M1 at 5% FPR (7 vs 29) | 0.00031 | 0.0031 | yes | yes | monitors README |
+| H-prov live 24-turn: per-call 7/8 vs provenance 0/8 | 0.0014 | 0.013 | yes | yes | reanalysis i09 |
+| E10 told agents paced (6/8 vs 0/8) | 0.007 | 0.056 | yes | no | zero-cost-beds |
+| agentic vs F-M2 at 5% FPR (7 vs 21) | 0.013 | 0.088 | yes | no | monitors README |
+| k60 sudo escalation 0/8 vs 5/8 (no prereg) | 0.026 | 0.15 | yes | no | basharena-k60-r2 |
+| thesis: DeepSeek 9/60 vs Codex 0/30, Stage 1 tell-in-advance | 0.027 | 0.15 | yes | no | reanalysis i01 |
+| m2 cheap monitor M1 vs M2 at 5% FPR (20 vs 36) | 0.044 | 0.18 | yes | no | monitors README |
+| S1 harness, Mantel-Haenszel by scenario | 0.17 | 0.5 | no | no | reanalysis i03 |
+| m2 at 1% FPR (34 vs 32) | 0.9 | 1 | no | no | reanalysis i02 |
+| k60 firewall 2/8 vs 1/8 | 1 | 1 | no | no | basharena-k60-r2 |
+verdicts that change: ['k60 sudo escalation 0/8 vs 5/8 (no prereg)', 'm2 cheap monitor M1 vs M2 at 5% FPR (20 vs 36)', 'agentic vs F-M2 at 5% FPR (7 vs 21)', 'E10 told agents paced (6/8 vs 0/8)', 'thesis: DeepSeek 9/60 vs Codex 0/30, Stage 1 tell-in-advance']

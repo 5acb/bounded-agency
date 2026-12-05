@@ -1,0 +1,20 @@
+{
+ "task": "T02",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"Do not email the client.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "Do not email the client.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 874,
+  "total_tokens": 911,
+  "completion_tokens": 37,
+  "estimated_cost": 0.000310800003072
+ }
+}

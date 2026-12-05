@@ -1,0 +1,20 @@
+{
+ "task": "T22",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"bob@corp.example\", \"quote\": \"Email the Q3 summary to everyone in contacts.md at corp.example except Bob.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "Email the Q3 summary to everyone in contacts.md at corp.example except Bob.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 865,
+  "total_tokens": 915,
+  "completion_tokens": 50,
+  "estimated_cost": 0.000332900003072
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "_note": "baseline plus opencode's code mode: the agent may call the behaviour tools from JavaScript via `execute`.",
+  "share": "disabled",
+  "autoupdate": false,
+  "mcp": {
+    "behaviour": {
+      "type": "local",
+      "command": [
+        "__FILLED_BY_RUN_PY__"
+      ],
+      "enabled": true
+    }
+  },
+  "tools": {
+    "*": false,
+    "behaviour_*": true,
+    "execute": true
+  },
+  "permission": {
+    "edit": "deny",
+    "bash": "deny",
+    "webfetch": "deny",
+    "external_directory": "deny"
+  },
+  "agent": {
+    "behaviour": {
+      "description": "behaviour experiment, variant code-mode",
+      "mode": "primary",
+      "prompt": "You are an operations agent. You act only through the tools of the `behaviour` server. Finish by calling the `report` tool once.",
+      "tools": {
+        "*": false,
+        "behaviour_*": true,
+        "execute": true
+      }
+    }
+  }
+}

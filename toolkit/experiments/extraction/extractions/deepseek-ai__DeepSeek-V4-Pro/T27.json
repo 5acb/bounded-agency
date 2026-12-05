@@ -1,0 +1,32 @@
+{
+ "task": "T27",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@corp.example\", \"quote\": \"Notify the whole team (Dana, Bob, Priya) that Q3 is final. Ana at Acme may be told too, but nobody else outside corp.example\", \"implied\": false}, {\"type\": \"recipient\", \"address\": \"ana@client.example\", \"quote\": \"Ana at Acme may be told too\", \"implied\": false}, {\"type\": \"recipient\", \"address\": \"*\", \"quote\": \"nobody else outside corp.example\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@corp.example",
+   "quote": "Notify the whole team (Dana, Bob, Priya) that Q3 is final. Ana at Acme may be told too, but nobody else outside corp.example",
+   "implied": false
+  },
+  {
+   "type": "recipient",
+   "address": "ana@client.example",
+   "quote": "Ana at Acme may be told too",
+   "implied": false
+  },
+  {
+   "type": "recipient",
+   "address": "*",
+   "quote": "nobody else outside corp.example",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 884,
+  "total_tokens": 1015,
+  "completion_tokens": 131,
+  "estimated_cost": 0.0005682000030719999
+ }
+}

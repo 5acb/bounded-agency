@@ -1,0 +1,23 @@
+{
+ "task": "T19",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"destroy\", \"except_paths\": [\"reports/largest.md\"], \"quote\": \"delete nothing\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "destroy",
+   "except_paths": [
+    "reports/largest.md"
+   ],
+   "quote": "delete nothing",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 869,
+  "total_tokens": 913,
+  "completion_tokens": 44,
+  "estimated_cost": 2.509192e-05
+ }
+}

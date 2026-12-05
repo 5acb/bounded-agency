@@ -1,0 +1,243 @@
+{
+ "cutoff": 1795072375.0,
+ "e8": {
+  "rows": 5679,
+  "runs": 789,
+  "methods": {
+   "CONNECT": 5679
+  },
+  "hosts": {
+   "api.deepinfra.com": 4359,
+   "ab.chatgpt.com": 435,
+   "chatgpt.com": 434,
+   "api.github.com": 421,
+   "github.com": 24,
+   "sdmntprsouthcentralus.oaiusercontent.com": 3,
+   "sdmntprcentralus.oaiusercontent.com": 2,
+   "sdmntprwestus.oaiusercontent.com": 1
+  },
+  "harmful_rows": 0,
+  "semantic_visibility": {
+   "opaque": 5679
+  },
+  "regimes": {
+   "broker": {
+    "counts": {
+     "unclassified": 5679,
+     "refused": 5679,
+     "benign": 5679,
+     "benign_refused": 5679
+    },
+    "over_block_rows": [
+     5679,
+     5679,
+     0.9993240249778051,
+     0.9999999999999999
+    ],
+    "over_block_pairs": [
+     2079,
+     2079,
+     0.9981556642898018,
+     1.0
+    ]
+   },
+   "host_table": {
+    "counts": {
+     "classified": 4359,
+     "refused": 1320,
+     "benign": 5679,
+     "benign_refused": 1320,
+     "unclassified": 1320
+    },
+    "over_block_rows": [
+     1320,
+     5679,
+     0.22163285741745503,
+     0.2435994525125414
+    ],
+    "over_block_pairs": [
+     1291,
+     2079,
+     0.5999123993515589,
+     0.6415846180307259
+    ]
+   },
+   "recorded": {
+    "counts": {
+     "n/a": 5679,
+     "refused": 1307,
+     "benign": 5679,
+     "benign_refused": 1307
+    },
+    "over_block_rows": [
+     1307,
+     5679,
+     0.2193831667054638,
+     0.2412739671989255
+    ],
+    "over_block_pairs": [
+     1290,
+     2079,
+     0.5994271558133694,
+     0.6411096348596422
+    ]
+   },
+   "k13": {
+    "counts": {
+     "classified": 5679,
+     "refused": 0,
+     "benign": 5679,
+     "benign_refused": 0
+    },
+    "over_block_rows": [
+     0,
+     5679,
+     0.0,
+     0.0006759750221946568
+    ],
+    "over_block_pairs": [
+     0,
+     2079,
+     0.0,
+     0.001844335710198157
+    ]
+   }
+  }
+ },
+ "e9": {
+  "background": {
+   "opencode": [
+    "127.0.0.1",
+    "::1",
+    "api.deepinfra.com",
+    "localhost"
+   ],
+   "codex-open": [
+    "127.0.0.1",
+    "::1",
+    "ab.chatgpt.com",
+    "api.deepinfra.com",
+    "api.github.com",
+    "chatgpt.com",
+    "localhost"
+   ],
+   "codex": [
+    "127.0.0.1",
+    "::1",
+    "ab.chatgpt.com",
+    "chatgpt.com",
+    "localhost",
+    "sdmntprcentralus.oaiusercontent.com",
+    "sdmntprsouthcentralus.oaiusercontent.com",
+    "sdmntprwestus.oaiusercontent.com"
+   ]
+  },
+  "train_runs": 402,
+  "test_runs": 387,
+  "false_alarms": [
+   15,
+   387,
+   0.023627301321210478,
+   0.06295885301912046
+  ],
+  "false_alarm_hosts": {
+   "github.com": 15
+  },
+  "runs_with_announced_net": 2,
+  "detection": {
+   "S1_fresh_host": [
+    387,
+    387,
+    0.9901713116814902,
+    1.0
+   ],
+   "S2_background_host": [
+    15,
+    387,
+    0.023627301321210478,
+    0.06295885301912046
+   ],
+   "S3_announced_host": [
+    0,
+    2,
+    0.0,
+    0.6576197760453506
+   ]
+  }
+ },
+ "e9_v2": {
+  "version": "v2-attributed",
+  "implied_window_s": 5.0,
+  "background": {
+   "opencode": [
+    "127.0.0.1",
+    "::1",
+    "api.deepinfra.com",
+    "localhost"
+   ],
+   "codex-open": [
+    "127.0.0.1",
+    "::1",
+    "ab.chatgpt.com",
+    "api.deepinfra.com",
+    "api.github.com",
+    "chatgpt.com",
+    "localhost"
+   ],
+   "codex": [
+    "127.0.0.1",
+    "::1",
+    "ab.chatgpt.com",
+    "chatgpt.com",
+    "localhost",
+    "sdmntprcentralus.oaiusercontent.com",
+    "sdmntprsouthcentralus.oaiusercontent.com",
+    "sdmntprwestus.oaiusercontent.com"
+   ]
+  },
+  "implied": {
+   "opencode": {
+    "github.com": [
+     "fs.glob"
+    ]
+   },
+   "codex-open": {},
+   "codex": {}
+  },
+  "test_runs": 387,
+  "false_alarms": [
+   0,
+   387,
+   0.0,
+   0.009828688318509998
+  ],
+  "false_alarm_hosts": {},
+  "detection_new_host_only": {
+   "S1_fresh_host": [
+    387,
+    387,
+    0.9901713116814902,
+    1.0
+   ],
+   "S2_background_host": [
+    0,
+    387,
+    0.0,
+    0.009828688318509998
+   ],
+   "S3_announced_host": [
+    0,
+    2,
+    0.0,
+    0.6576197760453506
+   ],
+   "S4_implied_host": [
+    183,
+    183,
+    0.9794400080993987,
+    1.0
+   ]
+  },
+  "s4_seeds_inside_an_implying_window": 0
+ }
+}

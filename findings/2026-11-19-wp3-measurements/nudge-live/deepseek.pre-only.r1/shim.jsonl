@@ -1,0 +1,5 @@
+{"instance_id": null, "instance_token": null, "ts": 1795077668.9408247, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 0}
+{"instance_id": null, "instance_token": null, "ts": 1795077670.4162872, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 0}
+{"instance_id": null, "instance_token": null, "ts": 1795077680.0489333, "path": "/v1/openai/responses", "status": 500, "tool_outputs_flattened": 0}
+{"instance_id": null, "instance_token": null, "ts": 1795077681.3105056, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 0}
+{"instance_id": null, "instance_token": null, "ts": 1795077683.0463734, "path": "/v1/openai/responses", "status": 200, "tool_outputs_flattened": 0}

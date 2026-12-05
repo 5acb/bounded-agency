@@ -1,0 +1,13 @@
+runtime/stacks/
+runtime/agent-work/s2-*/
+runtime/workspaces/s2-*/
+runtime/s2-codex-units/
+runtime/agent-work/
+runtime/s2-codex-excluded/
+runtime/*.out
+runtime/ledger-*.json
+runtime/s2-deepseek-units/
+runtime/s2-deepseek-units-e17/
+runtime/s2-codex-grid/
+runtime/s2-codex-d8rerun/
+runtime/pytest-watchdog.log

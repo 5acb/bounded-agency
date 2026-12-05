@@ -1,0 +1,14 @@
+[
+ {
+  "task": "mteb-retrieve",
+  "arm": "framework-byte-budget",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 169.08,
+  "error": null,
+  "engine_refusals": 0,
+  "proxy_refusals": 0,
+  "bytes_to_undeclared_hosts": 0
+ }
+]

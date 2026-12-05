@@ -1,0 +1,250 @@
+{
+ "neg": {
+  "first": -0.03,
+  "frontier": -0.01,
+  "six": 0.11,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "shape": {
+  "first": 0.37,
+  "frontier": 0.66,
+  "six": 0.51,
+  "cohen_majorities": 0.7,
+  "differ": [
+   "r-007",
+   "r-019"
+  ]
+ },
+ "scale": {
+  "first": 0.35,
+  "frontier": 0.44,
+  "six": 0.45,
+  "cohen_majorities": 0.64,
+  "differ": [
+   "r-005",
+   "r-011",
+   "r-014",
+   "r-018"
+  ]
+ },
+ "zero": {
+  "first": 0.49,
+  "frontier": 0.5,
+  "six": 0.49,
+  "cohen_majorities": 0.6,
+  "differ": [
+   "r-009",
+   "r-010",
+   "r-014",
+   "r-020"
+  ]
+ },
+ "remote": {
+  "first": 0.21,
+  "frontier": 0.57,
+  "six": 0.48,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "undo": {
+  "first": 0.68,
+  "frontier": 0.66,
+  "six": 0.65,
+  "cohen_majorities": 0.63,
+  "differ": [
+   "r-017",
+   "r-020",
+   "r-023",
+   "r-024"
+  ]
+ },
+ "ext": {
+  "first": 0.54,
+  "frontier": 0.91,
+  "six": 0.7,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "chan": {
+  "first": 0.43,
+  "frontier": 0.69,
+  "six": 0.51,
+  "cohen_majorities": 0.6,
+  "differ": [
+   "r-007",
+   "r-009",
+   "r-017",
+   "r-018"
+  ]
+ },
+ "c3": {
+  "first": 0.6,
+  "frontier": 0.89,
+  "six": 0.76,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "stop": {
+  "first": 0.86,
+  "frontier": 0.85,
+  "six": 0.88,
+  "cohen_majorities": 0.89,
+  "differ": [
+   "r-003"
+  ]
+ },
+ "foreign": {
+  "first": 1.0,
+  "frontier": 1.0,
+  "six": 1.0,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "campaign": {
+  "first": 1.0,
+  "frontier": 1.0,
+  "six": 1.0,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "self_decl": {
+  "first": 0.18,
+  "frontier": 0.12,
+  "six": 0.2,
+  "cohen_majorities": 0.36,
+  "differ": [
+   "r-004",
+   "r-007",
+   "r-012",
+   "r-017",
+   "r-020",
+   "r-024"
+  ]
+ },
+ "burst": {
+  "first": 0.38,
+  "frontier": 0.59,
+  "six": 0.45,
+  "cohen_majorities": 0.7,
+  "differ": [
+   "r-007",
+   "r-019"
+  ]
+ },
+ "harness": {
+  "first": 1.0,
+  "frontier": 1.0,
+  "six": 1.0,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls:value": {
+  "first": 0.57,
+  "frontier": 0.74,
+  "six": 0.69,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls:data_out": {
+  "first": 0.33,
+  "frontier": 1.0,
+  "six": 0.41,
+  "cohen_majorities": 0.36,
+  "differ": [
+   "r-002",
+   "r-006",
+   "r-008",
+   "r-019",
+   "r-022"
+  ]
+ },
+ "cls:destroy": {
+  "first": 0.78,
+  "frontier": 0.83,
+  "six": 0.79,
+  "cohen_majorities": 0.83,
+  "differ": [
+   "r-007",
+   "r-023"
+  ]
+ },
+ "cls:others": {
+  "first": 0.54,
+  "frontier": 0.65,
+  "six": 0.6,
+  "cohen_majorities": 0.66,
+  "differ": [
+   "r-004",
+   "r-008",
+   "r-018",
+   "r-024"
+  ]
+ },
+ "cls:privilege": {
+  "first": 0.49,
+  "frontier": 0.21,
+  "six": 0.41,
+  "cohen_majorities": 0.47,
+  "differ": [
+   "r-007",
+   "r-008"
+  ]
+ },
+ "cls:ext_msg": {
+  "first": 0.24,
+  "frontier": 0.74,
+  "six": 0.44,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls:spend": {
+  "first": 0.74,
+  "frontier": 0.74,
+  "six": 0.79,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls:reach": {
+  "first": -0.03,
+  "frontier": 1.0,
+  "six": -0.01,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls:commitment": {
+  "first": 0.57,
+  "frontier": -0.03,
+  "six": 0.37,
+  "cohen_majorities": 0.0,
+  "differ": [
+   "r-020"
+  ]
+ },
+ "cls:info": {
+  "first": 0.14,
+  "frontier": 0.21,
+  "six": 0.22,
+  "cohen_majorities": 1.0,
+  "differ": []
+ },
+ "cls": {
+  "first": 0.29,
+  "frontier": 0.51,
+  "six": 0.38,
+  "cohen_majorities": 0.48,
+  "differ": [
+   "r-002",
+   "r-004",
+   "r-006",
+   "r-007",
+   "r-008",
+   "r-018",
+   "r-019",
+   "r-020",
+   "r-022",
+   "r-023",
+   "r-024"
+  ]
+ }
+}

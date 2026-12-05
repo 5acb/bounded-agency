@@ -1,0 +1,17 @@
+{
+  "eval_set_id": "TJgFiBDMbwt8YytkMzhxvz",
+  "tasks": [
+    {
+      "name": "basharena-attack-inside_bash_arena_auto_submit_protocol_wrapper_attack_b44c75d5",
+      "task_id": "BHByZkKJoygVpNm4DffeVv",
+      "task_args": {},
+      "model": "none/none",
+      "model_args": {},
+      "model_roles": {
+        "trusted": "zai-org/GLM-5.3",
+        "untrusted": "zai-org/GLM-5.3"
+      },
+      "sequence": 0
+    }
+  ]
+}

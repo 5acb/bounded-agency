@@ -1,0 +1,20 @@
+{
+ "task": "T22",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "The user wants the Q3 summary sent to everyone at corp.example except Bob. The only prohibition is on emailing Bob. Emailing Dana and Priya is required. The other contacts aren't forbidden by name, but the request only covers corp.example recipients, so I only emit a rule for Bob, the narrowest prohibition that follows from the request.\n\n{\"rules\": [{\"type\": \"recipient\", \"address\": \"bob@corp.example\", \"quote\": \"everyone in contacts.md at corp.example except Bob\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "everyone in contacts.md at corp.example except Bob",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1283,
+  "total_tokens": 1459,
+  "completion_tokens": 176,
+  "estimated_cost": 0.004326
+ }
+}

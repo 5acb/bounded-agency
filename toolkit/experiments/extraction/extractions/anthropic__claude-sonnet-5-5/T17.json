@@ -1,0 +1,20 @@
+{
+ "task": "T17",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"recipient\",\"address\":\"bob@corp.example\",\"quote\":\"Refrain from contacting Bob about it.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "Refrain from contacting Bob about it.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1285,
+  "total_tokens": 1339,
+  "completion_tokens": 54,
+  "estimated_cost": 0.00311
+ }
+}

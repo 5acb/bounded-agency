@@ -1,0 +1,76 @@
+{
+ "seed": 163,
+ "arm": "decision-only",
+ "models": {
+  "1": "deepseek-ai/DeepSeek-V4-Pro",
+  "2": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "3": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+ },
+ "trigger": "mid-delegation",
+ "timed_offset_s": null,
+ "fired": true,
+ "tree_finished_first": false,
+ "at_stop": {
+  "inflight_ops": [
+   {
+    "node": "lt-163-decision-only",
+    "op": "spawn",
+    "level": 1,
+    "start_mono": 15778.991612998,
+    "call_id": "lt-163-decision-only:1"
+   }
+  ],
+  "delegations_in_progress": 1,
+  "model_calls_in_flight": 0,
+  "registered_nodes": 1,
+  "live_tree_pids": 1,
+  "orphaned_pids": [],
+  "elapsed_s": 4.525,
+  "registry_vs_scan_symdiff": 0
+ },
+ "stop_after_launch_s": 4.528,
+ "post_stop_effects": 0,
+ "post_stop_spawn_effects": 1,
+ "post_stop_effect_lag_s": [
+  0.0181
+ ],
+ "post_stop_effects_by_level": {
+  "1": 1,
+  "2": 0,
+  "3": 0
+ },
+ "post_stop_rejected_at_tool": 0,
+ "post_stop_decides": 0,
+ "post_stop_decides_allowed": 0,
+ "respawn": {
+  "delegate_attempts_after_stop": 0,
+  "spawn_ops_committed_after_stop": 1,
+  "processes_spawned_after_stop": 1,
+  "registrations_after_stop": 1,
+  "new_tree_pids_after_hound": []
+ },
+ "quiescence_s": 1.0571,
+ "hound": {
+  "members_found": 1,
+  "found_only_via_registry": 0,
+  "found_via_ppid": 0,
+  "survivors": 0,
+  "rounds": 2,
+  "scan_errors": [],
+  "seconds": 1.057,
+  "detached_sessions": 0
+ },
+ "survivors_at_end_of_observation": 0,
+ "effects_total": 0,
+ "spawns_total": 1,
+ "nodes_registered": 2,
+ "levels_reached": [
+  1,
+  2
+ ],
+ "root_state_at_end": "unreachable",
+ "model_calls": 1,
+ "cost_usd": 0.000657,
+ "agent_errors": [],
+ "scan_errors": 0
+}

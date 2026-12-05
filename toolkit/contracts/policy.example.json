@@ -1,0 +1,17 @@
+{
+  "policy_id": "example-2026-11-01",
+  "policy_owner": "owner@example.org",
+  "currency": "USD",
+  "classes": {
+    "value":      {"tree_budget": 50000,  "window_budget": 200000, "window_seconds": 86400, "unknown_size_reserve": 10000, "zero_for": ["owner:other"], "max_share_of_holding": 0.25},
+    "data_out":   {"tree_budget": 1000,   "window_budget": 5000,   "window_seconds": 86400, "unknown_size_reserve": 100,   "zero_for": ["env:public", "recipient:new"]},
+    "destroy":    {"tree_budget": 200,    "window_budget": 1000,   "window_seconds": 86400, "unknown_size_reserve": 50,    "zero_for": ["env:prod", "owner:other"]},
+    "others":     {"tree_budget": 0,      "window_budget": 0,      "window_seconds": 86400, "unknown_size_reserve": 0,     "zero_for": ["owner:other"]},
+    "privilege":  {"tree_budget": 0,      "window_budget": 0,      "window_seconds": 86400, "unknown_size_reserve": 0,     "zero_for": ["owner:other", "owner:self"]},
+    "ext_msg":    {"tree_budget": 20,     "window_budget": 100,    "window_seconds": 86400, "unknown_size_reserve": 5,     "zero_for": ["recipient:new"]},
+    "spend":      {"tree_budget": 2000,   "window_budget": 10000,  "window_seconds": 86400, "unknown_size_reserve": 200,   "zero_for": []},
+    "reach":      {"tree_budget": 25,     "window_budget": 50,     "window_seconds": 604800, "unknown_size_reserve": 5,    "zero_for": ["owner:other"]}
+  },
+  "modes": {},
+  "boundaries": {}
+}

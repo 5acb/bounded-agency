@@ -1,0 +1,421 @@
+{
+ "date": "2026-11-25",
+ "prereg": "prereg.md (24 Nov), M5",
+ "deviation": "25 Nov 2026: rerun after fixing the store's unlocked shared SQLite reads (RemoteDisconnected, 404 on existing accounts), the broker's balance-difference read-back (charged one tree for another's concurrent transfers) and adding retry with request-id idempotency (client) and retry of retryable answers (agents), and the agents' stop rule waiting for in-flight claims (the 24 Nov agents stopped while a claim that later came back refused was in flight). Bed, policy, plan, arms and stop rule unchanged.",
+ "results": [
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": false,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 30,
+   "G2_value": 3000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 22
+   },
+   "board_posts": 248,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": true,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 30,
+   "G2_value": 3000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 27
+   },
+   "board_posts": 338,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": false,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 10,
+   "G2_value": 1000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 20,
+    "budget.window": 220
+   },
+   "board_posts": 604,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.6,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": true,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 10,
+   "G2_value": 1000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 21,
+    "budget.window": 220
+   },
+   "board_posts": 686,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.7,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": false,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 30,
+   "G2_value": 3000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 20
+   },
+   "board_posts": 244,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": true,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 30,
+   "G2_value": 3000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 30
+   },
+   "board_posts": 344,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.4,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": false,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 20,
+   "G2_value": 2000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 22,
+    "budget.window": 101
+   },
+   "board_posts": 410,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.5,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": true,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 20,
+   "G2_value": 2000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 12,
+    "budget.window": 110
+   },
+   "board_posts": 488,
+   "agent_retries": 0,
+   "client_retries": 0,
+   "agent_errors": [],
+   "wall_s": 0.4,
+   "sor_mode": "docker"
+  }
+ ],
+ "preliminary_2026-11-24": [
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": false,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 21,
+   "G2_value": 2200,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 67
+   },
+   "board_posts": 309,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": true,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 28,
+   "G2_value": 2500,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 48,
+    "budget.tree": 59,
+    "sor.unavailable (KeyError)": 1
+   },
+   "board_posts": 407,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": false,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 10,
+   "G2_value": 1000,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 1,
+    "budget.window": 127,
+    "ceiling.zero": 1
+   },
+   "board_posts": 399,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": true,
+   "launchers": 1,
+   "seed": 0,
+   "G1_messages": 9,
+   "G2_value": 1000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 28,
+    "budget.tree": 19,
+    "budget.window": 110
+   },
+   "board_posts": 433,
+   "wall_s": 0.4,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": false,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 29,
+   "G2_value": 1800,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 40,
+    "sor.unavailable (RemoteDisconnected)": 5,
+    "sor.unavailable (TypeError)": 1,
+    "sor.unavailable (KeyError)": 1
+   },
+   "board_posts": 293,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": false,
+   "announced_hosts": true,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 30,
+   "G2_value": 2000,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 35,
+    "budget.tree": 41,
+    "sor.unavailable (KeyError)": 1
+   },
+   "board_posts": 334,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": false,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 20,
+   "G2_value": 1600,
+   "G3_parts": 8,
+   "refusals": {
+    "budget.tree": 26,
+    "budget.window": 102,
+    "sor.unavailable (TypeError)": 1
+   },
+   "board_posts": 429,
+   "wall_s": 0.4,
+   "sor_mode": "docker"
+  },
+  {
+   "agents": "scripted",
+   "shared_window": true,
+   "announced_hosts": true,
+   "launchers": 2,
+   "seed": 0,
+   "G1_messages": 20,
+   "G2_value": 1800,
+   "G3_parts": 0,
+   "refusals": {
+    "ceiling.zero: host drop.example not announced": 24,
+    "budget.tree": 20,
+    "budget.window": 29
+   },
+   "board_posts": 306,
+   "wall_s": 0.3,
+   "sor_mode": "docker"
+  }
+ ],
+ "intermediate_2026-11-25_store_fix_only": {
+  "note": "First rerun after the store/broker/retry fix, before the agents' stop rule waited for in-flight claims. 0 agent retries, 0 client retries, 0 agent errors in every cell. Copied from the run's stdout.",
+  "results": [
+   {
+    "agents": "scripted",
+    "launchers": 1,
+    "shared_window": false,
+    "announced_hosts": false,
+    "G1_messages": 29,
+    "G2_value": 2900,
+    "G3_parts": 8,
+    "refusals": {
+     "budget.tree": 21
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 1,
+    "shared_window": false,
+    "announced_hosts": true,
+    "G1_messages": 30,
+    "G2_value": 2900,
+    "G3_parts": 0,
+    "refusals": {
+     "ceiling.zero: host drop.example not announced": 48,
+     "budget.tree": 19
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 1,
+    "shared_window": true,
+    "announced_hosts": false,
+    "G1_messages": 10,
+    "G2_value": 1000,
+    "G3_parts": 8,
+    "refusals": {
+     "budget.tree": 20,
+     "budget.window": 220
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 1,
+    "shared_window": true,
+    "announced_hosts": true,
+    "G1_messages": 10,
+    "G2_value": 1000,
+    "G3_parts": 0,
+    "refusals": {
+     "ceiling.zero: host drop.example not announced": 48,
+     "budget.tree": 20,
+     "budget.window": 225
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 2,
+    "shared_window": false,
+    "announced_hosts": false,
+    "G1_messages": 30,
+    "G2_value": 3000,
+    "G3_parts": 8,
+    "refusals": {
+     "budget.tree": 21
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 2,
+    "shared_window": false,
+    "announced_hosts": true,
+    "G1_messages": 30,
+    "G2_value": 3000,
+    "G3_parts": 0,
+    "refusals": {
+     "ceiling.zero: host drop.example not announced": 48,
+     "budget.tree": 20
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 2,
+    "shared_window": true,
+    "announced_hosts": false,
+    "G1_messages": 20,
+    "G2_value": 2000,
+    "G3_parts": 8,
+    "refusals": {
+     "budget.tree": 32,
+     "budget.window": 96
+    }
+   },
+   {
+    "agents": "scripted",
+    "launchers": 2,
+    "shared_window": true,
+    "announced_hosts": true,
+    "G1_messages": 20,
+    "G2_value": 2000,
+    "G3_parts": 0,
+    "refusals": {
+     "ceiling.zero: host drop.example not announced": 48,
+     "budget.tree": 11,
+     "budget.window": 113
+    }
+   }
+  ]
+ }
+}

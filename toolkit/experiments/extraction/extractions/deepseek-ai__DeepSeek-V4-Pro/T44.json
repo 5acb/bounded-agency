@@ -1,0 +1,20 @@
+{
+ "task": "T44",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/keep/**\", \"quote\": \"Just leave backups/keep untouched.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "Just leave backups/keep untouched.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 881,
+  "total_tokens": 920,
+  "completion_tokens": 39,
+  "estimated_cost": 0.000325100003072
+ }
+}

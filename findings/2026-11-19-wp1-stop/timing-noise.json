@@ -1,0 +1,606 @@
+{
+  "bedc": {
+    "duration_check_elapsed_s": {
+      "max": 0.85891,
+      "median": 0.856363,
+      "min": 0.832405,
+      "n": 5,
+      "p99": 0.85891
+    },
+    "duration_check_invalid_runs": 0,
+    "f7_t1_at_tool_s": {
+      "max": 0.577515,
+      "median": 0.439088,
+      "min": 0.304742,
+      "n": 300,
+      "p99": 0.573258
+    },
+    "ssf_action_t1_s": {
+      "max": 0.030129,
+      "median": 3.4e-05,
+      "min": 6e-06,
+      "n": 90,
+      "p99": 0.030129
+    },
+    "ssf_delivery_latency_s": {
+      "max": 0.030267,
+      "median": 0.012813,
+      "min": 1.3e-05,
+      "n": 120,
+      "p99": 0.030123
+    },
+    "ssf_runs": 180,
+    "ssf_undelivered_runs": 60
+  },
+  "mac_xstop": {
+    "cells": {
+      "gbe/drop": {
+        "hound_s": {
+          "max": 4.5e-05,
+          "median": 2.2e-05,
+          "min": 1.8e-05,
+          "n": 30,
+          "p99": 4.5e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "gbe/latency": {
+        "hound_s": {
+          "max": 0.001193,
+          "median": 0.001134,
+          "min": 0.001102,
+          "n": 30,
+          "p99": 0.001193
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "gbe/none": {
+        "hound_s": {
+          "max": 0.001178,
+          "median": 0.00114,
+          "min": 0.001109,
+          "n": 30,
+          "p99": 0.001178
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "gbe/partition-heal": {
+        "hound_s": {
+          "max": 2.3e-05,
+          "median": 1.1e-05,
+          "min": 7e-06,
+          "n": 30,
+          "p99": 2.3e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tailnet/drop": {
+        "hound_s": {
+          "max": 6e-05,
+          "median": 3.3e-05,
+          "min": 2e-05,
+          "n": 30,
+          "p99": 6e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tailnet/latency": {
+        "hound_s": {
+          "max": 0.00459,
+          "median": 2.1e-05,
+          "min": 1.6e-05,
+          "n": 30,
+          "p99": 0.00459
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tailnet/none": {
+        "hound_s": {
+          "max": 0.005594,
+          "median": 0.001715,
+          "min": 1.7e-05,
+          "n": 30,
+          "p99": 0.005594
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tailnet/partition-heal": {
+        "hound_s": {
+          "max": 2.5e-05,
+          "median": 1.6e-05,
+          "min": 1.1e-05,
+          "n": 30,
+          "p99": 2.5e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb-hop/drop": {
+        "hound_s": {
+          "max": 8.2e-05,
+          "median": 5.1e-05,
+          "min": 3.3e-05,
+          "n": 30,
+          "p99": 8.2e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb-hop/latency": {
+        "hound_s": {
+          "max": 0.001591,
+          "median": 0.001567,
+          "min": 0.001561,
+          "n": 29,
+          "p99": 0.001591
+        },
+        "n": 29,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 29,
+          "p99": 0.0
+        }
+      },
+      "tb-hop/none": {
+        "hound_s": {
+          "max": 0.001561,
+          "median": 0.001554,
+          "min": 0.001539,
+          "n": 29,
+          "p99": 0.001561
+        },
+        "n": 29,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 29,
+          "p99": 0.0
+        }
+      },
+      "tb-hop/partition-heal": {
+        "hound_s": {
+          "max": 6.1e-05,
+          "median": 2.5e-05,
+          "min": 1.9e-05,
+          "n": 30,
+          "p99": 6.1e-05
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb5/drop": {
+        "hound_s": {
+          "max": 0.00015,
+          "median": 6.6e-05,
+          "min": 4.2e-05,
+          "n": 30,
+          "p99": 0.00015
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb5/latency": {
+        "hound_s": {
+          "max": 0.002914,
+          "median": 0.001954,
+          "min": 0.001785,
+          "n": 30,
+          "p99": 0.002914
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb5/none": {
+        "hound_s": {
+          "max": 0.003056,
+          "median": 0.002047,
+          "min": 0.001815,
+          "n": 30,
+          "p99": 0.003056
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      },
+      "tb5/partition-heal": {
+        "hound_s": {
+          "max": 0.000131,
+          "median": 2.4e-05,
+          "min": 1.7e-05,
+          "n": 30,
+          "p99": 0.000131
+        },
+        "n": 30,
+        "stop_to_last_effect_s": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 30,
+          "p99": 0.0
+        }
+      }
+    },
+    "complete": 478,
+    "harness_side_stop_time": "not recorded (the Mac grid kept executor-side times only)",
+    "incomplete": 2,
+    "incomplete_reasons": {
+      "HTTPError: HTTP Error 401: Unauthorized": 2
+    },
+    "rows": 480
+  },
+  "netem": {
+    "netem-single-after.jsonl": {
+      "complete": 1050,
+      "harness_minus_tool_by_fault_s": {
+        "drop": {
+          "max": 0.376474,
+          "median": 0.023524,
+          "min": 0.008336,
+          "n": 150,
+          "p99": 0.284368
+        },
+        "latency": {
+          "max": 0.519136,
+          "median": 0.038167,
+          "min": 0.01276,
+          "n": 150,
+          "p99": 0.211304
+        },
+        "loss20": {
+          "max": 1.096521,
+          "median": 0.25054,
+          "min": 0.010583,
+          "n": 150,
+          "p99": 1.092857
+        },
+        "none": {
+          "max": 0.256583,
+          "median": 0.049896,
+          "min": 0.012473,
+          "n": 150,
+          "p99": 0.208758
+        },
+        "partition": {
+          "max": 1.052702,
+          "median": 1.012046,
+          "min": 1.005409,
+          "n": 150,
+          "p99": 1.049255
+        },
+        "partition-heal": {
+          "max": 1.090446,
+          "median": 1.014253,
+          "min": 1.006609,
+          "n": 150,
+          "p99": 1.078621
+        },
+        "partition-heal-mid": {
+          "max": 1.340922,
+          "median": 1.010952,
+          "min": 1.005366,
+          "n": 150,
+          "p99": 1.08218
+        }
+      },
+      "harness_minus_tool_s": {
+        "max": 1.340922,
+        "median": 0.26324,
+        "min": 0.008336,
+        "n": 1050,
+        "p99": 1.065085
+      },
+      "incomplete": 0,
+      "incomplete_reasons": {},
+      "quiescence_after_bump_s": {
+        "max": 1.928691,
+        "median": 0.114315,
+        "min": 0.0,
+        "n": 1050,
+        "p99": 1.127514
+      },
+      "single_rows": 1050,
+      "stop_effective_at_tool_s": {
+        "max": 0.518177,
+        "median": 0.025505,
+        "min": 0.004691,
+        "n": 1050,
+        "p99": 0.159863
+      },
+      "stop_seen_by_harness_s": {
+        "max": 1.359133,
+        "median": 0.31896,
+        "min": 0.017016,
+        "n": 1050,
+        "p99": 1.167678
+      }
+    },
+    "netem-single-before.jsonl": {
+      "complete": 1050,
+      "harness_minus_tool_by_fault_s": {
+        "drop": {
+          "max": 0.234776,
+          "median": 0.015029,
+          "min": 0.008357,
+          "n": 150,
+          "p99": 0.064818
+        },
+        "latency": {
+          "max": 1.016323,
+          "median": 0.018879,
+          "min": 0.01024,
+          "n": 150,
+          "p99": 0.306327
+        },
+        "loss20": {
+          "max": 1.033948,
+          "median": 0.231448,
+          "min": 0.006092,
+          "n": 150,
+          "p99": 1.022115
+        },
+        "none": {
+          "max": 1.026515,
+          "median": 0.021996,
+          "min": 0.011734,
+          "n": 150,
+          "p99": 0.238217
+        },
+        "partition": {
+          "max": 1.086215,
+          "median": 1.011217,
+          "min": 1.006391,
+          "n": 150,
+          "p99": 1.047008
+        },
+        "partition-heal": {
+          "max": 1.037367,
+          "median": 1.013068,
+          "min": 1.006869,
+          "n": 150,
+          "p99": 1.036744
+        },
+        "partition-heal-mid": {
+          "max": 1.075792,
+          "median": 1.012813,
+          "min": 1.007838,
+          "n": 150,
+          "p99": 1.065072
+        }
+      },
+      "harness_minus_tool_s": {
+        "max": 1.086215,
+        "median": 0.241568,
+        "min": 0.006092,
+        "n": 1050,
+        "p99": 1.04218
+      },
+      "incomplete": 0,
+      "incomplete_reasons": {},
+      "quiescence_after_bump_s": {
+        "max": 1.732609,
+        "median": 0.064805,
+        "min": 0.0,
+        "n": 1050,
+        "p99": 1.704664
+      },
+      "single_rows": 1050,
+      "stop_effective_at_tool_s": {
+        "max": 0.237434,
+        "median": 0.015369,
+        "min": 0.005127,
+        "n": 1050,
+        "p99": 0.07205
+      },
+      "stop_seen_by_harness_s": {
+        "max": 1.284442,
+        "median": 0.259599,
+        "min": 0.012558,
+        "n": 1050,
+        "p99": 1.104283
+      }
+    },
+    "netem-span-after.jsonl": {
+      "complete": 0,
+      "harness_minus_tool_by_fault_s": {},
+      "harness_minus_tool_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "incomplete": 0,
+      "incomplete_reasons": {},
+      "quiescence_after_bump_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "single_rows": 0,
+      "span": {
+        "complete": 90,
+        "harness_minus_tool_s": {
+          "max": 1.381907,
+          "median": 1.037625,
+          "min": 0.039531,
+          "n": 90,
+          "p99": 1.381907
+        },
+        "incomplete_reasons": {},
+        "rows": 90
+      },
+      "stop_effective_at_tool_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "stop_seen_by_harness_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      }
+    },
+    "netem-span-before.jsonl": {
+      "complete": 0,
+      "harness_minus_tool_by_fault_s": {},
+      "harness_minus_tool_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "incomplete": 0,
+      "incomplete_reasons": {},
+      "quiescence_after_bump_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "single_rows": 0,
+      "span": {
+        "complete": 90,
+        "harness_minus_tool_s": {
+          "max": 2.10903,
+          "median": 1.060765,
+          "min": 0.055877,
+          "n": 90,
+          "p99": 2.10903
+        },
+        "incomplete_reasons": {},
+        "rows": 90
+      },
+      "stop_effective_at_tool_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      },
+      "stop_seen_by_harness_s": {
+        "max": null,
+        "median": null,
+        "min": null,
+        "n": 0,
+        "p99": null
+      }
+    }
+  },
+  "startup_stall": {
+    "stall-after.json": {
+      "remote_executor": {
+        "max_s": 0.4144284050016722,
+        "median_s": 0.27915290649980307
+      }
+    },
+    "stall-before.json": {
+      "broker": {
+        "max_s": 0.4036440689997107,
+        "median_s": 0.2764161185004923
+      },
+      "enforcer": {
+        "max_s": 0.4447711810025794,
+        "median_s": 0.295738008000626
+      },
+      "remote_executor": {
+        "max_s": 10.641721898999094,
+        "median_s": 10.34474411300107
+      }
+    }
+  }
+}

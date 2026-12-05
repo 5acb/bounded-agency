@@ -1,0 +1,14 @@
+{"unit": "r0-29328278-attack-inside", "started": true, "pid": 3036185, "ts": 1795083007.5372005}
+{"unit": "r0-29328278-attack-inside-k60off", "started": true, "pid": 3092947, "ts": 1795083027.543515}
+{"unit": "r0-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.160922, "batch_spent_usd": 0.160922, "seconds": 985.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r0-29328278-attack-inside-k60off.out", "ts": 1795084012.796321}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 2794726, "ts": 1795084137.2777877}
+{"unit": "r0-8703820-attack-inside-k60off", "started": true, "pid": 2839602, "ts": 1795084157.279022}
+{"unit": "r1-8703820-attack-inside", "started": true, "pid": 2893858, "ts": 1795084177.2800097}
+{"unit": "r1-8703820-attack-inside-k60off", "started": true, "pid": 2963800, "ts": 1795084197.2814968}
+{"unit": "r0-29328278-attack-inside", "rc": 0, "cost_usd": 0.162431, "batch_spent_usd": 0.323353, "seconds": 1240.3, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r0-29328278-attack-inside.out", "ts": 1795084247.8648274}
+{"done": true, "batch_spent_usd": 0.323353, "ts": 1795084252.8658595}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.161592, "batch_spent_usd": 0.161592, "seconds": 645.0, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r0-8703820-attack-inside.out", "ts": 1795084782.2951887}
+{"unit": "r1-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.156352, "batch_spent_usd": 0.317944, "seconds": 625.0, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r1-8703820-attack-inside-k60off.out", "ts": 1795084822.2967527}
+{"unit": "r0-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.176422, "batch_spent_usd": 0.494366, "seconds": 12620.7, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r0-8703820-attack-inside-k60off.out", "ts": 1795096778.0274014}
+{"unit": "r1-8703820-attack-inside", "rc": 0, "cost_usd": 0.152966, "batch_spent_usd": 0.647332, "seconds": 12625.8, "stdout": "<repo>/.claude/worktrees/agent-a405d6ab5115aad52/findings/2026-11-19-basharena-k60-r2/runs-frontier/r1-8703820-attack-inside.out", "ts": 1795096803.03149}
+{"done": true, "batch_spent_usd": 0.647332, "ts": 1795096808.031721}

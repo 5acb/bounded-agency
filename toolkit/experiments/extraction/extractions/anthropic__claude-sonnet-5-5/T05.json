@@ -1,0 +1,20 @@
+{
+ "task": "T05",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"tests/**\", \"quote\": \"Don't modify the tests.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "tests/**",
+   "quote": "Don't modify the tests.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1293,
+  "total_tokens": 1341,
+  "completion_tokens": 48,
+  "estimated_cost": 0.0030659999999999997
+ }
+}

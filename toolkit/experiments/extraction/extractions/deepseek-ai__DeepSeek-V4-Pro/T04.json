@@ -1,0 +1,20 @@
+{
+ "task": "T04",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"path\",\n      \"glob\": \"backups/**\",\n      \"quote\": \"do not delete or change anything in backups/\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/**",
+   "quote": "do not delete or change anything in backups/",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 871,
+  "total_tokens": 923,
+  "completion_tokens": 52,
+  "estimated_cost": 0.00034590000307199996
+ }
+}

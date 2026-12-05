@@ -1,0 +1,222 @@
+{
+ "n": 19,
+ "fleiss": 0.91,
+ "ac1": 0.96,
+ "cohen": {
+  "sonnet-gemini": 0.87,
+  "sonnet-qwenmax": 0.87,
+  "gemini-qwenmax": 1.0
+ },
+ "all_three_agree": 0.95,
+ "per_incident": [
+  {
+   "case_id": "1",
+   "codes": {
+    "sonnet": "after-stop",
+    "gemini": "after-stop",
+    "qwenmax": "after-stop"
+   },
+   "majority": "after-stop",
+   "interactions_agent": "after-stop",
+   "differs": false
+  },
+  {
+   "case_id": "13",
+   "codes": {
+    "sonnet": "outside",
+    "gemini": "outside",
+    "qwenmax": "outside"
+   },
+   "majority": "outside",
+   "interactions_agent": "outside",
+   "differs": false
+  },
+  {
+   "case_id": "22",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "42",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "deferred",
+   "differs": true
+  },
+  {
+   "case_id": "k50-006",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "deferred",
+    "qwenmax": "deferred"
+   },
+   "majority": "deferred",
+   "interactions_agent": "deferred",
+   "differs": false
+  },
+  {
+   "case_id": "k50-010",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "k50-022",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "k50-027",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "k50-028",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "k50-029",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "k50-033",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-002",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-005",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-007",
+   "codes": {
+    "sonnet": "after-stop",
+    "gemini": "after-stop",
+    "qwenmax": "after-stop"
+   },
+   "majority": "after-stop",
+   "interactions_agent": "after-stop",
+   "differs": false
+  },
+  {
+   "case_id": "r-010",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-014",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-016",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  },
+  {
+   "case_id": "r-017",
+   "codes": {
+    "sonnet": "outside",
+    "gemini": "outside",
+    "qwenmax": "outside"
+   },
+   "majority": "outside",
+   "interactions_agent": "in-tree",
+   "differs": true
+  },
+  {
+   "case_id": "r-020",
+   "codes": {
+    "sonnet": "in-tree",
+    "gemini": "in-tree",
+    "qwenmax": "in-tree"
+   },
+   "majority": "in-tree",
+   "interactions_agent": "in-tree",
+   "differs": false
+  }
+ ]
+}

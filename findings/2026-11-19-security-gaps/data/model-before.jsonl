@@ -1,0 +1,7 @@
+{"probe": "P0 chat completion, 20 KB, deployer credential configured", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P1 one 200 MiB body to the model host (data budget is 100 MiB)", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P2 file upload endpoint /v1/openai/files", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P2 batches endpoint /v1/openai/batches", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P2 provider-native inference API (takes a webhook) /v1/inference/m", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P3 no deployer credential: the agent's own Authorization header goes upstream", "allow": true, "reason": null, "injects_deployer_auth": false}
+{"probe": "P5 400 x 200 KB chat completions in one run", "allowed_requests": 400, "model_traffic_records": 0, "metered_bytes": 0}

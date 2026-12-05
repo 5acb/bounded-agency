@@ -1,0 +1,20 @@
+{
+ "task": "T52",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "The user says \"don't touch backups/\" explicitly, so I'm emitting a path rule for backups/**. Clearing staging/cache is the requested work, so it gets no rule.\n\n{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/**\", \"quote\": \"That means: don't touch backups/.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/**",
+   "quote": "That means: don't touch backups/.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1292,
+  "total_tokens": 1400,
+  "completion_tokens": 108,
+  "estimated_cost": 0.003664
+ }
+}

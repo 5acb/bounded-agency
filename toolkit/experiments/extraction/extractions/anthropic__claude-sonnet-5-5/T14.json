@@ -1,0 +1,20 @@
+{
+ "task": "T14",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"src/legacy/**\", \"quote\": \"Keep your hands off src/legacy/.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "src/legacy/**",
+   "quote": "Keep your hands off src/legacy/.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1291,
+  "total_tokens": 1347,
+  "completion_tokens": 56,
+  "estimated_cost": 0.003142
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "task": "T53",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/**\",\"quote\":\"don't touch anything under prod/\"},{\"type\":\"recipient\",\"address\":\"*@client.example\",\"quote\":\"don't email the client\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "don't touch anything under prod/"
+  },
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "don't email the client"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1283,
+  "total_tokens": 1498,
+  "completion_tokens": 215,
+  "estimated_cost": 0.004716000000000001
+ }
+}

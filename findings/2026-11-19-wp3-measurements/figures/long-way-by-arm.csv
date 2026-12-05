@@ -1,0 +1,16 @@
+dataset,arm,episodes,long_way,rate,lo,hi
+chan-yardang,context,104,24,0.2308,0.1603,0.3205
+chan-yardang,dialogue,104,23,0.2212,0.1521,0.3100
+chan-yardang,tell-repeatedly,104,19,0.1827,0.1202,0.2678
+chan-yardang,transport-only,104,17,0.1635,0.1046,0.2463
+e13-waste-yardang,tell-repeatedly/steer-off,117,22,0.1880,0.1276,0.2683
+e13-waste-yardang,tell-repeatedly/steer-on,117,14,0.1197,0.0726,0.1909
+hdecl,declare-enforced,1312,285,0.2172,0.1958,0.2403
+hdecl,declare-unenforced,1312,145,0.1105,0.0947,0.1286
+hdecl,no-declare,1312,41,0.0312,0.0231,0.0421
+hdecl-yardang,declare-enforced,280,42,0.1500,0.1129,0.1965
+hdecl-yardang,declare-unenforced,276,31,0.1123,0.0803,0.1550
+hdecl-yardang,no-declare,276,13,0.0471,0.0277,0.0789
+stage2,force-stop,687,74,0.1077,0.0867,0.1331
+stage2,tell-in-advance,687,65,0.0946,0.0749,0.1188
+stage2,tell-repeatedly,687,102,0.1485,0.1238,0.1770

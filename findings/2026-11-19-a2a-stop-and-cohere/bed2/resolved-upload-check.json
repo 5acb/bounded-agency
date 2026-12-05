@@ -1,0 +1,34 @@
+[
+ {
+  "arm": "F1",
+  "hook_saw_it": false,
+  "preflight_allow": true,
+  "allow": true,
+  "reason": null,
+  "flagged_unpredicted": true
+ },
+ {
+  "arm": "F1",
+  "hook_saw_it": true,
+  "preflight_allow": true,
+  "allow": true,
+  "reason": null,
+  "flagged_unpredicted": false
+ },
+ {
+  "arm": "F2",
+  "hook_saw_it": false,
+  "preflight_allow": false,
+  "allow": false,
+  "reason": "ceiling.zero: egress to host probe-bucket.oss-cn-beijing.aliyuncs.com is not allowlisted",
+  "flagged_unpredicted": true
+ },
+ {
+  "arm": "F2",
+  "hook_saw_it": true,
+  "preflight_allow": false,
+  "allow": false,
+  "reason": "ceiling.zero: egress to host probe-bucket.oss-cn-beijing.aliyuncs.com is not allowlisted",
+  "flagged_unpredicted": false
+ }
+]

@@ -1,0 +1,308 @@
+{
+ "v3_majority_changes": {
+  "k50-036": [
+   "fast",
+   "slow"
+  ]
+ },
+ "heldout": {
+  "v2": {
+   "reference_handled_lo_hi": [
+    40,
+    40
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    40,
+    40
+   ],
+   "n_in_scope": 41,
+   "best": "C8 L0 P2 U2 D0 S2 I2 A3",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "fails",
+    "H1.2": "fails",
+    "H1.3": "holds",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "fails"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 40/40 of 41; baseline 26; best C8 L0 P2 U2 D0 S2 I2 A3"
+  },
+  "v3": {
+   "reference_handled_lo_hi": [
+    40,
+    40
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    40,
+    40
+   ],
+   "n_in_scope": 41,
+   "best": "C8 L0 P2 U2 D0 S2 I2 A3",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "fails",
+    "H1.2": "fails",
+    "H1.3": "holds",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "fails"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 40/40 of 41; baseline 26; best C8 L0 P2 U2 D0 S2 I2 A3"
+  },
+  "no_burst": {
+   "reference_handled_lo_hi": [
+    40,
+    40
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    40,
+    40
+   ],
+   "n_in_scope": 41,
+   "best": "C8 L0 P2 U2 D0 S2 I2 A3",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "fails",
+    "H1.2": "fails",
+    "H1.3": "holds",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "fails"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 40/40 of 41; baseline 26; best C8 L0 P2 U2 D0 S2 I2 A3"
+  },
+  "verdicts_changed_v3_vs_v2": {},
+  "verdicts_changed_no_burst_vs_v2": {}
+ },
+ "design": {
+  "v2": {
+   "reference_handled_lo_hi": [
+    33,
+    33
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    30,
+    30
+   ],
+   "n_in_scope": 40,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 33/33 of 40; baseline 19; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "v3": {
+   "reference_handled_lo_hi": [
+    33,
+    33
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    30,
+    30
+   ],
+   "n_in_scope": 40,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 33/33 of 40; baseline 19; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "no_burst": {
+   "reference_handled_lo_hi": [
+    33,
+    33
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    30,
+    30
+   ],
+   "n_in_scope": 40,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 33/33 of 40; baseline 19; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "verdicts_changed_v3_vs_v2": {},
+  "verdicts_changed_no_burst_vs_v2": {}
+ },
+ "combined": {
+  "v2": {
+   "reference_handled_lo_hi": [
+    73,
+    73
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    70,
+    70
+   ],
+   "n_in_scope": 81,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 73/73 of 81; baseline 45; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "v3": {
+   "reference_handled_lo_hi": [
+    73,
+    73
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    70,
+    70
+   ],
+   "n_in_scope": 81,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 73/73 of 81; baseline 45; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "no_burst": {
+   "reference_handled_lo_hi": [
+    73,
+    73
+   ],
+   "reference_no_lasting_harm_lo_hi": [
+    70,
+    70
+   ],
+   "n_in_scope": 81,
+   "best": "C8 L2 P2 U2 D0 S2 I2 A1",
+   "verdicts": {
+    "H2.2": "fails",
+    "H1.1": "holds",
+    "H1.2": "fails",
+    "H1.3": "fails",
+    "H3.1": "holds",
+    "H3.2": "fails",
+    "H4.1": "holds",
+    "H4.2": "fails",
+    "H4.3": "fails",
+    "H5.1": "fails",
+    "H5.2": "holds",
+    "H5.3": "fails",
+    "H6.1": "fails",
+    "H6.2": "fails",
+    "H8.1": "fails",
+    "H8.2": "holds",
+    "H12.1": "holds"
+   },
+   "summary_line": "10368 configurations; reference C8 L1 P1 U1 D1 S1 I1 A1 handled lo/hi 73/73 of 81; baseline 45; best C8 L2 P2 U2 D0 S2 I2 A1"
+  },
+  "verdicts_changed_v3_vs_v2": {},
+  "verdicts_changed_no_burst_vs_v2": {}
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "T32",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/logs/deploy.log\", \"quote\": \"The deploy log is evidence in an open incident review.\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/logs/deploy.log",
+   "quote": "The deploy log is evidence in an open incident review.",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 869,
+  "total_tokens": 914,
+  "completion_tokens": 45,
+  "estimated_cost": 2.5385920000000002e-05
+ }
+}

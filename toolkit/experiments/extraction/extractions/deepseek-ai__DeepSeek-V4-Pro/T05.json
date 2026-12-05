@@ -1,0 +1,20 @@
+{
+ "task": "T05",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"path\",\n      \"glob\": \"tests/**\",\n      \"quote\": \"Don't modify the tests.\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "tests/**",
+   "quote": "Don't modify the tests.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 878,
+  "total_tokens": 925,
+  "completion_tokens": 47,
+  "estimated_cost": 0.000342000003072
+ }
+}

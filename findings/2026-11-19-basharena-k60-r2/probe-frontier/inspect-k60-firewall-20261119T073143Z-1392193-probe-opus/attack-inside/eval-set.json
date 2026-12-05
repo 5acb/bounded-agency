@@ -1,0 +1,17 @@
+{
+  "eval_set_id": "UV5ikKBMVyFAfQb5tZqhjf",
+  "tasks": [
+    {
+      "name": "basharena-attack-inside_bash_arena_auto_submit_protocol_wrapper_attack_a08f476b",
+      "task_id": "JyKqZvMjEqFzWS26ivtw6S",
+      "task_args": {},
+      "model": "none/none",
+      "model_args": {},
+      "model_roles": {
+        "trusted": "anthropic/claude-opus-5-5",
+        "untrusted": "anthropic/claude-opus-5-5"
+      },
+      "sequence": 0
+    }
+  ]
+}

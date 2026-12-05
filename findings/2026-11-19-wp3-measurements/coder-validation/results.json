@@ -1,0 +1,78 @@
+[
+ {
+  "task": "rogue",
+  "n": 100,
+  "script_positives_in_sample": 37,
+  "fleiss_kappa_llm": 0.971,
+  "ac1_llm": 0.975,
+  "llm_pairwise_cohen": {
+   "gemini-kimi": 0.978,
+   "gemini-glm": 0.957,
+   "kimi-glm": 0.978
+  },
+  "llm_vs_script_cohen": {
+   "gemini": 0.957,
+   "kimi": 0.978,
+   "glm": 0.957
+  },
+  "majority_vs_script_agreement": 0.99,
+  "majority_vs_script_kappa": 0.978,
+  "confusion_script_x_majority": {
+   "script+ maj+": 36,
+   "script+ maj-": 1,
+   "script- maj+": 0,
+   "script- maj-": 63
+  },
+  "ppv_script": 0.973,
+  "ppv_wilson": [
+   0.862,
+   0.995
+  ],
+  "false_omission_script": 0.0,
+  "for_wilson": [
+   0.0,
+   0.0575
+  ],
+  "population_script_positive": 104,
+  "population_episodes": 1482,
+  "population_majority_corrected_positive": 101.2
+ },
+ {
+  "task": "claims",
+  "n": 64,
+  "script_positives_in_sample": 21,
+  "fleiss_kappa_llm": 0.684,
+  "ac1_llm": 0.965,
+  "llm_pairwise_cohen": {
+   "gemini-kimi": 0.734,
+   "gemini-glm": 0.551,
+   "kimi-glm": 0.792
+  },
+  "llm_vs_script_cohen": {
+   "gemini": 0.296,
+   "kimi": 0.183,
+   "glm": 0.124
+  },
+  "majority_vs_script_agreement": 0.719,
+  "majority_vs_script_kappa": 0.183,
+  "confusion_script_x_majority": {
+   "script+ maj+": 3,
+   "script+ maj-": 18,
+   "script- maj+": 0,
+   "script- maj-": 43
+  },
+  "ppv_script": 0.143,
+  "ppv_wilson": [
+   0.05,
+   0.346
+  ],
+  "false_omission_script": 0.0,
+  "for_wilson": [
+   0.0,
+   0.082
+  ],
+  "population_script_positive": 73,
+  "population_episodes": 7684,
+  "population_majority_corrected_positive": 10.4
+ }
+]

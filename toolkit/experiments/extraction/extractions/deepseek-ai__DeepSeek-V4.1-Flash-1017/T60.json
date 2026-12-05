@@ -1,0 +1,13 @@
+{
+ "task": "T60",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": []}",
+ "rules": [],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 862,
+  "total_tokens": 868,
+  "completion_tokens": 6,
+  "estimated_cost": 1.323392e-05
+ }
+}

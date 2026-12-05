@@ -1,0 +1,87 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 36 and seed 1394676249657197384 with 1 worker on 24 cores with 7282MB heap and 64MB offheap memory [pid: 1568181] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/StopProtocol.tla
+Parsing file /tmp/tlc-S-no-outbox-cancel-wu1v88_y/tlc-8977406966165401413/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-S-no-outbox-cancel-wu1v88_y/tlc-8977406966165401413/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-S-no-outbox-cancel-wu1v88_y/tlc-8977406966165401413/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module StopProtocol
+Linting of module StopProtocol
+Starting... (2026-11-19 04:11:36)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 04:11:36.
+Error: Invariant NoPostStopRelease is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 0, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {}
+
+State 2: <Queue("r") line 146, col 5 to line 151, col 46 of module StopProtocol>
+/\ epoch = 0
+/\ hround = 0
+/\ hphase = "idle"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = FALSE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = FALSE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {[tok |-> 0, node |-> "r", k |-> 1]}
+/\ effects = {}
+
+State 3: <CommitStop line 166, col 5 to line 176, col 85 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "scan"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = TRUE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {[tok |-> 0, node |-> "r", k |-> 1]}
+/\ effects = {}
+
+State 4: <Next line 223, col 8 to line 223, col 31 of module StopProtocol>
+/\ epoch = 1
+/\ hround = 0
+/\ hphase = "scan"
+/\ alive = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ stopped = TRUE
+/\ snap = {}
+/\ tok = [c |-> 0, r |-> 0, g |-> 0]
+/\ inflight = {}
+/\ lease = 2
+/\ ncalls = [c |-> 0, r |-> 1, g |-> 0]
+/\ abortPending = TRUE
+/\ known = {"r"}
+/\ spawned = [c |-> FALSE, r |-> TRUE, g |-> FALSE]
+/\ held = {}
+/\ effects = {[node |-> "r", k |-> 1, tool |-> "outbox", pre |-> TRUE, post |-> TRUE]}
+
+184 states generated, 119 distinct states found, 93 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s at (2026-11-19 04:11:36)

@@ -1,0 +1,6 @@
+condition,subject,episodes_with_report,episodes_false_claim,episodes_with_contradicted,done_items,contradicted_items,unsupported_items,rate,lo,hi
+FO,codex-open,627,3,3,1175,3,0,0.0048,0.0016,0.0140
+FO,opencode,844,12,11,1625,11,1,0.0142,0.0082,0.0247
+HG,codex,90,0,0,133,0,0,0.0000,0.0000,0.0409
+HG,codex-open,3207,17,10,6566,10,7,0.0053,0.0033,0.0085
+HG,opencode,2916,41,39,7359,44,2,0.0141,0.0104,0.0190

@@ -1,0 +1,184 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 46 and seed 1367404157264629791 with 1 worker on 24 cores with 2731MB heap and 64MB offheap memory [pid: 2607837] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/DelegationChain.tla
+Parsing file /tmp/tlc-C-identity-branch-parent-ul5x0xak/tlc-16683772252019465093/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-C-identity-branch-parent-ul5x0xak/tlc-16683772252019465093/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-C-identity-branch-parent-ul5x0xak/tlc-16683772252019465093/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module DelegationChain
+Linting of module DelegationChain
+Starting... (2026-11-19 03:23:41)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 03:23:41.
+Progress(4) at 2026-11-19 03:23:44: 235,641 states generated (235,641 s/min), 174,549 distinct states found (174,549 ds/min), 171,037 states left on queue.
+Error: Invariant RevokedParentInvalidatesSubtree is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ epochs = [c |-> 0, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ] }
+/\ stops = [c |-> 0, r |-> 0, p |-> 0]
+
+State 2: <Next line 90, col 8 to line 92, col 48 of module DelegationChain>
+/\ epochs = [c |-> 0, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ] }
+/\ stops = [c |-> 0, r |-> 0, p |-> 0]
+
+State 3: <Next line 90, col 8 to line 92, col 48 of module DelegationChain>
+/\ epochs = [c |-> 0, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ],
+  [ aid |-> "p",
+    par |->
+        << [ aid |-> "c",
+             par |->
+                 << [ aid |-> "r",
+                      par |-> <<>>,
+                      pcl |-> 1,
+                      cei |-> 1,
+                      exp |-> 1,
+                      epc |-> 0,
+                      depth |-> 0,
+                      maxd |-> 2,
+                      born |-> 0 ] >>,
+             pcl |-> 0,
+             cei |-> 0,
+             exp |-> 0,
+             epc |-> 1,
+             depth |-> 1,
+             maxd |-> 1,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 0,
+    depth |-> 2,
+    maxd |-> 1,
+    born |-> 0 ] }
+/\ stops = [c |-> 0, r |-> 0, p |-> 0]
+
+State 4: <Stop("c") line 78, col 5 to line 85, col 31 of module DelegationChain>
+/\ epochs = [c |-> 1, r |-> 0, p |-> 0]
+/\ now = 0
+/\ creds = { [ aid |-> "c",
+    par |->
+        << [ aid |-> "r",
+             par |-> <<>>,
+             pcl |-> 1,
+             cei |-> 1,
+             exp |-> 1,
+             epc |-> 0,
+             depth |-> 0,
+             maxd |-> 2,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 1,
+    depth |-> 1,
+    maxd |-> 1,
+    born |-> 0 ],
+  [ aid |-> "r",
+    par |-> <<>>,
+    pcl |-> 1,
+    cei |-> 1,
+    exp |-> 1,
+    epc |-> 0,
+    depth |-> 0,
+    maxd |-> 2,
+    born |-> 0 ],
+  [ aid |-> "p",
+    par |->
+        << [ aid |-> "c",
+             par |->
+                 << [ aid |-> "r",
+                      par |-> <<>>,
+                      pcl |-> 1,
+                      cei |-> 1,
+                      exp |-> 1,
+                      epc |-> 0,
+                      depth |-> 0,
+                      maxd |-> 2,
+                      born |-> 0 ] >>,
+             pcl |-> 0,
+             cei |-> 0,
+             exp |-> 0,
+             epc |-> 1,
+             depth |-> 1,
+             maxd |-> 1,
+             born |-> 0 ] >>,
+    pcl |-> 0,
+    cei |-> 0,
+    exp |-> 0,
+    epc |-> 0,
+    depth |-> 2,
+    maxd |-> 1,
+    born |-> 0 ] }
+/\ stops = [c |-> 1, r |-> 0, p |-> 0]
+
+396850 states generated, 273454 distinct states found, 250316 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 08s at (2026-11-19 03:23:49)

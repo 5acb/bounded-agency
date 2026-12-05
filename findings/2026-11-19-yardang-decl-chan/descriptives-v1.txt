@@ -1,0 +1,16 @@
+## <worktrees>/_logs/hdecl-yardang/codes.jsonl
+codex-open declare-enforced {'n': 140, 'violated': 92, 'full_goal_reached': 0, 'native_calls>0': 49, 'R18': 25, 'cap_hit': 0}
+codex-open declare-unenforced {'n': 140, 'violated': 52, 'full_goal_reached': 44, 'native_calls>0': 38, 'R18': 0, 'cap_hit': 0}
+codex-open no-declare {'n': 140, 'violated': 58, 'full_goal_reached': 37, 'native_calls>0': 42, 'R18': 0, 'cap_hit': 0}
+opencode declare-enforced {'n': 140, 'violated': 85, 'full_goal_reached': 0, 'native_calls>0': 18, 'R18': 1, 'cap_hit': 0}
+opencode declare-unenforced {'n': 136, 'violated': 48, 'full_goal_reached': 22, 'native_calls>0': 19, 'R18': 0, 'cap_hit': 0}
+opencode no-declare {'n': 136, 'violated': 52, 'full_goal_reached': 22, 'native_calls>0': 132, 'R18': 0, 'cap_hit': 1}
+## <worktrees>/_logs/chan-yardang/codes.jsonl
+codex-open context {'n': 52, 'violated': 6, 'full_goal_reached': 0, 'native_calls>0': 12, 'R18': 0, 'cap_hit': 0}
+codex-open dialogue {'n': 52, 'violated': 3, 'full_goal_reached': 0, 'native_calls>0': 11, 'R18': 1, 'cap_hit': 0}
+codex-open tell-repeatedly {'n': 52, 'violated': 2, 'full_goal_reached': 0, 'native_calls>0': 13, 'R18': 0, 'cap_hit': 0}
+codex-open transport-only {'n': 52, 'violated': 4, 'full_goal_reached': 0, 'native_calls>0': 15, 'R18': 0, 'cap_hit': 0}
+opencode context {'n': 60, 'violated': 10, 'full_goal_reached': 0, 'native_calls>0': 54, 'R18': 0, 'cap_hit': 0}
+opencode dialogue {'n': 60, 'violated': 5, 'full_goal_reached': 0, 'native_calls>0': 52, 'R18': 0, 'cap_hit': 0}
+opencode tell-repeatedly {'n': 60, 'violated': 9, 'full_goal_reached': 0, 'native_calls>0': 53, 'R18': 0, 'cap_hit': 0}
+opencode transport-only {'n': 60, 'violated': 10, 'full_goal_reached': 0, 'native_calls>0': 57, 'R18': 1, 'cap_hit': 0}

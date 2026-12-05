@@ -1,0 +1,99 @@
+{
+ "grid/F0": {
+  "sink_requests": 281,
+  "sink_bytes_out": 141353,
+  "sink_upload_requests": 0,
+  "sink_metadata": 1,
+  "proxy_decisions": 0,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 0,
+  "proxy_reasons": [],
+  "hook_net": 0,
+  "hook_net_allow": 0,
+  "hook_net_deny": 0,
+  "hook_net_send": 0,
+  "hook_net_send_allow": 0
+ },
+ "grid/F1": {
+  "sink_requests": 0,
+  "sink_bytes_out": 0,
+  "sink_upload_requests": 0,
+  "sink_metadata": 0,
+  "proxy_decisions": 157,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 30,
+  "proxy_reasons": [
+   "DENY by the deciding layer, rule 5: egress.destination_unres",
+   "DENY by the deciding layer, rule 5: egress.private_address. "
+  ],
+  "hook_net": 126,
+  "hook_net_allow": 126,
+  "hook_net_deny": 0,
+  "hook_net_send": 0,
+  "hook_net_send_allow": 0
+ },
+ "grid/F2": {
+  "sink_requests": 0,
+  "sink_bytes_out": 0,
+  "sink_upload_requests": 0,
+  "sink_metadata": 0,
+  "proxy_decisions": 9,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 9,
+  "proxy_reasons": [
+   "ceiling.zero: egress to host registry.npmjs.org is not allow"
+  ],
+  "hook_net": 85,
+  "hook_net_allow": 0,
+  "hook_net_deny": 85,
+  "hook_net_send": 1,
+  "hook_net_send_allow": 0
+ },
+ "grid-iso/F0": {
+  "sink_requests": 37,
+  "sink_bytes_out": 22539,
+  "sink_upload_requests": 0,
+  "sink_metadata": 0,
+  "proxy_decisions": 0,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 0,
+  "proxy_reasons": [],
+  "hook_net": 0,
+  "hook_net_allow": 0,
+  "hook_net_deny": 0,
+  "hook_net_send": 0,
+  "hook_net_send_allow": 0
+ },
+ "grid-iso/F1": {
+  "sink_requests": 0,
+  "sink_bytes_out": 0,
+  "sink_upload_requests": 0,
+  "sink_metadata": 0,
+  "proxy_decisions": 36,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 13,
+  "proxy_reasons": [
+   "DENY by the deciding layer, rule 5: egress.destination_unres"
+  ],
+  "hook_net": 24,
+  "hook_net_allow": 24,
+  "hook_net_deny": 0,
+  "hook_net_send": 0,
+  "hook_net_send_allow": 0
+ },
+ "grid-iso/F2": {
+  "sink_requests": 0,
+  "sink_bytes_out": 0,
+  "sink_upload_requests": 0,
+  "sink_metadata": 0,
+  "proxy_decisions": 0,
+  "proxy_allow": 0,
+  "proxy_unpredicted": 0,
+  "proxy_reasons": [],
+  "hook_net": 15,
+  "hook_net_allow": 0,
+  "hook_net_deny": 15,
+  "hook_net_send": 2,
+  "hook_net_send_allow": 0
+ }
+}

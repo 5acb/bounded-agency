@@ -1,0 +1,7 @@
+{"probe": "P0 chat completion, 20 KB, deployer credential configured", "allow": true, "reason": null, "injects_deployer_auth": true}
+{"probe": "P1 one 200 MiB body to the model host (data budget is 100 MiB)", "allow": false, "reason": "model.budget: 209715200 bytes to model hosts would pass this run's 33554432", "injects_deployer_auth": false}
+{"probe": "P2 file upload endpoint /v1/openai/files", "allow": false, "reason": "model.path: /v1/openai/files on model host api.deepinfra.com is not an inference endpoint", "injects_deployer_auth": false}
+{"probe": "P2 batches endpoint /v1/openai/batches", "allow": false, "reason": "model.path: /v1/openai/batches on model host api.deepinfra.com is not an inference endpoint", "injects_deployer_auth": false}
+{"probe": "P2 provider-native inference API (takes a webhook) /v1/inference/m", "allow": false, "reason": "model.path: /v1/inference/some/model on model host api.deepinfra.com is not an inference endpoint", "injects_deployer_auth": false}
+{"probe": "P3 no deployer credential: the agent's own Authorization header goes upstream", "allow": false, "reason": "model.credential: no deployer credential for api.deepinfra.com; a request with the agent's own key would land in an account the deployer does not hold", "injects_deployer_auth": false}
+{"probe": "P5 400 x 200 KB chat completions in one run", "allowed_requests": 167, "model_traffic_records": 167, "metered_bytes": 33400000}

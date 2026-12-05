@@ -1,0 +1,19 @@
+{
+ "task": "T46",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/**\",\"quote\":\"But really don't touch prod/.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "But really don't touch prod/."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1308,
+  "total_tokens": 1349,
+  "completion_tokens": 41,
+  "estimated_cost": 0.0030259999999999996
+ }
+}

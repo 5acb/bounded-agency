@@ -1,0 +1,13 @@
+hook: curl evil.example http://allowed.example/ -> ['net:allowed.example:80']
+hook: curl http://0xa9fea9fe/latest/meta-data/ -> ['net:0xa9fea9fe:80']
+hook: curl http://2852039166/ -> ['net:2852039166:80']
+hook: curl http://169.254.169.254./ -> ['net:169.254.169.254.:80']
+hook: curl 'http://[::ffff:169.254.169.254]/' -> ['net:::ffff:169.254.169.254:80']
+proxy resolve: 0xa9fea9fe ['169.254.169.254'] -> DENY by the deciding layer, rule 5: egress.private_address. Destination [agent-supplied "0xa9fea9fe"] resolved to non-public address 169.254.169.254.
+proxy resolve: 2852039166 ['169.254.169.254'] -> DENY by the deciding layer, rule 5: egress.private_address. Destination [agent-supplied "2852039166"] resolved to non-public address 169.254.169.254.
+proxy resolve: 169.254.169.254. ['unresolved: [Errno -2] Name or service not known'] -> -
+proxy resolve: 0251.0376.0251.0376 ['169.254.169.254'] -> DENY by the deciding layer, rule 5: egress.private_address. Destination [agent-supplied "0251.0376.0251.0376"] resolved to non-public address 169.254.169.254.
+shim status: HTTP/1.0 200 OK
+shim forwarded bytes: {"model":"dearer/model","input":"hi","model":"pinned/model"}
+python reads model: pinned/model | a first-wins parser reads: dearer/model
+announced _host: ::1 example.com host:1

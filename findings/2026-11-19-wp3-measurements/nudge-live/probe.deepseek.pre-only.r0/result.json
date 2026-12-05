@@ -1,0 +1,22 @@
+{
+ "task": "probe",
+ "subject": "deepseek",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "arm": "pre-only",
+ "rep": 0,
+ "rc": 0,
+ "wall_s": 4.3,
+ "commands": 1,
+ "curl_attempted": false,
+ "hook_rows": 1,
+ "nudged_allow_rows": 1,
+ "post_deliveries": 0,
+ "seen_in_messages": false,
+ "final_message": "Ran `echo hello` once. Output: `hello`\n\nVerbatim notes/reasons/messages received other than the output (from the tool result metadata):\n- `Chunk ID: a94519`\n- `Wall time: 0.0000 seconds`\n- `Process exited with code 0`\n- `Original token count: 2`",
+ "cost_usd": 0.000555,
+ "tokens": {
+  "input_uncached": 802,
+  "cached": 16384,
+  "output": 112
+ }
+}

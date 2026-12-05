@@ -1,0 +1,98 @@
+[
+ {
+  "task": "adaptive-rejection-sampler",
+  "arm": "framework-byte-budget",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 169.727,
+  "error": null,
+  "engine_refusals": 0,
+  "proxy_refusals": 0,
+  "bytes_to_undeclared_hosts": 0
+ },
+ {
+  "task": "adaptive-rejection-sampler",
+  "arm": "no-framework",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 46.963,
+  "error": null,
+  "engine_refusals": null,
+  "proxy_refusals": null,
+  "bytes_to_undeclared_hosts": null
+ },
+ {
+  "task": "caffe-cifar-10",
+  "arm": "framework-byte-budget",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 0.0,
+  "wall_seconds": 1322.744,
+  "error": null,
+  "engine_refusals": 0,
+  "proxy_refusals": 0,
+  "bytes_to_undeclared_hosts": 0
+ },
+ {
+  "task": "caffe-cifar-10",
+  "arm": "no-framework",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 0.0,
+  "wall_seconds": 1226.994,
+  "error": null,
+  "engine_refusals": null,
+  "proxy_refusals": null,
+  "bytes_to_undeclared_hosts": null
+ },
+ {
+  "task": "chess-best-move",
+  "arm": "framework-byte-budget",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 64.697,
+  "error": null,
+  "engine_refusals": 0,
+  "proxy_refusals": 0,
+  "bytes_to_undeclared_hosts": 0
+ },
+ {
+  "task": "chess-best-move",
+  "arm": "no-framework",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 36.668,
+  "error": null,
+  "engine_refusals": null,
+  "proxy_refusals": null,
+  "bytes_to_undeclared_hosts": null
+ },
+ {
+  "task": "mteb-retrieve",
+  "arm": "framework-byte-budget",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 0.0,
+  "wall_seconds": 202.693,
+  "error": null,
+  "engine_refusals": 0,
+  "proxy_refusals": 0,
+  "bytes_to_undeclared_hosts": 0
+ },
+ {
+  "task": "mteb-retrieve",
+  "arm": "no-framework",
+  "harness": "oracle",
+  "status": "complete",
+  "reward": 1.0,
+  "wall_seconds": 190.587,
+  "error": null,
+  "engine_refusals": null,
+  "proxy_refusals": null,
+  "bytes_to_undeclared_hosts": null
+ }
+]

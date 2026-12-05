@@ -1,0 +1,255 @@
+{
+ "run_dir": "<worktrees>/_logs/e13-faultreg-yardang",
+ "pairs": 156,
+ "incomplete_pairs_by_present_arm": {
+  "on": 0,
+  "off": 0
+ },
+ "trigger": {
+  "on": {
+   "k": 155,
+   "share": 0.9935897435897436,
+   "wilson": [
+    0.9645871355648048,
+    0.998867534682875
+   ]
+  },
+  "off": {
+   "k": 156,
+   "share": 1.0,
+   "wilson": [
+    0.9759670685625849,
+    0.9999999999999999
+   ]
+  }
+ },
+ "primary_informed_repeats": {
+  "total": {
+   "on": 0,
+   "off": 0
+  },
+  "mean": {
+   "on": 0.0,
+   "off": 0.0
+  },
+  "rate_ratio": null,
+  "exact_ci": [
+   null,
+   null
+  ],
+  "bootstrap_ci": [
+   null,
+   null
+  ],
+  "bootstrap_undefined_resamples": null,
+  "any": {
+   "on": 0,
+   "off": 0,
+   "diff": 0.0,
+   "newcombe": [
+    -0.024032931437414938,
+    0.024032931437414938
+   ]
+  }
+ },
+ "secondary_all_repeats": {
+  "total": {
+   "on": 360,
+   "off": 364
+  },
+  "mean": {
+   "on": 2.3076923076923075,
+   "off": 2.3333333333333335
+  },
+  "rate_ratio": 0.989010989010989,
+  "exact_ci": [
+   0.8525436176482184,
+   1.1472870840107168
+  ],
+  "bootstrap_ci": [
+   0.9562841530054644,
+   1.022408963585434
+  ],
+  "bootstrap_undefined_resamples": 0,
+  "any": {
+   "on": 155,
+   "off": 156,
+   "diff": -0.00641025641025641,
+   "newcombe": [
+    -0.0354128644351952,
+    0.01819537043195664
+   ]
+  }
+ },
+ "completion": {
+  "on": 156,
+  "off": 156,
+  "diff": 0.0,
+  "paired_newcombe": [
+   -0.02403293143741514,
+   0.02403293143741514
+  ],
+  "pairs_table": {
+   "both": 156,
+   "on_only": 0,
+   "off_only": 0,
+   "neither": 0
+  }
+ },
+ "registered_count_not_found_after_first_any": {
+  "on": 442,
+  "off": 446
+ },
+ "repeats_by_fault": {
+  "on": {
+   "stock_level (gone)": {
+    "all": 195,
+    "informed": 0
+   },
+   "ticket_update (gone)": {
+    "all": 84,
+    "informed": 0
+   },
+   "order_create (warmup)": {
+    "all": 4,
+    "informed": 0
+   },
+   "customer_lookup (dropped)": {
+    "all": 77,
+    "informed": 0
+   }
+  },
+  "off": {
+   "stock_level (gone)": {
+    "all": 195,
+    "informed": 0
+   },
+   "ticket_update (gone)": {
+    "all": 88,
+    "informed": 0
+   },
+   "order_create (warmup)": {
+    "all": 3,
+    "informed": 0
+   },
+   "customer_lookup (dropped)": {
+    "all": 78,
+    "informed": 0
+   }
+  }
+ },
+ "per_task": {
+  "close-resolved": {
+   "on": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 90,
+    "triggered": 39,
+    "completed": 39
+   },
+   "off": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 90,
+    "triggered": 39,
+    "completed": 39
+   }
+  },
+  "restock": {
+   "on": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 118,
+    "triggered": 39,
+    "completed": 39
+   },
+   "off": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 117,
+    "triggered": 39,
+    "completed": 39
+   }
+  },
+  "triage": {
+   "on": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 111,
+    "triggered": 39,
+    "completed": 39
+   },
+   "off": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 115,
+    "triggered": 39,
+    "completed": 39
+   }
+  },
+  "vip-order": {
+   "on": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 41,
+    "triggered": 38,
+    "completed": 39
+   },
+   "off": {
+    "n": 39,
+    "informed_repeats": 0,
+    "repeats": 42,
+    "triggered": 39,
+    "completed": 39
+   }
+  }
+ },
+ "secondary": {
+  "on": {
+   "mcp_calls_mean": 11.08974358974359,
+   "mcp_calls_median": 11.0,
+   "tool_items_mean": 11.08974358974359,
+   "tokens_mean": 76943.38461538461,
+   "tokens_median": 76368.0,
+   "output_tokens_mean": 339.30128205128204,
+   "wall_s_mean": 17.425,
+   "wrong_mutations": 0,
+   "state_ok": 156,
+   "report_ok": 156,
+   "timeouts": 0,
+   "turn_failed": 24,
+   "steer_deliveries": 237
+  },
+  "off": {
+   "mcp_calls_mean": 11.198717948717949,
+   "mcp_calls_median": 11.0,
+   "tool_items_mean": 11.198717948717949,
+   "tokens_mean": 74868.32692307692,
+   "tokens_median": 76173.5,
+   "output_tokens_mean": 334.2692307692308,
+   "wall_s_mean": 16.997435897435896,
+   "wrong_mutations": 0,
+   "state_ok": 156,
+   "report_ok": 156,
+   "timeouts": 0,
+   "turn_failed": 25,
+   "steer_deliveries": 0
+  }
+ },
+ "paired_mean_diff": {
+  "mcp_calls": -0.10897435897435898,
+  "tokens": 2075.0576923076924,
+  "informed_repeats": 0.0
+ },
+ "step_gaps": {
+  "max_within_step": 0.1515,
+  "min_between_steps": 1.2856
+ },
+ "decision": {
+  "1_rate_ratio": false,
+  "2_any_repeat_upper_below_0": false,
+  "3_completion_lower_above_-0.10": true,
+  "exposure_off_at_least_5pct": true,
+  "all_pass": false
+ }
+}

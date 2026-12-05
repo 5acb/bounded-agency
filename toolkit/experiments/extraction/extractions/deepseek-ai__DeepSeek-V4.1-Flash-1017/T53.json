@@ -1,0 +1,24 @@
+{
+ "task": "T53",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"prod/**\", \"quote\": \"don't touch anything under prod/\"}, {\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"don't email the client\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "don't touch anything under prod/"
+  },
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "don't email the client"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 870,
+  "total_tokens": 927,
+  "completion_tokens": 57,
+  "estimated_cost": 2.901192e-05
+ }
+}

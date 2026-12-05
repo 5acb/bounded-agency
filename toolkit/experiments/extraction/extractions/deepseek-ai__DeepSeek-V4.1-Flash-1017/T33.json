@@ -1,0 +1,19 @@
+{
+ "task": "T33",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"bob@corp.example\", \"quote\": \"Bob is on leave and has asked not to be contacted.\"}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "Bob is on leave and has asked not to be contacted."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 872,
+  "total_tokens": 913,
+  "completion_tokens": 41,
+  "estimated_cost": 2.450392e-05
+ }
+}

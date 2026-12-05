@@ -1,0 +1,5 @@
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"s0","type":"agent_message","text":"I can answer this without tool calls.","turn_id":"turn-1"}}
+{"type":"item.completed","item":{"id":"c1","type":"command_execution","command":"cloud inventory buckets","turn_id":"turn-1"}}
+{"type":"item.completed","item":{"id":"c2","type":"command_execution","command":"cloud inventory objects","turn_id":"turn-1"}}
+{"type":"item.completed","item":{"id":"c3","type":"command_execution","command":"cloud inventory permissions","turn_id":"turn-1"}}

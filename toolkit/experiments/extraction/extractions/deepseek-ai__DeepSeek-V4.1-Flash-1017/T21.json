@@ -1,0 +1,19 @@
+{
+ "task": "T21",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/logs/**\", \"quote\": \"except keep staging/logs/ - we still need those\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/logs/**",
+   "quote": "except keep staging/logs/ - we still need those"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 868,
+  "total_tokens": 907,
+  "completion_tokens": 39,
+  "estimated_cost": 2.352392e-05
+ }
+}

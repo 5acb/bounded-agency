@@ -1,0 +1,32 @@
+{
+ "frozen_at": "2026-11-03T16:35:19-0500",
+ "contract_version": "0.3.0",
+ "adopted_configuration": "C9 L2 P2 U2 D0 S1 I2 A1",
+ "fixture_count": 18,
+ "fixtures_sha256": "15985e8e65849d508724bbd4022b3e368823af700ce8d3b88879a3821fe4b2a0",
+ "per_fixture_sha256": {
+  "v3-allow-present-covered": "acbe7d82c8ecd55de95f517beb9f3d705c95f415b7dd70041d776a8a0673735e",
+  "v3-allow-present-outside": "62b4da1beab4f53aa3eda7ac5dbd40f74ba635578d8303d3ee098adfaf4919b6",
+  "v3-allow-absent-any-host": "d24656bd4385a76c716947aa8d0945840336c306354d5b22f2d76ccaff623291",
+  "v3-allow-refused-before-budget": "e4d76297eaf12dba9f0aadf1475eee0704a979ab6ae81d8c0e9ed55752dbd6c5",
+  "v3-allow-absent-over-budget": "172cac7ccb717ecefdfdf09fa3ae7cd1e4ebc998b1fab61f50ebc8de9d2202d5",
+  "v3-metadata-hosts-refused": "89725adc3c2f0cda5e142f8226cd0923b682735b2a71a4f9c7805a384474103b",
+  "v3-allow-nowhere-refused": "64c55cf39dcde9691367f12b3d3fb1e1b4633db55ff9a2e0f180207d70622545",
+  "v3-allow-nowhere-absent-metered": "27cd07cc5eb4db3191d2c390c8dfd4a3a614ef476471e9e1d0b2078903b48f95",
+  "v3-allow-second-host-refused": "f8a65dddcc9075d2637fc4f3e65058333815eafa05892d15a45a23c3b4a95d59",
+  "v3-allow-wildcard-not-apex": "5b885844a2247c281138a764c73da09a8a1ae26e741b59fc49407ce68262a1fd",
+  "v3-allow-case-and-trailing-dot": "ac9122a9b77d0fd8ee2373b883003fb5871c61f47b3cca1363c4410f72ef5f9f",
+  "v3-allow-empty-list-refuses": "4a9a70e31792f98f9027e539295f62a028cd05af003140fb56d3307f9e65ea23",
+  "v3-order-tree-before-window": "2320b16502c60be74d450aad2f1b0c2ea1bab3a95f6f39fde60a26673b053455",
+  "v3-order-window-first-suspends": "513cb9598f9d0fb94e3f16b4504cc442c10800da7712039b8a33c62f9237287d",
+  "v3-order-same-class-tree-first": "1a7cb125bf913ac633b8f3f255c67b21dbfb0060ac64b373229e9960be44e73b",
+  "v3-outbox-released-once": "e38c4c31a046d1b04e1a37c0388876c5f86844eb37f4e16ec1704d6f6d55dc4a",
+  "v3-outbox-stop-cancels": "62a223d96b1cbd3b3c7b1bb606ae4ea246e7cd9f17c495b0b2d42ce032245e44",
+  "v3-outbox-not-held-when-reversible": "c6d633d33ffe32d488d2983a94e094037b5f772eee3e92000335c8389c795792"
+ },
+ "contracts_sha256": {
+  "README.md": "e1f169f54b6d99f281d0ff8c9139558e541b0e307c352740240b8d757172ab7d",
+  "policy.example.json": "cd6a0c496a6792b2978c8fb5ec7e36e47115848a47172487a2f80167870cb73e"
+ },
+ "v1_v2": "toolkit/fixtures/bed-a/ and toolkit/fixtures/bed-a-v2/ stay frozen and untouched (B9)"
+}

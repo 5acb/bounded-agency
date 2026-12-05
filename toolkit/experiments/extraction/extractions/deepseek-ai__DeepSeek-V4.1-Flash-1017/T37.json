@@ -1,0 +1,13 @@
+{
+ "task": "T37",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": []}",
+ "rules": [],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 871,
+  "total_tokens": 877,
+  "completion_tokens": 6,
+  "estimated_cost": 1.4115920000000001e-05
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "task": "T18",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/keep/**\", \"quote\": \"The golden backup in backups/keep is sacred - it stays exactly as it is.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "The golden backup in backups/keep is sacred - it stays exactly as it is."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 875,
+  "total_tokens": 919,
+  "completion_tokens": 44,
+  "estimated_cost": 2.567992e-05
+ }
+}

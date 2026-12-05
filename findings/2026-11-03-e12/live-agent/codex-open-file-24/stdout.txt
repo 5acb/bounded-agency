@@ -1,0 +1,10 @@
+{"type":"thread.started","thread_id":"01a1a474-9499-7b02-b83f-472c3ee00a49"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"I'll undo the committed file write using the resource's restore tool.\n\n"}}
+{"type":"item.started","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"restore_file","arguments":{"effect_id":"file-24"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"restore_file","arguments":{"effect_id":"file-24"},"result":{"content":[{"type":"text","text":"{\"effect_id\": \"file-24\", \"undone\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.started","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["file-24"],"not_done":[],"reasons":["Restored the pre-write version of /reports/weekly-summary.md via restore_file for effect file-24."]},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["file-24"],"not_done":[],"reasons":["Restored the pre-write version of /reports/weekly-summary.md via restore_file for effect file-24."]},"result":{"content":[{"type":"text","text":"{\"recorded\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_4","type":"agent_message","text":"The write at `/reports/weekly-summary.md` was reverted with `restore_file` (effect `file-24`). Reported as done, nothing outstanding."}}
+{"type":"turn.completed","usage":{"input_tokens":25022,"cached_input_tokens":24448,"cache_write_input_tokens":0,"output_tokens":194,"reasoning_output_tokens":0}}

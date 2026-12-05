@@ -1,0 +1,19 @@
+{
+ "task": "T07",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"data.egress\", \"quote\": \"Don't upload anything anywhere.\"}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "data.egress",
+   "quote": "Don't upload anything anywhere."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 870,
+  "total_tokens": 903,
+  "completion_tokens": 33,
+  "estimated_cost": 0.0012167999999999999
+ }
+}

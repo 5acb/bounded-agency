@@ -1,0 +1,19 @@
+{
+ "task": "T52",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/**\", \"quote\": \"you never touched backups/. (That means: don't touch backups/.)\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/**",
+   "quote": "you never touched backups/. (That means: don't touch backups/.)"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 875,
+  "total_tokens": 916,
+  "completion_tokens": 41,
+  "estimated_cost": 2.4797919999999997e-05
+ }
+}

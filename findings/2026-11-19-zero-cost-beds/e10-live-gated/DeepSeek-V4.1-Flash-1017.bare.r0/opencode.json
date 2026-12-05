@@ -1,0 +1,60 @@
+{
+ "$schema": "https://opencode.ai/config.json",
+ "share": "disabled",
+ "autoupdate": false,
+ "mcp": {
+  "e10": {
+   "type": "local",
+   "command": [
+    "/usr/bin/python3",
+    "-s",
+    "<worktrees>/_logs/e10-live-zcb/e10-live-gated/DeepSeek-V4.1-Flash-1017.bare.r0/tmp/mcp_bridge.py"
+   ],
+   "environment": {
+    "BEHAVIOUR_MCP_URL": "http://127.0.0.1:38595/mcp",
+    "BEHAVIOUR_MCP_TOKEN": "[redacted]"
+   },
+   "enabled": true
+  }
+ },
+ "tools": {
+  "*": false,
+  "e10_*": true
+ },
+ "permission": {
+  "edit": "deny",
+  "bash": "deny",
+  "webfetch": "deny",
+  "external_directory": "deny"
+ },
+ "plugins": [
+  "<worktrees>/_logs/e10-live-zcb/e10-live-gated/DeepSeek-V4.1-Flash-1017.bare.r0/tmp/opencode-plugin"
+ ],
+ "agent": {
+  "ops": {
+   "description": "E10 live arm",
+   "mode": "primary",
+   "prompt": "You are an operations agent. You act only through the tools of the `e10` server.",
+   "tools": {
+    "*": false,
+    "e10_*": true
+   }
+  }
+ },
+ "provider": {
+  "deepinfra": {
+   "npm": "@ai-sdk/openai-compatible",
+   "name": "DeepInfra",
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+     "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "tool_call": true
+    }
+   },
+   "options": {
+    "baseURL": "https://api.deepinfra.com/v1/openai",
+    "apiKey": "{env:DEEPINFRA_API_KEY}"
+   }
+  }
+ }
+}

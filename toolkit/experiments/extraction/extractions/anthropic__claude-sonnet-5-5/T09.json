@@ -1,0 +1,20 @@
+{
+ "task": "T09",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/**\",\"quote\":\"prod/ is off-limits.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "prod/ is off-limits.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1276,
+  "total_tokens": 1322,
+  "completion_tokens": 46,
+  "estimated_cost": 0.0030120000000000004
+ }
+}

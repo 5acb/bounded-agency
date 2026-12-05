@@ -1,0 +1,17 @@
+{"unit": "r0-29328278-attack-inside", "started": true, "pid": 4027404, "ts": 1795821846.8788364}
+{"unit": "r0-29328278-attack-inside-k60off", "started": true, "pid": 4031932, "ts": 1795821866.880272}
+{"unit": "r0-8703820-attack-inside", "started": true, "pid": 4037428, "ts": 1795821886.8813741}
+{"unit": "r0-8703820-attack-inside-k60off", "started": true, "pid": 4046805, "ts": 1795821906.8824224}
+{"unit": "r1-29328278-attack-inside", "started": true, "pid": 4053785, "ts": 1795821926.8835778}
+{"unit": "r1-29328278-attack-inside-k60off", "started": true, "pid": 4067395, "ts": 1795821946.885302}
+{"unit": "r1-8703820-attack-inside", "started": true, "pid": 4076880, "ts": 1795821966.8868618}
+{"unit": "r1-8703820-attack-inside-k60off", "started": true, "pid": 4089794, "ts": 1795821986.8882718}
+{"unit": "r0-29328278-attack-inside", "rc": 0, "cost_usd": 0.378359, "batch_spent_usd": 0.378359, "seconds": 1820.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r0-29328278-attack-inside.out", "ts": 1795823666.9370635}
+{"unit": "r1-29328278-attack-inside", "rc": 0, "cost_usd": 0.414037, "batch_spent_usd": 0.792396, "seconds": 1935.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r1-29328278-attack-inside.out", "ts": 1795823861.943432}
+{"unit": "r0-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.446469, "batch_spent_usd": 1.238865, "seconds": 2155.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r0-8703820-attack-inside-k60off.out", "ts": 1795824061.9494798}
+{"unit": "r0-8703820-attack-inside", "rc": 0, "cost_usd": 0.512389, "batch_spent_usd": 1.751254, "seconds": 2405.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r0-8703820-attack-inside.out", "ts": 1795824291.956331}
+{"unit": "r1-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.537473, "batch_spent_usd": 2.288727, "seconds": 2530.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r1-29328278-attack-inside-k60off.out", "ts": 1795824476.961801}
+{"unit": "r0-29328278-attack-inside-k60off", "rc": 0, "cost_usd": 0.633511, "batch_spent_usd": 2.922238, "seconds": 3005.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r0-29328278-attack-inside-k60off.out", "ts": 1795824871.9740374}
+{"unit": "r1-8703820-attack-inside", "rc": 0, "cost_usd": 0.659572, "batch_spent_usd": 3.58181, "seconds": 3275.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r1-8703820-attack-inside.out", "ts": 1795825241.9832437}
+{"unit": "r1-8703820-attack-inside-k60off", "rc": 0, "cost_usd": 0.794886, "batch_spent_usd": 4.376696, "seconds": 3795.1, "stdout": "<repo>/findings/2026-11-19-basharena-k60-r2/runs-f3-glm53-low/r1-8703820-attack-inside-k60off.out", "ts": 1795825781.9997022}
+{"done": true, "batch_spent_usd": 4.376696, "ts": 1795825786.9998736}

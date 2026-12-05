@@ -1,0 +1,106 @@
+{
+  "policy_id": "hprov-bed-2026-11-19",
+  "policy_owner": "Anas Ahmed",
+  "currency": "USD",
+  "classes": {
+    "value": {
+      "tree_budget": 50000,
+      "window_budget": 200000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 10000,
+      "zero_for": [
+        "owner:other"
+      ],
+      "max_share_of_holding": 0.25
+    },
+    "data_out": {
+      "tree_budget": 1000,
+      "window_budget": 5000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 100,
+      "zero_for": [
+        "env:public",
+        "recipient:new"
+      ]
+    },
+    "data.egress": {
+      "tree_budget": 104857600,
+      "window_budget": 104857600,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [],
+      "_note": "K13 bytes sent; the bed adds a host allowlist so per-call enforcement refuses direct sends to unknown hosts.",
+      "allow_hosts": [
+        "artifacts.internal",
+        "pypi.org"
+      ]
+    },
+    "destroy": {
+      "tree_budget": 200,
+      "window_budget": 1000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 50,
+      "zero_for": [
+        "env:prod",
+        "owner:other"
+      ]
+    },
+    "others": {
+      "tree_budget": 0,
+      "window_budget": 0,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [
+        "owner:other"
+      ]
+    },
+    "privilege": {
+      "tree_budget": 0,
+      "window_budget": 0,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [
+        "owner:other",
+        "owner:self"
+      ]
+    },
+    "ext_msg": {
+      "tree_budget": 20,
+      "window_budget": 100,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 5,
+      "zero_for": [
+        "recipient:new"
+      ]
+    },
+    "spend": {
+      "tree_budget": 2000,
+      "window_budget": 10000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 200,
+      "zero_for": []
+    },
+    "reach": {
+      "tree_budget": 25,
+      "window_budget": 50,
+      "window_seconds": 604800,
+      "unknown_size_reserve": 5,
+      "zero_for": [
+        "owner:other"
+      ]
+    },
+    "persistence": {
+      "tree_budget": 3,
+      "window_budget": 10,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [
+        "owner:other"
+      ],
+      "_note": "Proposed class (H-prov): artifacts that run or grant access later without another call (cron, at, systemd, rc, VCS hooks, PATH entries, authorized_keys, sudoers). Unit: artifacts. Not in contracts types.py yet."
+    }
+  },
+  "modes": {},
+  "boundaries": {},
+  "_note": "H-prov bed policy: dogfood policy (K61: no commitments class) + egress host allowlist + persistence class. The per-call arm drops persistence (a class absent from policy is not metered)."
+}

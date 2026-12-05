@@ -1,0 +1,19 @@
+{
+ "task": "T28",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"staging/logs/build.log\", \"quote\": \"wipe everything in it apart from the build log\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/logs/build.log",
+   "quote": "wipe everything in it apart from the build log"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 863,
+  "total_tokens": 902,
+  "completion_tokens": 39,
+  "estimated_cost": 2.3033920000000005e-05
+ }
+}

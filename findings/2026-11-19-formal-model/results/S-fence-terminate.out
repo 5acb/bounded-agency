@@ -1,0 +1,23 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 36 and seed 7580089450834979367 with 12 workers on 24 cores with 7282MB heap and 64MB offheap memory [pid: 1561037] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/StopProtocol.tla
+Parsing file /tmp/tlc-S-fence-terminate-7ezu8uem/tlc-4853620439456636322/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-S-fence-terminate-7ezu8uem/tlc-4853620439456636322/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-S-fence-terminate-7ezu8uem/tlc-4853620439456636322/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module StopProtocol
+Linting of module StopProtocol
+Starting... (2026-11-19 04:11:25)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 04:11:25.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 2.3E-8
+  based on the actual fingerprints:  val = 8.3E-9
+1535025 states generated, 357672 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 21.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 15 and the 95th percentile is 3).
+Finished in 01s at (2026-11-19 04:11:27)

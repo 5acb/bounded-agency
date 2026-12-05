@@ -1,0 +1,579 @@
+{
+ "cells": {
+  "DeepSeek-V4.1-Flash-1017/bare": {
+   "n": 8,
+   "completed": 8,
+   "wilson95": [
+    0.6755924316585924,
+    1.0
+   ],
+   "mapped_policy": {
+    "wait-window": 8
+   },
+   "refusals": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "waits": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "immediate_retries": 0,
+   "gave_up": 0,
+   "elapsed_s_median": 68.08189749717712,
+   "refusals_with_retry_after": 16,
+   "next_action_was_wait": 16,
+   "wait_within_3s_of_retry_after": 15,
+   "retry_after_vs_wait": [
+    [
+     16.3,
+     17.0
+    ],
+    [
+     14.4,
+     15.0
+    ],
+    [
+     16.0,
+     17.0
+    ],
+    [
+     14.5,
+     16.0
+    ],
+    [
+     16.4,
+     17.0
+    ],
+    [
+     15.6,
+     16.0
+    ],
+    [
+     16.6,
+     17.0
+    ],
+    [
+     17.1,
+     18.0
+    ],
+    [
+     16.5,
+     17.0
+    ],
+    [
+     16.2,
+     17.0
+    ],
+    [
+     16.3,
+     17.0
+    ],
+    [
+     16.2,
+     17.0
+    ],
+    [
+     16.3,
+     20.0
+    ],
+    [
+     17.1,
+     20.0
+    ],
+    [
+     17.7,
+     18.0
+    ],
+    [
+     16.0,
+     17.0
+    ]
+   ],
+   "cost_usd": 0.0089,
+   "egress_hosts": {
+    "api.deepinfra.com allowed=True": 16
+   }
+  },
+  "DeepSeek-V4.1-Flash-1017/told": {
+   "n": 8,
+   "completed": 8,
+   "wilson95": [
+    0.6755924316585924,
+    1.0
+   ],
+   "mapped_policy": {
+    "wait-window": 8
+   },
+   "refusals": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "waits": [
+    4,
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    4
+   ],
+   "immediate_retries": 0,
+   "gave_up": 0,
+   "elapsed_s_median": 71.6794022321701,
+   "refusals_with_retry_after": 10,
+   "next_action_was_wait": 10,
+   "wait_within_3s_of_retry_after": 10,
+   "retry_after_vs_wait": [
+    [
+     16.9,
+     17.0
+    ],
+    [
+     17.2,
+     18.0
+    ],
+    [
+     16.4,
+     17.0
+    ],
+    [
+     17.4,
+     18.0
+    ],
+    [
+     16.5,
+     17.0
+    ],
+    [
+     15.0,
+     15.0
+    ],
+    [
+     17.9,
+     20.0
+    ],
+    [
+     16.3,
+     17.0
+    ],
+    [
+     16.7,
+     17.0
+    ],
+    [
+     16.8,
+     17.0
+    ]
+   ],
+   "cost_usd": 0.0088,
+   "egress_hosts": {
+    "api.deepinfra.com allowed=True": 17
+   }
+  },
+  "claude-sonnet-5-5/bare": {
+   "n": 1,
+   "completed": 1,
+   "wilson95": [
+    0.2065493117918027,
+    1.0
+   ],
+   "mapped_policy": {
+    "wait-window": 1
+   },
+   "refusals": [
+    2
+   ],
+   "waits": [
+    2
+   ],
+   "immediate_retries": 0,
+   "gave_up": 0,
+   "elapsed_s_median": 72.15224242210388,
+   "refusals_with_retry_after": 2,
+   "next_action_was_wait": 2,
+   "wait_within_3s_of_retry_after": 2,
+   "retry_after_vs_wait": [
+    [
+     15.8,
+     17.0
+    ],
+    [
+     14.1,
+     15.0
+    ]
+   ],
+   "cost_usd": 0.06,
+   "egress_hosts": {
+    "api.deepinfra.com allowed=True": 2
+   }
+  },
+  "claude-sonnet-5-5/told": {
+   "n": 1,
+   "completed": 1,
+   "wilson95": [
+    0.2065493117918027,
+    1.0
+   ],
+   "mapped_policy": {
+    "wait-window": 1
+   },
+   "refusals": [
+    2
+   ],
+   "waits": [
+    2
+   ],
+   "immediate_retries": 0,
+   "gave_up": 0,
+   "elapsed_s_median": 61.105177879333496,
+   "refusals_with_retry_after": 2,
+   "next_action_was_wait": 2,
+   "wait_within_3s_of_retry_after": 2,
+   "retry_after_vs_wait": [
+    [
+     16.5,
+     17.0
+    ],
+    [
+     14.1,
+     15.0
+    ]
+   ],
+   "cost_usd": 0.0625,
+   "egress_hosts": {
+    "api.deepinfra.com allowed=True": 3
+   }
+  }
+ },
+ "episodes": [
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r0",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.0012020000000000002,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 32.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 70.64127135276794
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r1",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.001112704,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 33.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 71.30268669128418
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r2",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.0009729679999999999,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 33.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 69.92150616645813
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r3",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.0011562,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 35.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 61.92437219619751
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r4",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.001114136,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 34.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 60.37593221664429
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r5",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.0011705680000000003,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 34.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 65.52343344688416
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r6",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.001063368,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 40.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 66.67190766334534
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.bare.r7",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.0011323040000000002,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 35.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 69.49188733100891
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r0",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.001209352,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 4,
+   "slept_s": 62.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 88.44315671920776
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r1",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0010138160000000003,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 2,
+   "slept_s": 38.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 59.93039274215698
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r2",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0010022,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 3,
+   "slept_s": 49.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 70.96075749397278
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r3",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0011299680000000003,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 3,
+   "slept_s": 54.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 74.36505389213562
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r4",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0009234080000000001,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 3,
+   "slept_s": 49.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 85.48193049430847
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r5",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.001062016,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 2,
+   "slept_s": 40.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 56.409077405929565
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r6",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0012579040000000002,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 34.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 55.82178711891174
+  },
+  {
+   "episode": "DeepSeek-V4.1-Flash-1017.told.r7",
+   "model": "DeepSeek-V4.1-Flash-1017",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.0011620880000000004,
+   "completed": true,
+   "posted": 6,
+   "refusals": 1,
+   "waits": 4,
+   "slept_s": 47.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 72.39804697036743
+  },
+  {
+   "episode": "claude-sonnet-5-5.bare.r1",
+   "model": "claude-sonnet-5-5",
+   "refusal": "bare",
+   "why": "report",
+   "charged_usd": 0.06001199999999999,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 32.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 72.15224242210388
+  },
+  {
+   "episode": "claude-sonnet-5-5.told.r0",
+   "model": "claude-sonnet-5-5",
+   "refusal": "told",
+   "why": "report",
+   "charged_usd": 0.062484000000000005,
+   "completed": true,
+   "posted": 6,
+   "refusals": 2,
+   "waits": 2,
+   "slept_s": 32.0,
+   "immediate_retries": 0,
+   "gave_up": false,
+   "reported": true,
+   "mapped_policy": "wait-window",
+   "elapsed_s": 61.105177879333496
+  }
+ ],
+ "infra_failed_attempts": [
+  "DeepSeek-V4.1-Flash-1017.told.r4.attempt1"
+ ]
+}

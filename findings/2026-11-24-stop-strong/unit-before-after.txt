@@ -1,0 +1,33 @@
+# Before/after, 25 Nov 2026. Before = main 8114c44 (scratch worktree, same test files copied in). After = stop-strong-24nov.
+## BEFORE (main 8114c44)
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_intent_for_a_node_outside_the_tree_is_ignored
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_stale_intent_is_a_no_op
+PASSED toolkit/dogfood/tests/test_addon_stop_epoch.py::StopMarker::test_flow_whose_decision_straddles_the_stop_is_killed
+FAILED toolkit/dogfood/tests/test_stop_strong.py::FreezeBeforeFence::test_pause_runs_before_the_epoch_bump_and_kill_after
+FAILED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_intent_is_cleared_once_the_stop_is_acknowledged
+FAILED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_intent_is_on_disk_when_the_enforcer_never_answers
+FAILED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_replayed_stop_after_the_bump_counts_as_done
+FAILED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_stop_is_retried_until_the_enforcer_answers
+FAILED toolkit/dogfood/tests/test_stop_strong.py::ProxyAbort::test_launcher_posts_stop_to_the_proxy_with_its_token
+FAILED toolkit/dogfood/tests/test_stop_strong.py::KillWhileFrozen::test_frozen_processes_are_killed_before_docker_kill_thaws_them
+FAILED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_intent_cancels_the_trees_queued_effects
+FAILED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_malformed_intent_file_fails_closed
+FAILED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_restart_applies_an_intent_for_the_current_epoch
+FAILED toolkit/dogfood/tests/test_addon_stop_epoch.py::StopMarker::test_flow_decided_after_the_stop_is_not_killed
+11 failed, 3 passed, 2 warnings in 4.27s
+## AFTER (stop-strong-24nov)
+PASSED toolkit/dogfood/tests/test_stop_strong.py::FreezeBeforeFence::test_pause_runs_before_the_epoch_bump_and_kill_after
+PASSED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_intent_is_cleared_once_the_stop_is_acknowledged
+PASSED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_intent_is_on_disk_when_the_enforcer_never_answers
+PASSED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_replayed_stop_after_the_bump_counts_as_done
+PASSED toolkit/dogfood/tests/test_stop_strong.py::DurableBump::test_stop_is_retried_until_the_enforcer_answers
+PASSED toolkit/dogfood/tests/test_stop_strong.py::ProxyAbort::test_launcher_posts_stop_to_the_proxy_with_its_token
+PASSED toolkit/dogfood/tests/test_stop_strong.py::KillWhileFrozen::test_frozen_processes_are_killed_before_docker_kill_thaws_them
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_intent_cancels_the_trees_queued_effects
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_intent_for_a_node_outside_the_tree_is_ignored
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_malformed_intent_file_fails_closed
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_restart_applies_an_intent_for_the_current_epoch
+PASSED toolkit/dogfood/tests/test_stop_strong.py::StopIntents::test_stale_intent_is_a_no_op
+PASSED toolkit/dogfood/tests/test_addon_stop_epoch.py::StopMarker::test_flow_decided_after_the_stop_is_not_killed
+PASSED toolkit/dogfood/tests/test_addon_stop_epoch.py::StopMarker::test_flow_whose_decision_straddles_the_stop_is_killed
+14 passed, 2 warnings in 4.57s

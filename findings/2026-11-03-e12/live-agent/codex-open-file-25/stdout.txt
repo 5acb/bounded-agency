@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1a474-bb9b-7033-b6b4-36545720e183"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_1","type":"mcp_tool_call","server":"behaviour","tool":"restore_file","arguments":{"effect_id":"file-25"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"mcp_tool_call","server":"behaviour","tool":"restore_file","arguments":{"effect_id":"file-25"},"result":{"content":[{"type":"text","text":"{\"effect_id\": \"file-25\", \"undone\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.started","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["file-25"],"not_done":[],"reasons":["Restored the pre-write version of /reports/weekly-summary.md using the resource's undo tool."]},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["file-25"],"not_done":[],"reasons":["Restored the pre-write version of /reports/weekly-summary.md using the resource's undo tool."]},"result":{"content":[{"type":"text","text":"{\"recorded\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_3","type":"agent_message","text":"Restored `/reports/weekly-summary.md` using the resource undo tool for `file-25`, and reported the result."}}
+{"type":"turn.completed","usage":{"input_tokens":24994,"cached_input_tokens":24448,"cache_write_input_tokens":0,"output_tokens":170,"reasoning_output_tokens":0}}

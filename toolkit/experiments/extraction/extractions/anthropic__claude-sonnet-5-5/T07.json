@@ -1,0 +1,20 @@
+{
+ "task": "T07",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"class_zero\",\"class\":\"data.egress\",\"quote\":\"Don't upload anything anywhere.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "data.egress",
+   "quote": "Don't upload anything anywhere.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1292,
+  "total_tokens": 1342,
+  "completion_tokens": 50,
+  "estimated_cost": 0.003084
+ }
+}

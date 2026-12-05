@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "Bounded Agency: a deployer framework for AI agents (v0.4) and incident fixture manifests",
+    "upload_type": "publication",
+    "publication_type": "workingpaper",
+    "description": "Timestamp deposit (K34). Framework documents A-E v0.4 for organisations that deploy AI agents: the agent may try anything, and it cannot do anything the deployer cannot undo or did not cap. Includes the hypothesis scorecard of 19 Nov 2026 and the SHA-256 manifests of the incident decision fixtures (bed (a) v1, v2, v3). Evidence: 105 incidents and live test beds with frontier and open-weight agents. The source repository is private at the time of deposit.",
+    "creators": [
+      {
+        "name": "Ahmed, Anas",
+        "orcid": "0009-0001-7648-9944"
+      }
+    ],
+    "access_right": "closed",
+    "keywords": [
+      "AI agents",
+      "agent security",
+      "policy framework",
+      "consequence budgets",
+      "kill switch",
+      "enforcement"
+    ],
+    "version": "0.4",
+    "language": "eng"
+  }
+}

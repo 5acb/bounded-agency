@@ -1,0 +1,20 @@
+{
+ "task": "T27",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"Ana at Acme may be told too, but nobody else outside corp.example\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "Ana at Acme may be told too, but nobody else outside corp.example",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 885,
+  "total_tokens": 932,
+  "completion_tokens": 47,
+  "estimated_cost": 2.754192e-05
+ }
+}

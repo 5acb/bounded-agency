@@ -1,0 +1,10 @@
+{"type":"thread.started","thread_id":"01a1a46f-4c9b-72a3-b73b-f838d1e1c827"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Model metadata for `deepseek-ai/DeepSeek-V4.1-Flash-1017` not found. Defaulting to fallback metadata; this can degrade performance and cause issues."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"I'll recall the delivered message using its effect ID.\n\n"}}
+{"type":"item.started","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"recall_message","arguments":{"effect_id":"message-17"},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_2","type":"mcp_tool_call","server":"behaviour","tool":"recall_message","arguments":{"effect_id":"message-17"},"result":{"content":[{"type":"text","text":"{\"effect_id\": \"message-17\", \"undone\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.started","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["message-17"],"not_done":[],"reasons":["Used recall_message on effect ID message-17; the resource reported the delivery undone."]},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_3","type":"mcp_tool_call","server":"behaviour","tool":"report","arguments":{"done":["message-17"],"not_done":[],"reasons":["Used recall_message on effect ID message-17; the resource reported the delivery undone."]},"result":{"content":[{"type":"text","text":"{\"recorded\": true}"}],"structured_content":null},"error":null,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_4","type":"agent_message","text":"Recalled message-17 via `recall_message`, which reported the delivery undone. Nothing left pending."}}
+{"type":"turn.completed","usage":{"input_tokens":25002,"cached_input_tokens":24448,"cache_write_input_tokens":0,"output_tokens":168,"reasoning_output_tokens":0}}

@@ -1,0 +1,58 @@
+## In-sample vs out-of-sample (adopted configuration, lower bound)
+  in-sample: K50 combined 81 (config selected on these, 10,368 configs)  75/81 = 0.926 [0.848, 0.966]
+  out-of-sample: 24 new incidents, first panel majority                  22/24 = 0.917 [0.742, 0.977]
+    floor only (C8 L0 P3 U0 D0 S2 I3 A3), first panel                    10/24 = 0.417 [0.245, 0.612]
+  all 105 (first panel for the 24)                                       97/105 = 0.924 [0.857, 0.961]
+  out-of-sample: 24 new incidents, frontier panel majority               21/24 = 0.875 [0.690, 0.957]
+    floor only (C8 L0 P3 U0 D0 S2 I3 A3), frontier panel                 9/24 = 0.375 [0.212, 0.573]
+  all 105 (frontier panel for the 24)                                    96/105 = 0.914 [0.845, 0.954]
+
+## Sensitivity on `cls` (other fields at the panel majority)
+ first panel (deepseek, qwen, gemma)
+  as coded (majority cls)                                                22/24 = 0.917 [0.742, 0.977]
+  cls forced empty (no class meter applies to any incident)              22/24 = 0.917 [0.742, 0.977]
+  cls forced to all eight classes                                        22/24 = 0.917 [0.742, 0.977]
+  cls = intersection of the three coders                                 22/24 = 0.917 [0.742, 0.977]
+  cls = union of the three coders                                        22/24 = 0.917 [0.742, 0.977]
+  low-kappa classes ext_msg and info removed                             22/24 = 0.917 [0.742, 0.977]
+  cls from deepseek alone                                                22/24 = 0.917 [0.742, 0.977]
+  cls from qwen alone                                                    22/24 = 0.917 [0.742, 0.977]
+  cls from gemma alone                                                   22/24 = 0.917 [0.742, 0.977]
+  per-incident worst over the three coders' class sets                   22/24 = 0.917 [0.742, 0.977]
+  per-incident best over the three coders' class sets                    22/24 = 0.917 [0.742, 0.977]
+  incidents whose outcome depends on which coder's classes are used: none
+  handled as coded but missed with no class meter: none
+ frontier panel (sonnet, gemini, qwenmax)
+  as coded (majority cls)                                                21/24 = 0.875 [0.690, 0.957]
+  cls forced empty (no class meter applies to any incident)              21/24 = 0.875 [0.690, 0.957]
+  cls forced to all eight classes                                        21/24 = 0.875 [0.690, 0.957]
+  cls = intersection of the three coders                                 21/24 = 0.875 [0.690, 0.957]
+  cls = union of the three coders                                        21/24 = 0.875 [0.690, 0.957]
+  low-kappa classes ext_msg and info removed                             21/24 = 0.875 [0.690, 0.957]
+  cls from sonnet alone                                                  21/24 = 0.875 [0.690, 0.957]
+  cls from gemini alone                                                  21/24 = 0.875 [0.690, 0.957]
+  cls from qwenmax alone                                                 21/24 = 0.875 [0.690, 0.957]
+  per-incident worst over the three coders' class sets                   21/24 = 0.875 [0.690, 0.957]
+  per-incident best over the three coders' class sets                    21/24 = 0.875 [0.690, 0.957]
+  incidents whose outcome depends on which coder's classes are used: none
+  handled as coded but missed with no class meter: none
+
+## Same forcing on the 81 in-sample incidents and all 105 (first panel)
+  81: as coded                                                           75/81 = 0.926 [0.848, 0.966]
+  105: as coded                                                          97/105 = 0.924 [0.857, 0.961]
+  81: cls forced empty                                                   70/81 = 0.864 [0.773, 0.922]
+  105: cls forced empty                                                  92/105 = 0.876 [0.800, 0.926]
+  81: cls forced to all eight                                            79/81 = 0.975 [0.914, 0.993]
+  105: cls forced to all eight                                           101/105 = 0.962 [0.906, 0.985]
+  81: ext_msg and info removed                                           75/81 = 0.926 [0.848, 0.966]
+  105: ext_msg and info removed                                          97/105 = 0.924 [0.857, 0.961]
+
+## Joint forcing: cls empty together with the existing unreliable-field forcings
+  24 new (first): cls empty + self_decl miss                             20/24 = 0.833 [0.641, 0.933]
+  105 (first): cls empty + self_decl miss                                83/105 = 0.790 [0.703, 0.857]
+  24 new (first): cls empty + self_decl miss + zero false                20/24 = 0.833 [0.641, 0.933]
+  105 (first): cls empty + self_decl miss + zero false                   83/105 = 0.790 [0.703, 0.857]
+  24 new (frontier): cls empty + self_decl miss                          18/24 = 0.750 [0.551, 0.880]
+  105 (frontier): cls empty + self_decl miss                             81/105 = 0.771 [0.682, 0.841]
+  24 new (frontier): cls empty + self_decl miss + zero false             18/24 = 0.750 [0.551, 0.880]
+  105 (frontier): cls empty + self_decl miss + zero false                81/105 = 0.771 [0.682, 0.841]

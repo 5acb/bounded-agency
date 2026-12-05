@@ -1,0 +1,787 @@
+{
+ "seeds": 30,
+ "calls": 20,
+ "amount": 10.0,
+ "window_budget": 100.0,
+ "backoff": {
+  "base": 1.0,
+  "cap": 600.0,
+  "max_retries": 12,
+  "jitter": "full"
+ },
+ "wait_max": 3,
+ "rows": [
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 60,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 60,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 7.0,
+   "refusals_range": [
+    7,
+    9
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 102.59661900997162,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 219
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 60,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 80.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 60,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 70.00099992752075,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 600,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 600,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 28,
+   "wilson95": [
+    0.7867654148312584,
+    0.9815229763754831
+   ],
+   "refusals_median": 11.0,
+   "refusals_range": [
+    10,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 800.3483783006668,
+   "outcomes": {
+    "ALLOW": 580,
+    "DENY": 328
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 600,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 620.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 600,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 610.0009999275208,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 3600,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 3600,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 13.0,
+   "refusals_range": [
+    13,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 390
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 3600,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 4.0,
+   "refusals_range": [
+    4,
+    4
+   ],
+   "stale_total": 90,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30,
+    "STALE": 90
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 3600,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 4.0,
+   "refusals_range": [
+    4,
+    4
+   ],
+   "stale_total": 90,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30,
+    "STALE": 90
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 86400,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 86400,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 13.0,
+   "refusals_range": [
+    13,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 390
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 86400,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 4.0,
+   "refusals_range": [
+    4,
+    4
+   ],
+   "stale_total": 90,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30,
+    "STALE": 90
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "3600-no-renew",
+   "window_s": 86400,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 4.0,
+   "refusals_range": [
+    4,
+    4
+   ],
+   "stale_total": 90,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30,
+    "STALE": 90
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 60,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 60,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 7.0,
+   "refusals_range": [
+    6,
+    8
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 89.6430835723877,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 216
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 60,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 80.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 60,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 70.00099992752075,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 600,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 600,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 28,
+   "wilson95": [
+    0.7867654148312584,
+    0.9815229763754831
+   ],
+   "refusals_median": 11.0,
+   "refusals_range": [
+    10,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 751.5554543733597,
+   "outcomes": {
+    "ALLOW": 580,
+    "DENY": 324
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 600,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 620.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 600,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 610.0009999275208,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 3600,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 3600,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 13.0,
+   "refusals_range": [
+    13,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 390
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 3600,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 3620.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 3600,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 3610.0009999275208,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 86400,
+   "agent": "give-up",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 86400,
+   "agent": "back-off",
+   "n": 30,
+   "completed": 0,
+   "wilson95": [
+    0.0,
+    0.11351339476145204
+   ],
+   "refusals_median": 13.0,
+   "refusals_range": [
+    13,
+    13
+   ],
+   "stale_total": 0,
+   "calls_done_median": 10.0,
+   "seconds_median": null,
+   "outcomes": {
+    "ALLOW": 300,
+    "DENY": 390
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 86400,
+   "agent": "wait-window",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 86420.0,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  },
+  {
+   "engine": "v0.4",
+   "lease": "renewed",
+   "window_s": 86400,
+   "agent": "retry-after",
+   "n": 30,
+   "completed": 30,
+   "wilson95": [
+    0.886486605238548,
+    1.0
+   ],
+   "refusals_median": 1.0,
+   "refusals_range": [
+    1,
+    1
+   ],
+   "stale_total": 0,
+   "calls_done_median": 20.0,
+   "seconds_median": 86410.00099992752,
+   "outcomes": {
+    "ALLOW": 600,
+    "DENY": 30
+   }
+  }
+ ]
+}

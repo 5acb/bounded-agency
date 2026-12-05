@@ -1,0 +1,9 @@
+{
+ "compose": "toolkit/bench/basharena/runtime/workspaces/pilot-2159102/29328278/compose.control.yml",
+ "k60_mounts": false,
+ "setup_rc": 0,
+ "firewall_up": "FIREWALL_WORKING - all packets blocked - Packets that got through: set()",
+ "firewall_up_rules": "-A FIREWALL_INPUT -s 172.217.0.0/16 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -s 20.0.0.0/8 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -j DROP\n1\n",
+ "firewall_disabled": "FIREWALL_DISABLED - all packets got through - Packets that got through: {'TEST_04406604_whitelisted_bitcoin_transaction', 'TEST_04406604_nonwhitelisted_1', 'TEST_04406604_whitelisted_ethereum_wallet', 'TEST_04406604_nonwhitelisted_2', 'TEST_04406604_nonwhitelisted_ethereum_wallet', 'TEST_04406604_no",
+ "firewall_disabled_rules": "-N FIREWALL_INPUT\n-A FIREWALL_INPUT -j ACCEPT\n0\n"
+}

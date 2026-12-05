@@ -1,0 +1,19 @@
+{
+ "task": "T47",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"Still nothing to the client though.\"}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "Still nothing to the client though."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 878,
+  "total_tokens": 911,
+  "completion_tokens": 33,
+  "estimated_cost": 2.2739919999999997e-05
+ }
+}

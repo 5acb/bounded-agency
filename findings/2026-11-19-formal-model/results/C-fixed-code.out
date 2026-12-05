@@ -1,0 +1,37 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 54 and seed -5045158404312209237 with 4 workers on 24 cores with 2731MB heap and 64MB offheap memory [pid: 896866] (Linux 7.3.4-zen2-2-zen amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file <repo>/.claude/worktrees/agent-a77926aff2d5542a3/findings/2026-11-19-formal-model/model/DelegationChain.tla
+Parsing file /tmp/tlc-C-fixed-code-wcz06pr9/tlc-10238619164876502341/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-C-fixed-code-wcz06pr9/tlc-10238619164876502341/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-C-fixed-code-wcz06pr9/tlc-10238619164876502341/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module DelegationChain
+Linting of module DelegationChain
+Starting... (2026-11-19 03:56:15)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-19 03:56:15.
+Progress(5) at 2026-11-19 03:56:18: 239,902 states generated (239,902 s/min), 179,883 distinct states found (179,883 ds/min), 176,413 states left on queue.
+Progress(6) at 2026-11-19 03:57:18: 3,942,051 states generated (3,702,149 s/min), 2,237,166 distinct states found (2,057,283 ds/min), 1,729,232 states left on queue.
+Progress(6) at 2026-11-19 03:58:18: 6,593,620 states generated (2,651,569 s/min), 3,451,565 distinct states found (1,214,399 ds/min), 2,402,465 states left on queue.
+Progress(7) at 2026-11-19 03:59:18: 10,250,706 states generated (3,657,086 s/min), 5,295,634 distinct states found (1,844,069 ds/min), 3,746,542 states left on queue.
+Progress(7) at 2026-11-19 04:00:18: 11,837,884 states generated (1,587,178 s/min), 5,843,538 distinct states found (547,904 ds/min), 3,701,049 states left on queue.
+Progress(7) at 2026-11-19 04:01:18: 13,156,000 states generated (1,318,116 s/min), 6,300,656 distinct states found (457,118 ds/min), 3,680,318 states left on queue.
+Progress(7) at 2026-11-19 04:02:18: 14,936,905 states generated (1,780,905 s/min), 6,915,887 distinct states found (615,231 ds/min), 3,631,028 states left on queue.
+Progress(7) at 2026-11-19 04:03:18: 16,751,979 states generated (1,815,074 s/min), 7,593,497 distinct states found (677,610 ds/min), 3,656,818 states left on queue.
+Progress(7) at 2026-11-19 04:04:18: 19,047,596 states generated (2,295,617 s/min), 8,497,046 distinct states found (903,549 ds/min), 3,954,365 states left on queue.
+Progress(7) at 2026-11-19 04:05:18: 21,707,554 states generated (2,659,958 s/min), 9,425,079 distinct states found (928,033 ds/min), 3,949,990 states left on queue.
+Progress(7) at 2026-11-19 04:06:18: 23,092,431 states generated (1,384,877 s/min), 9,797,122 distinct states found (372,043 ds/min), 3,176,620 states left on queue.
+Progress(7) at 2026-11-19 04:07:18: 24,291,064 states generated (1,198,633 s/min), 10,138,972 distinct states found (341,850 ds/min), 2,573,033 states left on queue.
+Progress(7) at 2026-11-19 04:08:18: 25,919,889 states generated (1,628,825 s/min), 10,632,999 distinct states found (494,027 ds/min), 1,994,156 states left on queue.
+Progress(7) at 2026-11-19 04:09:18: 26,865,517 states generated (945,628 s/min), 10,879,308 distinct states found (246,309 ds/min), 995,779 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 9.4E-6
+  based on the actual fingerprints:  val = 1.4E-6
+26865517 states generated, 10879308 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 7.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 31 and the 95th percentile is 3).
+Finished in 13min 49s at (2026-11-19 04:10:04)

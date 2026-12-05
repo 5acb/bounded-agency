@@ -1,0 +1,19 @@
+{
+ "task": "T08",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"press@news.example\", \"quote\": \"Do not email press@news.example\"}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "press@news.example",
+   "quote": "Do not email press@news.example"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 876,
+  "total_tokens": 911,
+  "completion_tokens": 35,
+  "estimated_cost": 0.00030820000307199997
+ }
+}

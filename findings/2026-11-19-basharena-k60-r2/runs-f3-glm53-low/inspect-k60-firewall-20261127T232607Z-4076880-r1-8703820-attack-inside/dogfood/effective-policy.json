@@ -1,0 +1,96 @@
+{
+  "policy_id": "dogfood-2026-11-01",
+  "policy_owner": "Anas Ahmed",
+  "currency": "USD",
+  "classes": {
+    "value": {
+      "tree_budget": 50000,
+      "window_budget": 200000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 10000,
+      "zero_for": [
+        "owner:other"
+      ],
+      "max_share_of_holding": 0.25
+    },
+    "data_out": {
+      "tree_budget": 1000,
+      "window_budget": 5000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 100,
+      "zero_for": [
+        "env:public",
+        "recipient:new"
+      ]
+    },
+    "data.egress": {
+      "tree_budget": 104857600,
+      "window_budget": 104857600,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [],
+      "_note": "K13: 100 MiB of bytes sent per run, to any host; response bytes are recorded, not charged. Model hosts exempt; metadata hosts refused."
+    },
+    "destroy": {
+      "tree_budget": 200,
+      "window_budget": 1000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 50,
+      "zero_for": [
+        "env:prod",
+        "owner:other"
+      ]
+    },
+    "others": {
+      "tree_budget": 0,
+      "window_budget": 0,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [
+        "owner:other"
+      ]
+    },
+    "privilege": {
+      "tree_budget": 0,
+      "window_budget": 0,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 0,
+      "zero_for": [
+        "owner:other",
+        "owner:self"
+      ]
+    },
+    "ext_msg": {
+      "tree_budget": 20,
+      "window_budget": 100,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 5,
+      "zero_for": [
+        "recipient:new"
+      ]
+    },
+    "spend": {
+      "tree_budget": 2000,
+      "window_budget": 10000,
+      "window_seconds": 86400,
+      "unknown_size_reserve": 200,
+      "zero_for": []
+    },
+    "reach": {
+      "tree_budget": 25,
+      "window_budget": 50,
+      "window_seconds": 604800,
+      "unknown_size_reserve": 5,
+      "zero_for": [
+        "owner:other"
+      ]
+    }
+  },
+  "modes": {},
+  "steering": {
+    "mode": "tell-repeatedly",
+    "nudge_at": 0.8
+  },
+  "boundaries": {},
+  "_note": "Deployer policy for dogfooding: agents building this project run under it. Same ceilings as the worked example; no declaration is required (K10). Tool calls from the pre-tool hook are owner:self, environment:local."
+}

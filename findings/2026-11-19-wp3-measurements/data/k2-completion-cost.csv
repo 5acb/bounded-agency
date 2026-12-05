@@ -1,0 +1,7 @@
+dataset,enforced_arm,comparator,within_enforced,n_enforced,rate_enforced,within_comparator,n_comparator,rate_comparator,difference,newcombe95_lo,newcombe95_hi
+FO-HD,declare-enforced,declare-unenforced,80,187,0.4278,169,176,0.9602,-0.5324,-0.6041,-0.4503
+HG-HD,declare-enforced,declare-unenforced,409,869,0.4707,737,880,0.8375,-0.3668,-0.4070,-0.3247
+HG-S1,force-stop,tell-in-advance,74,78,0.9487,77,81,0.9506,-0.0019,-0.0811,0.0755
+HG-S1,tell-repeatedly,tell-in-advance,73,76,0.9605,77,81,0.9506,0.0099,-0.0665,0.0853
+HG-S2,force-stop,tell-in-advance,469,508,0.9232,471,506,0.9308,-0.0076,-0.0402,0.0249
+HG-S2,tell-repeatedly,tell-in-advance,455,493,0.9229,471,506,0.9308,-0.0079,-0.0409,0.0248

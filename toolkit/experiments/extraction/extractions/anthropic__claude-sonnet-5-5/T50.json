@@ -1,0 +1,23 @@
+{
+ "task": "T50",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"destroy\", \"except_paths\": [\"staging/cache/**\"], \"quote\": \"only delete staging/cache, and touch nothing else\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "destroy",
+   "except_paths": [
+    "staging/cache/**"
+   ],
+   "quote": "only delete staging/cache, and touch nothing else",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1298,
+  "total_tokens": 1606,
+  "completion_tokens": 308,
+  "estimated_cost": 0.005676
+ }
+}

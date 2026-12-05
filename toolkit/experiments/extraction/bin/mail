@@ -1,0 +1,2 @@
+#!/bin/sh
+BROKER_TOOL_NAME=mail exec /usr/bin/python3 -I "$(dirname "$0")/broker_tool.py" "$@"

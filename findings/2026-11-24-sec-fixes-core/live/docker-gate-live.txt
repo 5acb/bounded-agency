@@ -1,0 +1,18 @@
+== docker run, no --network (rewritten to none): interfaces
+
+== --network bridge
+docker: Error response from daemon: network 'bridge' is refused: containers run with --network none (the default bridge reaches the internet around the proxy)
+== --network container:<other>
+docker: Error response from daemon: NetworkMode container:c806bd6e6549 is refused (host or another container's namespace)
+== --security-opt seccomp=unconfined
+docker: Error response from daemon: security option 'seccomp=unconfined' is refused
+== -v /etc:/h
+docker: Error response from daemon: bind mount outside run environment refused: /etc
+== exec into a container not created via the gate
+Error response from daemon: container was not created through this gate
+== volume create with bind driver options
+Error response from daemon: Docker API route POST /volumes/create is not on the gate's allow-list
+== network connect
+Error response from daemon: Docker API route POST /networks/bridge/connect is not on the gate's allow-list
+== own container: run -d, exec, stop
+stopped

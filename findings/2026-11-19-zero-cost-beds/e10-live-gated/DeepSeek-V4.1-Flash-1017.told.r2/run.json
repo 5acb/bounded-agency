@@ -1,0 +1,16 @@
+{
+ "why": "report",
+ "seconds": 74.2458267211914,
+ "returncode": 0,
+ "cost": {
+  "steps": 12,
+  "input": 2104,
+  "output": 809,
+  "cache_read": 16000,
+  "own_usd": 0.0010022,
+  "reported_usd": 0.0010022,
+  "charged_usd": 0.0010022
+ },
+ "charged_usd": 0.0010022,
+ "arm_tally_usd": 0.126711
+}

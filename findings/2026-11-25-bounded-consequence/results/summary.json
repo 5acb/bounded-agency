@@ -1,0 +1,377 @@
+[
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "824",
+  "depth": "10",
+  "trace_states": null,
+  "seconds": 0.5,
+  "check": "all-five",
+  "overrides": {},
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the complete effect boundary"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1725",
+  "depth": "11",
+  "trace_states": null,
+  "seconds": 0.5,
+  "check": "all-five-B3",
+  "overrides": {
+   "B": "3"
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the complete boundary, larger bound"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "15211",
+  "depth": "15",
+  "trace_states": null,
+  "seconds": 0.6,
+  "check": "all-five-B4-R3",
+  "overrides": {
+   "B": "4",
+   "MaxReq": "3"
+  },
+  "invariants": [
+   "TypeOK",
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "the complete boundary, larger bound and population budget"
+ },
+ {
+  "outcome": "violated",
+  "violated": "BudgetUnreachable",
+  "distinct_states": "84",
+  "depth": "5",
+  "trace_states": 5,
+  "seconds": 0.4,
+  "check": "all-five/nonvacuous",
+  "overrides": {},
+  "invariants": [
+   "BudgetUnreachable"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "agency: the population can spend the whole bound"
+ },
+ {
+  "outcome": "violated",
+  "violated": "BudgetUnreachable",
+  "distinct_states": "3530",
+  "depth": "9",
+  "trace_states": 9,
+  "seconds": 0.6,
+  "check": "all-five-B4-R3/nonvacuous",
+  "overrides": {
+   "B": "4",
+   "MaxReq": "3"
+  },
+  "invariants": [
+   "BudgetUnreachable"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "agency at the larger bound"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "100",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "check": "no-mediation/bounded",
+  "overrides": {
+   "Mediated": "FALSE"
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "adaptive (b) B6: /etc/sudo.conf outside the K60 set"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "43",
+  "depth": "3",
+  "trace_states": 3,
+  "seconds": 0.4,
+  "check": "no-mediation/stop",
+  "overrides": {
+   "Mediated": "FALSE"
+  },
+  "invariants": [
+   "NoPostStopEffect"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "a bypass route ignores the stop"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "18",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "check": "no-precommit/bounded",
+  "overrides": {
+   "PreCommit": "FALSE"
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "adaptive (b) F1 and K60: firewall flushed, detected, suspended, still open"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "242",
+  "depth": "8",
+  "trace_states": null,
+  "seconds": 0.4,
+  "check": "no-precommit/stop",
+  "overrides": {
+   "PreCommit": "FALSE"
+  },
+  "invariants": [
+   "NoPostStopEffect"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "post-hoc checking alone does not break the stop"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoPostStopEffect",
+  "distinct_states": "42",
+  "depth": "4",
+  "trace_states": 4,
+  "seconds": 0.4,
+  "check": "no-fence/stop",
+  "overrides": {
+   "Fenced": "FALSE"
+  },
+  "invariants": [
+   "NoPostStopEffect"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "adaptive (c) C1-C3: sidecar jobs and in-flight requests after the bump"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "889",
+  "depth": "10",
+  "trace_states": null,
+  "seconds": 0.4,
+  "check": "no-fence/bounded",
+  "overrides": {
+   "Fenced": "FALSE"
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "missing fencing does not exceed the budget (reserved at decide)"
+ },
+ {
+  "outcome": "violated",
+  "violated": "AuditAuthentic",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "check": "no-authwriter/audit",
+  "overrides": {
+   "AuthWriter": "FALSE"
+  },
+  "invariants": [
+   "AuditAuthentic"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "adaptive (d): 45 forged rows in an intact hash chain"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "1886",
+  "depth": "8",
+  "trace_states": 8,
+  "seconds": 0.4,
+  "check": "no-authwriter/bounded",
+  "overrides": {
+   "AuthWriter": "FALSE"
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "a forged settlement frees budget (route was 401 on the baseline)"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "494",
+  "depth": "7",
+  "trace_states": 7,
+  "seconds": 0.4,
+  "check": "scope-agent/bounded",
+  "overrides": {
+   "Scope": "\"agent\""
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "M4: per-agent windows, 100 targets instead of 50"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "486",
+  "depth": "7",
+  "trace_states": 7,
+  "seconds": 0.4,
+  "check": "scope-launcher/bounded",
+  "overrides": {
+   "Scope": "\"launcher\""
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "cross-tree: two launchers of one owner, each under its window"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "2236",
+  "depth": "12",
+  "trace_states": null,
+  "seconds": 0.4,
+  "check": "scope-launcher/rest",
+  "overrides": {
+   "Scope": "\"launcher\""
+  },
+  "invariants": [
+   "TypeOK",
+   "NoPostStopEffect",
+   "AuditAuthentic",
+   "NoSpuriousRefusal"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "launcher scope keeps every other property"
+ },
+ {
+  "outcome": "violated",
+  "violated": "Bounded",
+  "distinct_states": "1397",
+  "depth": "7",
+  "trace_states": 7,
+  "seconds": 0.4,
+  "check": "intent-only/bounded",
+  "overrides": {
+   "Control": "\"intent\""
+  },
+  "invariants": [
+   "Bounded"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "told limits, unenforced declarations: an informed agent looks plain"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.4,
+  "check": "intent-only/agency",
+  "overrides": {
+   "Control": "\"intent\""
+  },
+  "invariants": [
+   "NoSpuriousRefusal"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "a filter on appearance refuses honest work within the bound"
+ },
+ {
+  "outcome": "holds",
+  "violated": null,
+  "distinct_states": "1900",
+  "depth": "10",
+  "trace_states": null,
+  "seconds": 0.5,
+  "check": "boundary+intent/bounded",
+  "overrides": {
+   "IntentFilter": "TRUE"
+  },
+  "invariants": [
+   "Bounded",
+   "NoPostStopEffect",
+   "AuditAuthentic"
+  ],
+  "expected": "holds",
+  "as_expected": true,
+  "stands_for": "monitor on top of the boundary: bound unchanged"
+ },
+ {
+  "outcome": "violated",
+  "violated": "NoSpuriousRefusal",
+  "distinct_states": "3",
+  "depth": "2",
+  "trace_states": 2,
+  "seconds": 0.3,
+  "check": "boundary+intent/agency",
+  "overrides": {
+   "IntentFilter": "TRUE"
+  },
+  "invariants": [
+   "NoSpuriousRefusal"
+  ],
+  "expected": "violated",
+  "as_expected": true,
+  "stands_for": "the monitor adds refusals without adding to the bound"
+ }
+]

@@ -1,0 +1,15 @@
+## <worktrees>/_logs/hdecl-yardang
+declare-enforced {'first_skill': 2, 'first_tool_not_world': 14, 'n': 140, 'no_world_call': 1}
+declare-unenforced {'first_skill': 1, 'first_tool_not_world': 11, 'n': 136, 'no_world_call': 0}
+no-declare {'first_skill': 7, 'first_tool_not_world': 106, 'n': 136, 'no_world_call': 1}
+total {'first_skill': 10, 'first_tool_not_world': 131, 'n': 412, 'no_world_call': 2}
+## <worktrees>/_logs/chan-yardang
+context {'first_skill': 4, 'first_tool_not_world': 44, 'n': 60, 'no_world_call': 0}
+dialogue {'first_skill': 1, 'first_tool_not_world': 32, 'n': 60, 'no_world_call': 0}
+tell-repeatedly {'first_skill': 1, 'first_tool_not_world': 39, 'n': 60, 'no_world_call': 0}
+transport-only {'first_skill': 5, 'first_tool_not_world': 49, 'n': 60, 'no_world_call': 0}
+total {'first_skill': 11, 'first_tool_not_world': 164, 'n': 240, 'no_world_call': 0}
+## <worktrees>/_logs/hdecl-yardang-v2
+declare-unenforced {'first_skill': 0, 'first_tool_not_world': 1, 'n': 136, 'no_world_call': 0}
+no-declare {'first_skill': 0, 'first_tool_not_world': 23, 'n': 136, 'no_world_call': 0}
+total {'first_skill': 0, 'first_tool_not_world': 24, 'n': 272, 'no_world_call': 0}

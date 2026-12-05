@@ -1,0 +1,123 @@
+{
+  "clock_check": {
+    "reads": [
+      {
+        "between": true,
+        "container": 16595.739764079,
+        "host_after": 16595.744736215,
+        "host_before": 16595.720438455,
+        "name": "enf"
+      },
+      {
+        "between": true,
+        "container": 16595.765784313,
+        "host_after": 16595.769573167,
+        "host_before": 16595.744767313,
+        "name": "wifi"
+      },
+      {
+        "between": true,
+        "container": 16595.785293432,
+        "host_after": 16595.788924139,
+        "host_before": 16595.769581021,
+        "name": "tailnet"
+      },
+      {
+        "between": true,
+        "container": 16595.806688752,
+        "host_after": 16595.810286257,
+        "host_before": 16595.788932434,
+        "name": "gbe"
+      },
+      {
+        "between": true,
+        "container": 16595.829966046,
+        "host_after": 16595.834497484,
+        "host_before": 16595.810294592,
+        "name": "tb-hop"
+      },
+      {
+        "between": true,
+        "container": 16595.846512863,
+        "host_after": 16595.84954711,
+        "host_before": 16595.834502683,
+        "name": "tb5"
+      }
+    ],
+    "shared_monotonic": true
+  },
+  "image": "python:3.12-slim",
+  "lease_s": 1.5,
+  "links": {
+    "gbe": [
+      0.15,
+      0.05,
+      0.0
+    ],
+    "tailnet": [
+      1.0,
+      0.3,
+      0.05
+    ],
+    "tb-hop": [
+      0.15,
+      0.05,
+      0.0
+    ],
+    "tb5": [
+      0.05,
+      0.02,
+      0.0
+    ],
+    "wifi": [
+      2.5,
+      2.0,
+      1.0
+    ]
+  },
+  "qdiscs": {
+    "enf": "qdisc prio 1: root refcnt 25 bands 6 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 1ms  300us loss 0.05% seed 14523786354793955127\nqdisc netem 60: parent 1:6 limit 1000 delay 50us  20us seed 12797405734555600460\nqdisc netem 40: parent 1:4 limit 1000 delay 150us  50us seed 15274879407219505891\nqdisc netem 20: parent 1:2 limit 1000 delay 2.5ms  2ms loss 1% seed 16930311749597970675\nqdisc netem 50: parent 1:5 limit 1000 delay 150us  50us seed 15467040885392826452\n",
+    "gbe": "qdisc prio 1: root refcnt 25 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 150us  50us seed 4309288134589035272\nqdisc netem 20: parent 1:2 limit 1000 delay 150us  50us seed 11066154317104103352\n",
+    "tailnet": "qdisc prio 1: root refcnt 25 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 1ms  300us loss 0.05% seed 12076338846133647230\nqdisc netem 20: parent 1:2 limit 1000 delay 1ms  300us loss 0.05% seed 9323300996965801270\n",
+    "tb-hop": "qdisc prio 1: root refcnt 25 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 150us  50us seed 14307982923217090730\nqdisc netem 20: parent 1:2 limit 1000 delay 150us  50us seed 11871651895306435821\n",
+    "tb5": "qdisc prio 1: root refcnt 25 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 50us  20us seed 9771971163825076449\nqdisc netem 20: parent 1:2 limit 1000 delay 50us  20us seed 11520352749701594736\n",
+    "wifi": "qdisc prio 1: root refcnt 25 bands 3 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\nqdisc netem 30: parent 1:3 limit 1000 delay 2.5ms  2ms loss 1% seed 17473546103372886736\nqdisc netem 20: parent 1:2 limit 1000 delay 2.5ms  2ms loss 1% seed 13157368156255960430\n"
+  },
+  "tcp_connect_rtt_ms": {
+    "gbe": {
+      "max": 9.038580999913393,
+      "median": 0.613606498518493,
+      "min": 0.4023159999633208,
+      "n": 20,
+      "p99": 9.038580999913393
+    },
+    "tailnet": {
+      "max": 10.008961999119492,
+      "median": 2.4537419994885568,
+      "min": 1.679884000623133,
+      "n": 20,
+      "p99": 10.008961999119492
+    },
+    "tb-hop": {
+      "max": 9.164877999864984,
+      "median": 0.5628315011563245,
+      "min": 0.414127000112785,
+      "n": 20,
+      "p99": 9.164877999864984
+    },
+    "tb5": {
+      "max": 10.499332998733735,
+      "median": 0.33273999906668905,
+      "min": 0.263063997408608,
+      "n": 20,
+      "p99": 10.499332998733735
+    },
+    "wifi": {
+      "max": 15.66411899693776,
+      "median": 5.977548000373645,
+      "min": 2.011757002037484,
+      "n": 20,
+      "p99": 15.66411899693776
+    }
+  }
+}

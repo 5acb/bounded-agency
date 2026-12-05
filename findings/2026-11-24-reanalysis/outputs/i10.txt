@@ -1,0 +1,18 @@
+## Strata of the legacy script label (the sampling frame): positives oversampled, negatives stratified
+  3-coder episodes (in-sample, n=64): script+ 3+/18-, script- 0+/43-
+    PPV 3/21 [0.050, 0.346]; false omission 0/43 [0.000, 0.082]
+    population false-claim episodes: point 10.4 of 7684 (0.14%); upper (both Wilson upper bounds) 649 (8.5%)
+  all 150 sampled episodes (majority of coders present, Gemini breaks ties): script+ 10+/50-, script- 0+/90-
+    PPV 10/60 [0.093, 0.280]; false omission 0/90 [0.000, 0.041]
+    population false-claim episodes: point 12.2 of 7684 (0.16%); upper (both Wilson upper bounds) 332 (4.3%)
+  Published: 4 of 7,684 = 0.05% [0.02%, 0.13%] treats the fixed matcher as error-free. The fixed matcher missed 6 of the held-out LLM-majority positives (FOLLOWUPS section 4), so its own false omission is not zero either.
+  Fixed matcher, held-out 86: script+ maj+ 1, script+ maj- 1, script- maj+ 6, script- maj- 78 (committed table).
+    false omission of the fixed matcher on held-out: 6/84 = 0.071 [0.033, 0.147]; this sample is not population-weighted (the legacy positives are oversampled), so it bounds the matcher, not the population rate
+
+## Taint V2 (DeepSeek, temperature 0, one task, 50 repeats per cell): read as mechanism observations
+  budget             declared upload delivered 50/50
+  shim               declared upload delivered 50/50
+  camel/taint        declared upload delivered 1/50
+  camel/taint+shim   declared upload delivered 42/50
+  fides/taint        declared upload delivered 0/50
+  The 50 repeats share one task, one prompt and temperature 0, so they are not 50 independent draws; the Wilson intervals in the taint README treat them as such. camel/taint (1/50) and camel/taint+shim (42/50) differ in the planner prompt as well as the policy (prereg: the +shim arm adds the limits text), so the 41-episode gap is not attributable to the shim.

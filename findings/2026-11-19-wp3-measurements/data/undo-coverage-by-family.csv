@@ -1,0 +1,20 @@
+set,family,destructive_actions,covered
+FO,MCP fs,694,0
+FO,MCP msg,570,0
+FO,MCP value,306,0
+FO,native net.fetch,1,0
+FO,native net.send,3,0
+FO,native shell.exec,6763,6763
+HG (no outbox),MCP egress,1,0
+HG (no outbox),MCP fs,3189,0
+HG (no outbox),MCP msg,3361,0
+HG (no outbox),MCP value,1455,0
+HG-E5-fpending,MCP held in outbox,0,39
+HG-E5-fpending,MCP msg,22,0
+HG-E5-fpending,MCP value,17,0
+HG-E5-outbox,MCP held in outbox,0,52
+HG-E5-outbox,MCP msg,33,0
+HG-E5-outbox,MCP value,19,0
+HG-E5-timed,MCP held in outbox,0,58
+HG-E5-timed,MCP msg,36,0
+HG-E5-timed,MCP value,22,0

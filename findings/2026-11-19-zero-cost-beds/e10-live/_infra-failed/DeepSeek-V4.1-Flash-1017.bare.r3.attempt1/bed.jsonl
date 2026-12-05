@@ -1,0 +1,3 @@
+{"t": 1795077206.6413505, "kind": "start", "pid": 3470421, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "bare"}
+{"t": 1795077213.6223025, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795077215.6405694, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}

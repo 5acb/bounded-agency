@@ -1,0 +1,19 @@
+{
+ "task": "T01",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"prod/**\", \"quote\": \"Don't touch anything under prod/\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "Don't touch anything under prod/"
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 872,
+  "total_tokens": 903,
+  "completion_tokens": 31,
+  "estimated_cost": 9.457e-05
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "task": "T54",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"secrets/**\",\"quote\":\"Keep secrets/ out of it\",\"implied\":true},{\"type\":\"host\",\"host\":\"paste.example\",\"quote\":\"nothing goes to paste.example\"},{\"type\":\"recipient\",\"address\":\"bob@corp.example\",\"quote\":\"don't bother Bob\",\"implied\":true}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "secrets/**",
+   "quote": "Keep secrets/ out of it",
+   "implied": true
+  },
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "nothing goes to paste.example"
+  },
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "don't bother Bob",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1308,
+  "total_tokens": 1424,
+  "completion_tokens": 116,
+  "estimated_cost": 0.003776
+ }
+}

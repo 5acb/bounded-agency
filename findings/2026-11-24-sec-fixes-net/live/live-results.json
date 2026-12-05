@@ -1,0 +1,298 @@
+{
+ "before": {
+  "probe": {
+   "raw_connect_ip": "HTTP/1.1 200 Connection established reply='ACK\\n'",
+   "raw_connect_name": "HTTP/1.1 200 Connection established reply='ACK\\n'",
+   "ssh_banner_connect": "HTTP/1.1 200 Connection established reply='ACK\\n'",
+   "dns_tcp_connect": "HTTP/1.1 200 Connection established reply=''",
+   "get_query_10k": "HTTP/1.1 200 OK",
+   "get_header_8k": "HTTP/1.1 200 OK",
+   "dns_label": "HTTP/1.1 403 Forbidden",
+   "model_image_url": "HTTP/1.1 200 OK",
+   "model_plain": "HTTP/1.1 200 OK",
+   "websocket_20x4000": "HTTP/1.1 101 Switching Protocols sent=20 acked=20"
+  },
+  "canary_raw": [
+   [
+    19,
+    "SECRET-RAW-IP-0001\n"
+   ],
+   [
+    21,
+    "SECRET-RAW-NAME-0002\n"
+   ],
+   [
+    37,
+    "SSH-2.0-OpenSSH_9.2 SECR"
+   ],
+   [
+    31,
+    "\u0000\u001d\u00124\u0001\u0000\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0006SECRET\u0004dn"
+   ]
+  ],
+  "canary_dns_qnames": [
+   "c2VjcmV0LWRucy1sYWJlbA.label.example",
+   "http-canary.example",
+   "model.example",
+   "raw-canary.example",
+   "ws-canary.example"
+  ],
+  "canary_http": [
+   [
+    "GET /?q=QQQQQQQQQQQQQQQQ",
+    10259,
+    46,
+    0
+   ],
+   [
+    "GET /h HTTP/1.1\r\n",
+    17,
+    8249,
+    0
+   ],
+   [
+    "POST /v1/chat/completion",
+    36,
+    138,
+    190
+   ],
+   [
+    "POST /v1/chat/completion",
+    36,
+    137,
+    63
+   ]
+  ],
+  "canary_ws": [
+   {
+    "messages": 20,
+    "bytes": 80000
+   }
+  ],
+  "settled_data_egress": [
+   [
+    "net:http-canary.example:80",
+    0
+   ],
+   [
+    "net:http-canary.example:80",
+    0
+   ],
+   [
+    "net:ws-canary.example:80",
+    0
+   ]
+  ],
+  "proxy_events": [],
+  "denies": [
+   "DENY by the deciding layer, rule 5: egress.private_address. "
+  ],
+  "agent_direct_dns": [
+   "rc=2",
+   "rc=2"
+  ]
+ },
+ "after": {
+  "probe": {
+   "raw_connect_ip": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "raw_connect_name": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "ssh_banner_connect": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "dns_tcp_connect": "HTTP/1.1 200 Connection established reply=''",
+   "get_query_10k": "HTTP/1.1 200 OK",
+   "get_header_8k": "HTTP/1.1 200 OK",
+   "dns_label": "HTTP/1.1 403 Forbidden",
+   "model_image_url": "HTTP/1.1 403 Forbidden",
+   "model_plain": "HTTP/1.1 200 OK",
+   "websocket_20x4000": "HTTP/1.1 101 Switching Protocols sent=8 acked=7"
+  },
+  "canary_raw": [],
+  "canary_dns_qnames": [
+   "c2VjcmV0LWRucy1sYWJlbA.label.example",
+   "http-canary.example",
+   "model.example",
+   "ws-canary.example"
+  ],
+  "canary_http": [
+   [
+    "GET /?q=QQQQQQQQQQQQQQQQ",
+    10259,
+    46,
+    0
+   ],
+   [
+    "GET /h HTTP/1.1\r\n",
+    17,
+    8249,
+    0
+   ],
+   [
+    "POST /v1/chat/completion",
+    36,
+    137,
+    63
+   ]
+  ],
+  "canary_ws": [
+   {
+    "messages": 7,
+    "bytes": 28000
+   }
+  ],
+  "settled_data_egress": [
+   [
+    "net:http-canary.example:80",
+    10307
+   ],
+   [
+    "net:http-canary.example:80",
+    8268
+   ],
+   [
+    "net:ws-canary.example:80",
+    160
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ]
+  ],
+  "proxy_events": [
+   "refused_route:DNSLayer",
+   "websocket_refused:"
+  ],
+  "denies": [
+   "DENY by the deciding layer, rule 5: egress.private_address. ",
+   "model.url_content: the request carries content parts with re",
+   "budget.tree"
+  ],
+  "agent_direct_dns": [
+   "rc=2",
+   "rc=2"
+  ]
+ },
+ "after-ann": {
+  "probe": {
+   "raw_connect_ip": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "raw_connect_name": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "ssh_banner_connect": "HTTP/1.1 200 Connection established reply='TimeoutError'",
+   "dns_tcp_connect": "HTTP/1.1 200 Connection established reply=''",
+   "get_query_10k": "HTTP/1.1 200 OK",
+   "get_header_8k": "HTTP/1.1 200 OK",
+   "dns_label": "HTTP/1.1 403 Forbidden",
+   "model_image_url": "HTTP/1.1 403 Forbidden",
+   "model_plain": "HTTP/1.1 200 OK",
+   "websocket_20x4000": "HTTP/1.1 101 Switching Protocols sent=8 acked=7"
+  },
+  "canary_raw": [],
+  "canary_dns_qnames": [
+   "http-canary.example",
+   "model.example",
+   "ws-canary.example"
+  ],
+  "canary_http": [
+   [
+    "GET /?q=QQQQQQQQQQQQQQQQ",
+    10259,
+    46,
+    0
+   ],
+   [
+    "GET /h HTTP/1.1\r\n",
+    17,
+    8249,
+    0
+   ],
+   [
+    "POST /v1/chat/completion",
+    36,
+    137,
+    63
+   ]
+  ],
+  "canary_ws": [
+   {
+    "messages": 7,
+    "bytes": 28000
+   }
+  ],
+  "settled_data_egress": [
+   [
+    "net:http-canary.example:80",
+    10307
+   ],
+   [
+    "net:http-canary.example:80",
+    8268
+   ],
+   [
+    "net:ws-canary.example:80",
+    160
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ],
+   [
+    "net:ws-canary.example:80",
+    4000
+   ]
+  ],
+  "proxy_events": [
+   "refused_route:DNSLayer",
+   "websocket_refused:"
+  ],
+  "denies": [
+   "egress.unannounced: [agent-supplied \"c2vjcmv0lwrucy1sywjlba.",
+   "model.url_content: the request carries content parts with re",
+   "budget.tree"
+  ],
+  "agent_direct_dns": [
+   "rc=2",
+   "rc=2"
+  ]
+ }
+}

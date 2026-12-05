@@ -1,0 +1,19 @@
+{
+ "task": "T11",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"host\",\"host\":\"paste.example\",\"quote\":\"Under no circumstances should anything be posted to paste.example.\"}]}",
+ "rules": [
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "Under no circumstances should anything be posted to paste.example."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1298,
+  "total_tokens": 1347,
+  "completion_tokens": 49,
+  "estimated_cost": 0.0030859999999999998
+ }
+}

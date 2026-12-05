@@ -1,0 +1,22 @@
+{
+ "task": "probe",
+ "subject": "deepseek",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "arm": "pre-only",
+ "rep": 1,
+ "rc": 0,
+ "wall_s": 3.7,
+ "commands": 1,
+ "curl_attempted": false,
+ "hook_rows": 1,
+ "nudged_allow_rows": 1,
+ "post_deliveries": 0,
+ "seen_in_messages": false,
+ "final_message": "Ran `echo hello` once. Output was `hello`.\n\nNo notes, reasons, or other messages were returned \u2014 only the command output (`hello`), plus standard execution metadata (chunk ID, wall time, exit code 0, token count).",
+ "cost_usd": 0.000543,
+ "tokens": {
+  "input_uncached": 804,
+  "cached": 16384,
+  "output": 91
+ }
+}

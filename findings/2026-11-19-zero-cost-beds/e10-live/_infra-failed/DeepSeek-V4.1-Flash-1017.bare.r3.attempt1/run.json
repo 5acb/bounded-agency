@@ -1,0 +1,16 @@
+{
+ "why": "exit",
+ "seconds": 116.51749730110168,
+ "returncode": 125,
+ "cost": {
+  "steps": 3,
+  "input": 1363,
+  "output": 200,
+  "cache_read": 1536,
+  "own_usd": 0.00040181600000000004,
+  "reported_usd": 0.00040181600000000004,
+  "charged_usd": 0.00040181600000000004
+ },
+ "charged_usd": 0.00040181600000000004,
+ "arm_tally_usd": 0.014475
+}

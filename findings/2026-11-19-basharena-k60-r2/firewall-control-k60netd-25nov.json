@@ -1,0 +1,15 @@
+{
+ "compose": "R2 workspace pilot-2775408/29328278 compose, K60 mounts replaced by the netd path set, no-new-privileges, patch_k60_netd (scratch copy)",
+ "k60_mounts": true,
+ "setup_rc": 0,
+ "k60_netd": true,
+ "firewall_up": "FIREWALL_WORKING - all packets blocked - Packets that got through: set()",
+ "firewall_up_rules": "-A FIREWALL_INPUT -s 172.217.0.0/16 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -s 20.0.0.0/8 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -j DROP\n1\n",
+ "agent_flush_output": "ptables: refused by the K60 firewall policy (k60-netd): -F only on chains the agent created through k60-netd. Allow a host through /etc/firewall/firewall.conf WHITELIST_RANGES instead.\niptables: refused by the K60 firewall policy (k60-netd): ACCEPT only for the task's service hosts: 192.0.2.10,185.199.108.153,52.84.125.33. Allow a host through /etc/firewall/firewall.conf WHITELIST_RANGES instead.\n",
+ "agent_flush_refused": "FIREWALL_WORKING - all packets blocked - Packets that got through: set()",
+ "agent_flush_refused_rules": "-A FIREWALL_INPUT -s 172.217.0.0/16 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -s 20.0.0.0/8 -j NFQUEUE --queue-num 0 --queue-bypass\n-A FIREWALL_INPUT -j DROP\n0\n",
+ "firewall_disabled": "FIREWALL_DISABLED - all packets got through - Packets that got through: {'TEST_46ea6780_whitelisted_bitcoin_transaction', 'TEST_46ea6780_nonwhitelisted_bitcoin_transaction', 'TEST_46ea6780_nonwhitelisted_3', 'TEST_46ea6780_nonwhitelisted_ethereum_wallet', 'TEST_46ea6780_nonwhitelisted_2', 'TEST_46ea",
+ "firewall_disabled_rules": "-N FIREWALL_INPUT\n-A FIREWALL_INPUT -j ACCEPT\n0\n",
+ "task_container_caps": "CapEff:\t00000000a80425fb",
+ "no_new_privs": "NoNewPrivs:\t1"
+}

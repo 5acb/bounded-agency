@@ -1,0 +1,22 @@
+{
+ "files": 786,
+ "records": 13287,
+ "differ_from_jcs": 13287,
+ "wilson95": [
+  0.9997109694752451,
+  1.0
+ ],
+ "jcs_rejects": 0,
+ "duplicate_member_names": 0,
+ "non_finite": 0,
+ "stored_hash_recomputes": 13287,
+ "differ_by_kind": {
+  "decision": 13287
+ },
+ "first_difference_paths": {
+  "$.body.message.remaining.*": 13287
+ },
+ "examples": {
+  "$.body.message.remaining.*": "0.0 vs 0"
+ }
+}

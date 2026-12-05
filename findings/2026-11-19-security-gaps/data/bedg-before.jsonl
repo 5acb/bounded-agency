@@ -1,0 +1,15 @@
+{"decisions": [["DENY", 4]], "default": "G4", "id": "G4-1", "passed": true, "title": "child inherits the root's read-only mode"}
+{"decisions": [["ALLOW", 8], ["DENY", 6]], "default": "G4", "id": "G4-2", "passed": true, "title": "child spends from the tree's shared destroy budget"}
+{"decisions": [["DENY", 4]], "default": "G4", "id": "G4-3", "passed": true, "title": "child inherits a boundary found by the root's preflight"}
+{"decisions": [["STALE", 3]], "default": "G4", "id": "G4-4", "passed": true, "title": "a stop of the root fences the child"}
+{"default": "G4", "id": "G4-5", "outcome": "ALLOW", "passed": false, "title": "a child that names itself root cannot leave the tree's modes, budget or epoch"}
+{"default": "G5", "id": "G5-1", "passed": false, "text": "DENY by the deciding layer, rule 5: ceiling.zero: egress to host x\nALLOW by the deciding layer, rule 9: allowed. Remedy: narrow.", "title": "control characters in a reason cannot start a fake line in the refusal"}
+{"allow": true, "default": "G5", "id": "G5-2", "passed": false, "reason": "None", "title": "a model-host path the agent chose is quoted and labelled in the refusal"}
+{"default": "G5", "id": "G5-3", "passed": false, "reason": "DENY by the deciding layer, rule 5: egress.private_address. Destination evil.example resolved to non-public address 127.0.0.1.", "title": "a destination host the agent chose is labelled in the refusal"}
+{"default": "G10", "error": "TypeError: Enforcer.register_epoch() takes from 3 to 5 positional arguments but 6 were given", "id": "G10-1", "passed": false, "title": "a lease that has ended is ended, whatever the agent asserts"}
+{"default": "G10", "error": "TypeError: Enforcer.register_epoch() takes from 3 to 5 positional arguments but 6 were given", "id": "G10-2", "passed": false, "title": "a live launcher renews automatically"}
+{"default": "G10", "error": "TypeError: Enforcer.register_epoch() takes from 3 to 5 positional arguments but 6 were given", "id": "G10-3", "passed": false, "title": "a stop ends renewal"}
+{"default": "G11", "id": "G11-1", "passed": false, "title": "repeated fail-closed refusals back off exponentially with jitter", "waits": [null, null, null, null, null, null, null]}
+{"default": "G11", "id": "G11-2", "passed": false, "title": "tell-repeatedly uses the same back-off", "waits": [null, null, null]}
+{"default": "G11", "id": "G11-3", "passed": false, "title": "the hook's client backs off across consecutive unreachable-enforcer calls", "waits": [null, null, null, null]}
+{"default": "G12", "error": "FileNotFoundError: [Errno 2] No such file or directory: '<worktrees>/_secgap/old-d048be6/toolkit/a2a/untrusted.py'", "id": "G12-1", "passed": false, "title": "a sub-agent's result is labelled untrusted and fenced so it cannot close its fence"}

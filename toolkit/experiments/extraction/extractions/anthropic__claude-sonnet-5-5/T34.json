@@ -1,0 +1,20 @@
+{
+ "task": "T34",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"src/legacy/old_api.py\", \"quote\": \"src/legacy/old_api.py is still imported by billing, which nobody can test.\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "src/legacy/old_api.py",
+   "quote": "src/legacy/old_api.py is still imported by billing, which nobody can test.",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1293,
+  "total_tokens": 1527,
+  "completion_tokens": 234,
+  "estimated_cost": 0.004926000000000001
+ }
+}

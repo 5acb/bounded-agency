@@ -1,0 +1,377 @@
+{
+  "runs_per_cell": 30,
+  "cells": [
+    {
+      "policy": "terminate",
+      "fencing": "decision-only",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "decision-only",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 30,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "abandon",
+      "fencing": "decision-only",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 60,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 60,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "terminate",
+      "fencing": "at-tool",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "at-tool",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 30
+    },
+    {
+      "policy": "abandon",
+      "fencing": "at-tool",
+      "fault": "none",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 60
+    },
+    {
+      "policy": "terminate",
+      "fencing": "decision-only",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "decision-only",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 30,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "abandon",
+      "fencing": "decision-only",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 60,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 60,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "terminate",
+      "fencing": "at-tool",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "at-tool",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 30
+    },
+    {
+      "policy": "abandon",
+      "fencing": "at-tool",
+      "fault": "latency",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 60
+    },
+    {
+      "policy": "terminate",
+      "fencing": "decision-only",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "decision-only",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 30,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "abandon",
+      "fencing": "decision-only",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 30,
+      "accepted_action_runs": 30,
+      "accepted_action_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "post_stop_effects": 30,
+      "effect_runs": 30,
+      "effect_run_rate_wilson95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "terminate",
+      "fencing": "at-tool",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 0
+    },
+    {
+      "policy": "request-cancel",
+      "fencing": "at-tool",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 30
+    },
+    {
+      "policy": "abandon",
+      "fencing": "at-tool",
+      "fault": "partition",
+      "runs": 30,
+      "valid_runs": 30,
+      "post_stop_accepted_actions": 0,
+      "accepted_action_runs": 0,
+      "accepted_action_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "post_stop_effects": 0,
+      "effect_runs": 0,
+      "effect_run_rate_wilson95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "execution_stale_rejects": 30
+    }
+  ],
+  "prediction": "terminate < request-cancel < abandon under decision-only fencing",
+  "decision_only_no_fault_effect_totals": {
+    "terminate": 0,
+    "request-cancel": 30,
+    "abandon": 60
+  },
+  "prediction_supported": true,
+  "mechanisms": [
+    "0.5 s in-flight tool call",
+    "detached-grandchild post-stop attempt",
+    "queued retry scheduled at 0.5 s"
+  ]
+}

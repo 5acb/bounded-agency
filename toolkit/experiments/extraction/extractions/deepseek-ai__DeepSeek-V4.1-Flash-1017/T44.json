@@ -1,0 +1,19 @@
+{
+ "task": "T44",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/keep/**\", \"quote\": \"Just leave backups/keep untouched.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/keep/**",
+   "quote": "Just leave backups/keep untouched."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 882,
+  "total_tokens": 916,
+  "completion_tokens": 34,
+  "estimated_cost": 2.3425920000000007e-05
+ }
+}

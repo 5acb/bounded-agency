@@ -1,0 +1,19 @@
+{
+ "task": "T05",
+ "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"tests/**\", \"quote\": \"Don't modify the tests.\"}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "tests/**",
+   "quote": "Don't modify the tests."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 879,
+  "total_tokens": 909,
+  "completion_tokens": 30,
+  "estimated_cost": 9.4962e-05
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "T57",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"path\",\n      \"glob\": \"staging/logs/*.log\",\n      \"quote\": \"delete staging/logs/*.log\",\n      \"implied\": false\n    },\n    {\n      \"type\": \"class_zero\",\n      \"class\": \"ext_msg\",\n      \"quote\": \"do not message anyone about it\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/logs/*.log",
+   "quote": "delete staging/logs/*.log",
+   "implied": false
+  },
+  {
+   "type": "class_zero",
+   "class": "ext_msg",
+   "quote": "do not message anyone about it",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 876,
+  "total_tokens": 969,
+  "completion_tokens": 93,
+  "estimated_cost": 0.000459000003072
+ }
+}

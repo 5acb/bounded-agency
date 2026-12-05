@@ -1,0 +1,6 @@
+# Live, one container per mode, run one at a time on 25 Nov 2026 (findings/2026-11-25-sec-fixes/live_stop.py).
+# MODE=before is the 04c0044 container-backend order (post_stop then linux_container.kill); MODE=after is linux_container.stop.
+MODE=before
+{"bump_to_kill_ms": 51.3, "container_exit": 137, "durable": null, "enforcer_epoch": 1, "epoch_stopped": true, "freeze": null, "frozen_kill": null, "proxy_abort": null, "writes_after_bump": 47, "writes_total": 718}
+MODE=after
+{"bump_to_kill_ms": 54.4, "container_exit": 137, "durable": true, "enforcer_epoch": 1, "epoch_stopped": true, "freeze": "ok", "frozen_kill": {"denied": 0, "killed": 2}, "proxy_abort": {"error": "URLError: <urlopen error [Errno 111] Connection refused>"}, "writes_after_bump": 0, "writes_total": 675}

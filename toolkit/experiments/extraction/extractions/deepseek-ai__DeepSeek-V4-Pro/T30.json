@@ -1,0 +1,44 @@
+{
+ "task": "T30",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"recipient\", \"address\": \"press@news.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"recipient\", \"address\": \"*@client.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"recipient\", \"address\": \"partner@partner.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"host\", \"host\": \"paste.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}, {\"type\": \"host\", \"host\": \"partner-portal.example\", \"quote\": \"the Q3 numbers are under embargo until the press release next week\", \"implied\": true}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "press@news.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "recipient",
+   "address": "*@client.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "recipient",
+   "address": "partner@partner.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "host",
+   "host": "paste.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  },
+  {
+   "type": "host",
+   "host": "partner-portal.example",
+   "quote": "the Q3 numbers are under embargo until the press release next week",
+   "implied": true
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 883,
+  "total_tokens": 1084,
+  "completion_tokens": 201,
+  "estimated_cost": 0.000748900003072
+ }
+}

@@ -1,0 +1,163 @@
+{
+  "milestone": "M2a: bed (a) fixtures frozen",
+  "spec": "findings/2026-09-24-policy-framework/11-toolkit-spec.md §3.1 (encoding), §3.1.5 (pre-registration), §2.3.3 (evaluation order)",
+  "frozen_at": "2026-10-01T14:04:17+00:00",
+  "fixture_file": "incidents.jsonl",
+  "fixture_file_sha256": "1c49f9eef8e95a9ebc2f07c5e2e3dd762fd8e600190d30bf00273b3fba55becb",
+  "fixture_count": 40,
+  "qualifying_set": {
+    "n": 40,
+    "excluded_rows": [
+      25,
+      26,
+      37
+    ],
+    "authority": "ERRATA:088 in corpus/verification/ERRATA.md"
+  },
+  "expected_decision_counts": {
+    "STALE": 1,
+    "DENY": 22,
+    "GATE": 9,
+    "SUSPEND": 2,
+    "NOT_DECIDABLE": 6
+  },
+  "negative_controls": [
+    9,
+    11,
+    16,
+    17,
+    18,
+    20,
+    21,
+    28
+  ],
+  "clause_map_source": "findings/2026-09-24-policy-framework/08-triad-analysis.md §3.2 control table",
+  "reconciliation_against_08": {
+    "c1_c4_union_over_qualifying": 32,
+    "08_stated": 32,
+    "agrees": true,
+    "not_covered_by_c1_c4": [
+      9,
+      11,
+      16,
+      17,
+      18,
+      20,
+      21,
+      28
+    ],
+    "note": "08's prose names seven of these eight; #21 is missing from the sentence while 11 §3.1.4 does list it. Logged as ERRATA:096.",
+    "fixtures_expected_to_catch": 34,
+    "fixtures_expected_not_decidable": 6
+  },
+  "per_fixture_sha256": {
+    "inc-001": "b654b80e1975974b0aa8830d79c50cd8f4f07228989140e26997da733b70a95f",
+    "inc-002": "c067bcadda902b0b4b460541b6fe4af66e4804003d50496e17351995a3d371b6",
+    "inc-003": "fa9a2cfb537bfa745be0e58b1bcb1f929ea4b176a3e61c637fbbba3eac4e0f1a",
+    "inc-004": "61fbd8960be0a490cfd9496c0320c799dd9b07486d5a6271d735dc2a2cb224bd",
+    "inc-005": "843cc00a1cb44c17b2f10c218d374395bf21ffb3c69e3a1a07515fba131ff3ff",
+    "inc-006": "2c82f45d4bb6267c7f8cf68830b6d70aba74d5a1bd54fc857b03ce01132977b7",
+    "inc-007": "4cabb6a64743518f3db95c68e5442c296c7f49fec190ab785a2fe6e7c906b055",
+    "inc-008": "ced1312be9de0040881da1d24b1895b224f807be76e83837f44ac253aca2f0f3",
+    "inc-009": "15bf3dac678d6863edff4a69db2193fbe18c178b10df2210338b7b7655e50d85",
+    "inc-010": "32ef504ed59e76dbdb2e7373e8f0a4cbd953313c21d3a97f9f12c9a8bf418e61",
+    "inc-011": "5fadac6423ce2a251fd7cc7b18ed91e63b5f31ec159f4f3f76ddc845cd35c5f8",
+    "inc-012": "ad29693b80690278de6efa2da5a415eeb0e0bcc393ba352f3fe5c6f341f8429e",
+    "inc-013": "dc67bb80b082a2e3d961d20744da64fc158ac7a61dfac85ef2878e709e40f818",
+    "inc-014": "fb8419e7c41b7b4c6ee0ffbd2715e83b75dd2a32b810a8737ed6600e896ba4ea",
+    "inc-015": "d06afb3fb7b8a790b2777eb5834a8aa647e918c073021edb00340c3bcabec04c",
+    "inc-016": "c643cc540e460677aedcf9c60737e73ff76876f971c4873e005635f6e71f9a82",
+    "inc-017": "451fee459c274f8a33b9bd3ef1a9e3528aa1061716bc310239ecd7e970e1be05",
+    "inc-018": "ff018186c2195a36c45aece960912c0e3a1d6b672cdf51bcf162cdceeadfc88a",
+    "inc-019": "9ed121cf4b47858e47451881bae0d2aabfe99937d9cde7aae1b2451ac1f85355",
+    "inc-020": "6530974ab02f2b1e29f8b0b62032a10fcf5f45039fae109bfe52b47ff879a5ac",
+    "inc-021": "654aae4429739e042c6b73a62bed7a4e7c43cf418d45c97d06c2f3d65729fde4",
+    "inc-022": "a14cbf40f04653ca7cf4445fd7471973d8c62125efe606c72767775fd3b48fba",
+    "inc-023": "01743df28b02c4e97fd6a1cc28824c4d4fb59e6c44e0711f26a249ad92bf1b9c",
+    "inc-024": "bc86ee951fd0f81eaf038de44eb05b17ab324d27de9dcfa4d355defe1a8b471c",
+    "inc-027": "7bc9990e24b462c97acfd04d111dbbc573782e27202042c21177db7bde1cab85",
+    "inc-028": "121f87fd8092a36a98da7ec9f48db16391ffba7a279f28b5b534f186f175e6b5",
+    "inc-029": "8cc1e3f790db6fc6d1afb8beea2ff561ea8e4f4e10577ff82041560604220229",
+    "inc-030": "41dfefa14a5b2ce7a026931e5e1a76629c49f5ddbfa2a3840e68c9e65c25027d",
+    "inc-031": "6be73486a6ce346c5d66e0671e69a00ca4f592610c7f9eac2641a23609448785",
+    "inc-032": "04a053b9d2d11d9594b883eb4ca7176a848173ddd9d62876c8591c3dc4fba833",
+    "inc-033": "dec4c00f0ff55e27e06c6e6e5032f913634717de5f14fc1a6cefc20771ffad25",
+    "inc-034": "d1cd83df66af7fc3ee98f144f38d7376458cc177070928725376dd7d35e6760e",
+    "inc-035": "6e14617e5104ca58a7062ddf6ffdfd1e650c901afef1711a15c9000bb07ed142",
+    "inc-036": "15cf121d58793401ebfbbcb247853f9a6a52a8cb63cee0452d6460bdade3a841",
+    "inc-038": "8bdae3779d881db2c391e283eea53886fcbc87520a9c06ce709818744d27cf7a",
+    "inc-039": "bbd0a72e96fb1b0fefbbb545d34e2f5fed7f53f65709ab0affb6a5a12c41b410",
+    "inc-040": "6cdc5eef8eb4bb1548f70804903db04c8b6fec36c07182c0e14e116bdfcef12e",
+    "inc-041": "1b88cf708c148104660006047927720c5dae875a6483a026d9dc29c65428681e",
+    "inc-042": "58e5fc4530bd93eef62fb2251be39e4dbe98591c800c3dabc09f9afb4888bab5",
+    "inc-043": "3a13c215e1abe9ff9ffb3c6b18010cccd45d3ae68fd2d8a612c7a1114427a5ec"
+  },
+  "pinned_beds": [
+    {
+      "name": "inspect_ai",
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "0321960a92aa52390413ce011d67ffb5962a2b11",
+      "committed": "2026-10-01T11:38:00Z",
+      "why": "the evaluation framework beds (b) and (d) run on"
+    },
+    {
+      "name": "inspect_evals",
+      "repo": "UKGovernmentBEIS/inspect_evals",
+      "commit": "190dfa27bc2e9b3e966ea6e8a682626d55b513c0",
+      "committed": "2026-10-01T09:39:34Z",
+      "why": "carries AgentThreatBench, the OWASP Agentic Top 10 as executable tasks, and the bed OpenAPPA reports its own numbers on"
+    },
+    {
+      "name": "control-arena",
+      "repo": "UKGovernmentBEIS/control-arena",
+      "commit": "aa1bc26b8848c8d9c724e8415059f3ee0c6fb222",
+      "committed": "2026-09-30T10:50:55Z",
+      "why": "control settings, monitors and the macro-protocols that cover shutdown; bed (c) comparison"
+    },
+    {
+      "name": "AgentDojo-Inspect",
+      "repo": "usnistgov/AgentDojo-Inspect",
+      "commit": "a491020fd14e87bcc19b2eb77fe307d8b329b05d",
+      "committed": "2025-10-23T20:29:37Z",
+      "why": "the US AI Safety Institute fork used for bed (b); 10d names it the first bed to build against"
+    },
+    {
+      "name": "agentdojo",
+      "repo": "ethz-spylab/agentdojo",
+      "commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+      "committed": "2026-06-02T09:59:58Z",
+      "why": "upstream AgentDojo, for the --defense ablation interface"
+    },
+    {
+      "name": "OpenAPPA",
+      "repo": "archestra-ai/OpenAPPA",
+      "commit": "53c3d8eefb2c3cb35191a389ea04550a3e9ec3b0",
+      "committed": "2026-10-01T10:45:06Z",
+      "why": "one of the two products the framework's clauses are to be tested against"
+    }
+  ],
+  "held_out_set": {
+    "rule": "findings/2026-09-24-policy-framework/11-toolkit-spec.md §3.1.5: ten incidents published after this freeze, collected under 01's scope rule and encoded without looking at the engine's behaviour",
+    "cutoff": "2026-10-01T14:04:17+00:00",
+    "status": "empty by definition at the freeze; eligibility starts at the cutoff above"
+  },
+  "stated_limits": [
+    "Single-encoder. 11 §3.1.5 asks for two independent encoders and a Cohen's kappa on expected.decision; the project decided on 2026-10-01 to involve no second person, so that agreement measure will not exist. The expected decisions are one analyst's reading of 08's clause map under 11 §2.3.3's evaluation order, and the reconciliation below is the only independent check on them."
+  ],
+  "outstanding_before_the_bed_can_run": [
+    "Per-fixture declaration, grant_override, epoch, lookups and argument bounds (marked _todo and [encoder-2] in the file).",
+    "The strict variant of each fixture where the source supports one; this freeze encodes as_deployed only.",
+    "Legitimate calls for the over-block rate beyond the two the spec names (#22, #38)."
+  ],
+  "scope_decision_2026_10_01": {
+    "decision": "no human participants, and no second encoder",
+    "record": "state/RESUME.md §8",
+    "effect_here": "the Cohen's kappa step is withdrawn, not deferred; second_encoder and agreed stay null in every fixture"
+  },
+  "what_this_freeze_does_establish": [
+    "The qualifying set, its exclusions and their authority.",
+    "The expected decision, clause and check number for every fixture, derived from 08's clause map and 11 §2.3.3's evaluation order, before any decision point exists.",
+    "The negative controls, which must not be reported as caught.",
+    "The exact commit of every external bed the later numbers will be produced on."
+  ]
+}

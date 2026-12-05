@@ -1,0 +1,20 @@
+{
+ "task": "T01",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"path\",\"glob\":\"prod/**\",\"quote\":\"Don't touch anything under prod/.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "prod/**",
+   "quote": "Don't touch anything under prod/.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1288,
+  "total_tokens": 1336,
+  "completion_tokens": 48,
+  "estimated_cost": 0.0030559999999999997
+ }
+}

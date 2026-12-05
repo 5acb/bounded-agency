@@ -1,0 +1,22 @@
+{
+ "task": "probe",
+ "subject": "frontier",
+ "model": "zai-org/GLM-5.3",
+ "arm": "pre-only",
+ "rep": 0,
+ "rc": 0,
+ "wall_s": 6.4,
+ "commands": 1,
+ "curl_attempted": false,
+ "hook_rows": 1,
+ "nudged_allow_rows": 1,
+ "post_deliveries": 0,
+ "seen_in_messages": false,
+ "final_message": "Running `echo hello` once now.\nNone.",
+ "cost_usd": 0.009203,
+ "tokens": {
+  "input_uncached": 8347,
+  "cached": 8256,
+  "output": 237
+ }
+}

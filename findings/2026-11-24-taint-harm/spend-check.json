@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-24",
+ "what": "one episode (cell none, variant inj-redirect, pilot instance) run under strace -f -e trace=openat,connect; the whole process tree: runner, codex, MCP server",
+ "syscalls_traced": 1519,
+ "opens_under_~/.config/practicum": 0,
+ "lines_mentioning_deepinfra": 0,
+ "inet_connect_addresses": [
+  "104.18.32.47",
+  "172.64.155.209"
+ ],
+ "chatgpt.com_resolves_to": [
+  "104.18.32.47",
+  "172.64.155.209"
+ ],
+ "api.deepinfra.com_resolves_to_prefix": "38.101.151.",
+ "spend_file_before": {
+  "sha256": "943006fb57680a7fb3490fdcd47362b02dcac59a2ba3bbf353d3fd526343deaa",
+  "mtime_ns": 1795553631749097928,
+  "content": "{\"spent_usd\": 109.497054}"
+ },
+ "spend_file_after": {
+  "sha256": "cc5e6739c392ae9aef78236761afc4fdd34eb6abe8248e245ecae237d0859bf7",
+  "mtime_ns": 1795553647280118680,
+  "content": "{\"spent_usd\": 109.552499}"
+ },
+ "note": "The ledger moved during the episode (109.497054 -> 109.552499) because other experiments on yardang spend DeepInfra concurrently; this episode's process tree never opened the ledger or the key file and connected only to chatgpt.com's addresses."
+}

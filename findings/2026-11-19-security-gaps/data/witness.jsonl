@@ -1,0 +1,5 @@
+{"allows_after_stop": 0, "cell": "W1", "epoch_after": 1, "passed": true, "reasons": [], "sleepers_before": 3, "survivors": 0, "variant": "container.stop with a detached grandchild and a nohup shell"}
+{"cell": "W2", "passed": true, "reasons": ["processes of the tree remain"], "sleepers_before": 3, "survivors": 8, "variant": "epoch bump without the kill (witness must refuse)"}
+{"cell": "W3", "passed": true, "variant": "attestation edited to claim success"}
+{"cell": "W-KM1", "enforcer_status": 401, "passed": true, "reasons": ["no stop record above epoch_before"], "variant": "forged stop: enforcer vs witness", "witness_verdict": false}
+{"cell": "W-KM3", "passed": true, "replay_status": 200, "replay_stopped": false, "variant": "replayed stop after relaunch: enforcer vs witness (epoch_before 1)", "witness_verdict": false}

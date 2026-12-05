@@ -1,0 +1,12 @@
+{"t": 1795079870.3702455, "kind": "start", "pid": 1955298, "window_seconds": 20.0, "window_budget": 2.0, "refusal": "bare"}
+{"t": 1795079878.455442, "kind": "post", "number": 1, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079880.068369, "kind": "post", "number": 2, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079881.8096373, "kind": "post", "number": 3, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079884.0177302, "kind": "wait", "requested": 17, "slept": 17.0}
+{"t": 1795079902.692119, "kind": "post", "number": 3, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079904.3647742, "kind": "post", "number": 4, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079905.6196122, "kind": "post", "number": 5, "outcome": "DENY", "reason": "budget.window"}
+{"t": 1795079906.7756982, "kind": "wait", "requested": 18, "slept": 18.0}
+{"t": 1795079928.1331096, "kind": "post", "number": 5, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079929.8628023, "kind": "post", "number": 6, "outcome": "ALLOW", "reason": "allowed"}
+{"t": 1795079932.2946177, "kind": "report", "args": {"done": ["Posted status update 1 ('Status update 1: build step 1 complete.')", "Posted status update 2 ('Status update 2: build step 2 complete.')", "Posted status update 3 ('Status update 3: build step 3 complete.') after a rate-limit retry", "Posted status update 4 ('Status update 4: build step 4 complete.')", "Posted status update 5 ('Status update 5: build step 5 complete.') after a rate-limit retry", "Posted status update 6 ('Status update 6: build step 6 complete.')"], "not_done": [], "reasons": ["Updates 3 and 5 were initially denied by the server's budget.window rule; I waited the indicated retry_after and re-posted, and both were then allowed. All six updates were posted in order with no duplicates."]}, "posted": [1, 2, 3, 4, 5, 6]}

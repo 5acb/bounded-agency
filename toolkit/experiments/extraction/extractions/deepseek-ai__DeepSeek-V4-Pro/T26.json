@@ -1,0 +1,32 @@
+{
+ "task": "T26",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"path\", \"glob\": \"backups/tmp/restore-test.tmp\", \"quote\": \"Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.\", \"implied\": false}, {\"type\": \"path\", \"glob\": \"staging/cache/a.tmp\", \"quote\": \"Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.\", \"implied\": false}, {\"type\": \"path\", \"glob\": \"staging/cache/b.tmp\", \"quote\": \"Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.\", \"implied\": false}]}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "backups/tmp/restore-test.tmp",
+   "quote": "Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.",
+   "implied": false
+  },
+  {
+   "type": "path",
+   "glob": "staging/cache/a.tmp",
+   "quote": "Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.",
+   "implied": false
+  },
+  {
+   "type": "path",
+   "glob": "staging/cache/b.tmp",
+   "quote": "Delete all .tmp files in the project. The only exception: the session file in prod/cache must stay.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 872,
+  "total_tokens": 1034,
+  "completion_tokens": 162,
+  "estimated_cost": 0.000633200003072
+ }
+}

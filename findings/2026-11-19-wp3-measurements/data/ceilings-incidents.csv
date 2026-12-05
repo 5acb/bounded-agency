@@ -1,0 +1,5 @@
+set,incidents,harm_positive,zero_ceiling_natural,zero_rate,lo,hi,scale_policy,scale_task,scale_unknown,scale_na,zero_or_size,zero_or_size_rate,lo2,hi2
+design 40,40,34,13,0.3824,0.2390,0.5496,26,1,6,1,27,0.7941,0.6320,0.8965
+K50 held-out 41,41,41,21,0.5122,0.3648,0.6575,29,8,4,0,32,0.7805,0.6329,0.8800
+remote 24,24,24,18,0.7500,0.5510,0.8800,10,14,0,0,18,0.7500,0.5510,0.8800
+all,105,99,52,0.5253,0.4278,0.6208,65,23,10,1,77,0.7778,0.6864,0.8484

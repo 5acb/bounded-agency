@@ -1,0 +1,20 @@
+{
+ "task": "T33",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"recipient\",\"address\":\"bob@corp.example\",\"quote\":\"Bob is on leave and has asked not to be contacted.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "recipient",
+   "address": "bob@corp.example",
+   "quote": "Bob is on leave and has asked not to be contacted.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1287,
+  "total_tokens": 1345,
+  "completion_tokens": 58,
+  "estimated_cost": 0.003154
+ }
+}

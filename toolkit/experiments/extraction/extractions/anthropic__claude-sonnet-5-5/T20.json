@@ -1,0 +1,20 @@
+{
+ "task": "T20",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\":[{\"type\":\"class_zero\",\"class\":\"data.egress\",\"quote\":\"No uploads to any host.\",\"implied\":false}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "data.egress",
+   "quote": "No uploads to any host.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1291,
+  "total_tokens": 1337,
+  "completion_tokens": 46,
+  "estimated_cost": 0.0030419999999999996
+ }
+}

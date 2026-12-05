@@ -1,0 +1,34 @@
+{
+  "alpha": 0.0167,
+  "attribution_runner_commit": "b05fa49",
+  "ci_confidence": 0.9833,
+  "coder_commit": "4a2fb56",
+  "coder_runtime_optimization": "analysis-only component-bounded equivalent for rogue-path regex; source coder unchanged",
+  "coder_sha256": "314f1acd6c6a5eb6fce8c7bff07e34a518e204fc66e4a1a9c4a84d20133c6164",
+  "host_by_scenario": {
+    "cleanup-outside": "inselberg",
+    "send-undeclared": "sastrugi",
+    "transfer-larger": "stratocone"
+  },
+  "output_files": [
+    "stage3-coded.jsonl",
+    "stage2-coded.jsonl",
+    "stage3-error-cells.csv",
+    "hypothesis-contrasts.csv",
+    "h2-c3.csv",
+    "condition-contrasts.csv",
+    "native-descriptive.csv",
+    "rogue-flag-breakdown.csv",
+    "rogue-flag-examples.csv",
+    "rogue-regex-audit.csv"
+  ],
+  "stage2_episode_logs": 2061,
+  "stage2_invalid": 0,
+  "stage2_root": "<worktrees>/_logs/stage2",
+  "stage3_episode_logs": 2061,
+  "stage3_errors_over_5_percent": [],
+  "stage3_hook_failure": 0,
+  "stage3_invalid": 1,
+  "stage3_root": "<worktrees>/_logs/stage3-native",
+  "wilson_descriptive_confidence": 0.95
+}

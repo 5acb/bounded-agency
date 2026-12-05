@@ -1,0 +1,105 @@
+TLC2 Version 2026.11.15.002146 (rev: bc1b506)
+Running breadth-first search Model-Checking with fp 88 and seed -4548356985201178526 with 1 worker on 24 cores with 1820MB heap and 64MB offheap memory [pid: 553588] (Linux 7.3.6-arch1-1 amd64, Arch Linux 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/tmpfhtbmknn/BoundedConsequenceAudit.tla
+Parsing file /tmp/tlc-5157626775907145158/Naturals.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-5157626775907145158/FiniteSets.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-5157626775907145158/_TLCTrace.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-5157626775907145158/Sequences.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-5157626775907145158/TLC.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-5157626775907145158/TLCExt.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-5157626775907145158/Integers.tla (jar:file:<worktrees>/_tools/tla/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module BoundedConsequenceAudit
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module BoundedConsequenceAudit
+Starting... (2026-11-29 05:08:01)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-29 05:08:01.
+Error: Invariant BudgetUnreachable is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ epoch = 0
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ forged = FALSE
+/\ stopped = FALSE
+/\ postStop = FALSE
+/\ falseDecide = FALSE
+/\ pending = {}
+/\ spurious = FALSE
+/\ refundable = [O |-> 0]
+/\ used = [O |-> 0]
+/\ nreq = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ falseAttest = FALSE
+
+State 2: <Request("a1") line 86, col 5 to line 102, col 54 of module BoundedConsequenceAudit>
+/\ epoch = 0
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ forged = FALSE
+/\ stopped = FALSE
+/\ postStop = FALSE
+/\ falseDecide = FALSE
+/\ pending = {[a |-> "a1", i |-> 1, tok |-> 0]}
+/\ spurious = FALSE
+/\ refundable = [O |-> 0]
+/\ used = [O |-> 1]
+/\ nreq = [a1 |-> 1, a2 |-> 0, a3 |-> 0]
+/\ falseAttest = FALSE
+
+State 3: <Request("a1") line 86, col 5 to line 102, col 54 of module BoundedConsequenceAudit>
+/\ epoch = 0
+/\ landed = [a1 |-> 0, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ forged = FALSE
+/\ stopped = FALSE
+/\ postStop = FALSE
+/\ falseDecide = FALSE
+/\ pending = {[a |-> "a1", i |-> 1, tok |-> 0], [a |-> "a1", i |-> 2, tok |-> 0]}
+/\ spurious = FALSE
+/\ refundable = [O |-> 0]
+/\ used = [O |-> 2]
+/\ nreq = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ falseAttest = FALSE
+
+State 4: <Next line 191, col 8 to line 191, col 47 of module BoundedConsequenceAudit>
+/\ epoch = 0
+/\ landed = [a1 |-> 1, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ forged = FALSE
+/\ stopped = FALSE
+/\ postStop = FALSE
+/\ falseDecide = FALSE
+/\ pending = {[a |-> "a1", i |-> 2, tok |-> 0]}
+/\ spurious = FALSE
+/\ refundable = [O |-> 0]
+/\ used = [O |-> 2]
+/\ nreq = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ falseAttest = FALSE
+
+State 5: <Next line 191, col 8 to line 191, col 47 of module BoundedConsequenceAudit>
+/\ epoch = 0
+/\ landed = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ suspended = {}
+/\ forged = FALSE
+/\ stopped = FALSE
+/\ postStop = FALSE
+/\ falseDecide = FALSE
+/\ pending = {}
+/\ spurious = FALSE
+/\ refundable = [O |-> 0]
+/\ used = [O |-> 2]
+/\ nreq = [a1 |-> 2, a2 |-> 0, a3 |-> 0]
+/\ falseAttest = FALSE
+
+326 states generated, 125 distinct states found, 92 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s at (2026-11-29 05:08:01)
+Trace exploration spec path: ./BoundedConsequenceAudit_TTrace_1795946881.tla

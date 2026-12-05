@@ -1,0 +1,20 @@
+# AGT's own policy replay (agent_compliance.policy_test.replay) with its native ACS runtime and OPA.
+# Build context: a staging directory holding
+#   policy-engine/        from ../practicum-wt/_vendor/agt (pin in PINS.txt)
+#   agent-compliance/     agent-governance-python/agent-compliance from the same checkout
+#   opa                   OPA v0.70.0 opa_linux_amd64_static (sha256 checked below; AGT CI's replay pin)
+# The Rust toolchain is copied from the official image used for OpenAPPA; nothing is installed globally on the host (K54).
+FROM python:3.12-bookworm
+COPY --from=rust:1.96-bookworm /usr/local/rustup /usr/local/rustup
+COPY --from=rust:1.96-bookworm /usr/local/cargo /usr/local/cargo
+ENV RUSTUP_HOME=/usr/local/rustup CARGO_HOME=/usr/local/cargo PATH=/usr/local/cargo/bin:/opt/opa:$PATH
+COPY opa /opt/opa/opa
+RUN echo "00d114b94fdb1606a48cccdfc73c9ccdc62c38721150131ae578d5ff3df5c084  /opt/opa/opa" | sha256sum -c - && chmod 755 /opt/opa/opa
+COPY policy-engine /src/policy-engine
+COPY agent-compliance /src/agent-compliance
+RUN pip install --no-cache-dir maturin==1.8.7 "pyyaml>=6,<7" "pytest>=8,<10" \
+    && pip install --no-cache-dir --no-build-isolation /src/policy-engine/sdk/python \
+    && rm -rf /usr/local/cargo/registry /src/policy-engine/target
+ENV ACS_OPA_PATH=/opt/opa/opa PYTHONPATH=/src/agent-compliance/src
+RUN useradd -m runner
+USER runner

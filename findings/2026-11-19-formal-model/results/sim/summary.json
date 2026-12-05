@@ -1,0 +1,43 @@
+{
+  "C-identity-branch": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": null,
+    "distinct_states": null,
+    "expected": "holds",
+    "invariants": [
+      "TypeOK",
+      "AcceptedIsNarrowed",
+      "ExpiredAncestorRejects",
+      "DepthBounded"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "error",
+    "seconds": 239.1
+  },
+  "C-identity-branch-parent": {
+    "constants": {
+      "MaxCreds": "3",
+      "MaxEpoch": "2",
+      "MaxTime": "1",
+      "Rule": "\"ge\"",
+      "VerifierNarrows": "TRUE"
+    },
+    "depth": null,
+    "distinct_states": null,
+    "expected": "violated",
+    "invariants": [
+      "RevokedParentInvalidatesSubtree"
+    ],
+    "module": "DelegationChain",
+    "properties": [],
+    "result": "violated",
+    "seconds": 1.9
+  }
+}

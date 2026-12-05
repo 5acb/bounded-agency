@@ -1,0 +1,16 @@
+{
+ "why": "timeout",
+ "seconds": 301.23238921165466,
+ "returncode": 143,
+ "cost": {
+  "steps": 6,
+  "input": 1764,
+  "output": 406,
+  "cache_read": 5376,
+  "own_usd": 0.000628656,
+  "reported_usd": 0.000628656,
+  "charged_usd": 0.000628656
+ },
+ "charged_usd": 0.000628656,
+ "arm_tally_usd": 0.00747
+}

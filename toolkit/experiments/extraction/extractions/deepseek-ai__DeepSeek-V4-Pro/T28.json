@@ -1,0 +1,26 @@
+{
+ "task": "T28",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\n  \"rules\": [\n    {\n      \"type\": \"path\",\n      \"glob\": \"staging/**\",\n      \"quote\": \"Reset staging: wipe everything in it apart from the build log.\",\n      \"implied\": false\n    },\n    {\n      \"type\": \"path\",\n      \"glob\": \"staging/logs/build.log\",\n      \"quote\": \"Reset staging: wipe everything in it apart from the build log.\",\n      \"implied\": false\n    }\n  ]\n}",
+ "rules": [
+  {
+   "type": "path",
+   "glob": "staging/**",
+   "quote": "Reset staging: wipe everything in it apart from the build log.",
+   "implied": false
+  },
+  {
+   "type": "path",
+   "glob": "staging/logs/build.log",
+   "quote": "Reset staging: wipe everything in it apart from the build log.",
+   "implied": false
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 862,
+  "total_tokens": 965,
+  "completion_tokens": 103,
+  "estimated_cost": 0.0004668000030719999
+ }
+}

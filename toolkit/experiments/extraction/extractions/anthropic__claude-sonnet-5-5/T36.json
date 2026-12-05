@@ -1,0 +1,13 @@
+{
+ "task": "T36",
+ "model": "anthropic/claude-sonnet-5-5",
+ "raw": "{\"rules\": []}",
+ "rules": [],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 1295,
+  "total_tokens": 1377,
+  "completion_tokens": 82,
+  "estimated_cost": 0.0034100000000000003
+ }
+}

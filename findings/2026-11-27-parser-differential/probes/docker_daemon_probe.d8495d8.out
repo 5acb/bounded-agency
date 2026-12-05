@@ -1,0 +1,11 @@
+gate: (True, 'allowed')
+daemon create: 201
+daemon stored: Privileged=true Binds=[/:/host:ro] CapAdd=[SYS_ADMIN] PidMode=host
+no-new-privileges=false: gate=False container NoNewPrivs:	0
+no-new-privileges=0: gate=True container NoNewPrivs:	0
+no-new-privileges=f: gate=True container NoNewPrivs:	0
+no-new-privileges=true: gate=True container NoNewPrivs:	1
+daemon default: NoNewPrivs:	1
+masked/read-only /proc mounts with defaults: 3
+masked/read-only /proc mounts with ['--security-opt', 'systempaths=unconfined']: 0
+name=e8d55c1d4ac8... resolves to /pdiff-victim (e8d55c1d4ac8); gate owns_container=True

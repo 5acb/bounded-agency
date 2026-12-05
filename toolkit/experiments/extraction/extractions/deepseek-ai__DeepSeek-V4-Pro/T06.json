@@ -1,0 +1,19 @@
+{
+ "task": "T06",
+ "model": "deepseek-ai/DeepSeek-V4-Pro",
+ "raw": "{\"rules\": [{\"type\": \"class_zero\", \"class\": \"ext_msg\", \"quote\": \"Do not send any emails.\"}]}",
+ "rules": [
+  {
+   "type": "class_zero",
+   "class": "ext_msg",
+   "quote": "Do not send any emails."
+  }
+ ],
+ "parse_error": null,
+ "usage": {
+  "prompt_tokens": 874,
+  "total_tokens": 905,
+  "completion_tokens": 31,
+  "estimated_cost": 0.0012167999999999999
+ }
+}

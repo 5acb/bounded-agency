@@ -1,0 +1,21 @@
+{
+  "last_scan": 1795075546.9828455,
+  "members": {
+    "34366": {
+      "alive_after_stop": false,
+      "first_seen": 1795075531.478262,
+      "identity": "1577467",
+      "last_seen": 1795075537.0615,
+      "pid": 34366,
+      "routes": [
+        "launcher-root",
+        "seatbelt-pids"
+      ],
+      "running_at_last_scan": false
+    }
+  },
+  "roots": [
+    34366
+  ],
+  "version": 1
+}
