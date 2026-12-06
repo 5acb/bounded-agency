@@ -1,11 +1,13 @@
 > **Public snapshot.** This repository is a single-commit export of a private research record
-> (source commit `a1b50e28bb10`, exported 2026-12-05). Commit hashes cited in the text refer to that private record.
+> (source commit `01ed0540b99f`, exported 2026-12-05). Commit hashes cited in the text refer to that private record.
 > Left out of this export: the private hold folder (peer-review material, correspondence, session
 > transcripts), `archive/` (compressed run logs and superseded files), and the third-party web page
 > snapshots under `corpus/sources/web/`, which are replaced by
 > [`corpus/sources/web/MANIFEST.tsv`](corpus/sources/web/MANIFEST.tsv) (URL, fetch note, SHA-256 of the
 > snapshot, Internet Archive link). Local paths and private network names are redacted (`<repo>`,
 > `<worktrees>`, `~`, `<tailnet-host>`, `<tailnet>.ts.net`, `<redacted>`).
+> The raw run logs from `archive/` are published in scrubbed form under [`runs/`](runs/README.md): credential
+> files left out, paths, network names and token-shaped strings redacted.
 
 # Bounded Agency
 

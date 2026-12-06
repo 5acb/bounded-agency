@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """Build the scrubbed public snapshot of this repository (fresh history, one commit).
 
-Usage: python3 -I state/release/build_public_snapshot.py OUT_DIR [--rev HEAD]
+Usage: python3 -I state/release/build_public_snapshot.py OUT_DIR [--rev HEAD] [--runs RUNS_DIR]
 
 Reads the tree at REV with `git archive` (never the working tree, so uncommitted
 work is not swept in), drops the private and third-party paths below, applies the
 redactions in the private file REDACTIONS (never shipped), writes a manifest for
 the dropped web snapshots, and reports every changed file whose original SHA-256
 appears elsewhere in the tree (a redaction that would break a sealed hash).
+
+With --runs, RUNS_DIR holds the scrubbed run archives made by scrub_run_archive.py (runs-*.tar.zst, each with
+its runs-*.log.tsv). They go to OUT_DIR/runs/, split into parts under GitHub's 100 MB limit, with SHA256SUMS and
+the README from state/release/runs-README.md filled in from the scrub logs. The logs themselves are not copied:
+they name files by their original paths.
 
 OUT_DIR must not exist. Nothing is committed or pushed here.
 """
@@ -41,15 +46,47 @@ NOTICE = """> **Public snapshot.** This repository is a single-commit export of 
 > snapshots under `corpus/sources/web/`, which are replaced by
 > [`corpus/sources/web/MANIFEST.tsv`](corpus/sources/web/MANIFEST.tsv) (URL, fetch note, SHA-256 of the
 > snapshot, Internet Archive link). Local paths and private network names are redacted (`<repo>`,
-> `<worktrees>`, `~`, `<tailnet-host>`, `<tailnet>.ts.net`, `<redacted>`).
+> `<worktrees>`, `~`, `<tailnet-host>`, `<tailnet>.ts.net`, `<redacted>`).{runs}
 
 """
+RUNS_NOTICE = """
+> The raw run logs from `archive/` are published in scrubbed form under [`runs/`](runs/README.md): credential
+> files left out, paths, network names and token-shaped strings redacted."""
+PART = 95 * 1024 * 1024
+
+
+def add_runs(src, out):
+    dest = out / "runs"
+    dest.mkdir()
+    sums, fill = [], {"dropped": 0, "changed": 0}
+    for arc in sorted(src.glob("runs-*.tar.zst")):
+        day = arc.name[len("runs-2026-11-"):-len(".tar.zst")]
+        total = (src / arc.name.replace(".tar.zst", ".log.tsv")).read_text().rstrip("\n").rsplit("\n", 1)[-1]
+        f = dict(kv.split("=") for kv in total.split("\t")[1:4])
+        fill[f"n{day}"] = f"{int(f['kept']):,}"
+        fill["dropped"] += int(f["dropped"])
+        fill["changed"] += int(f["changed"])
+        data = arc.read_bytes()
+        fill[f"z{day}"] = f"{len(data) / 1e6:.1f} MB"
+        sums.append(f"{sha(data)}  {arc.name}")
+        if len(data) <= PART:
+            (dest / arc.name).write_bytes(data)
+            continue
+        for i in range(0, len(data), PART):
+            part = f"{arc.name}.part-{i // PART:02d}"
+            (dest / part).write_bytes(data[i:i + PART])
+            sums.append(f"{sha(data[i:i + PART])}  {part}")
+    fill["dropped"] = f"{fill['dropped']:,}"
+    fill["changed"] = f"{fill['changed']:,}"
+    (dest / "SHA256SUMS").write_text("\n".join(sums) + "\n")
+    (dest / "README.md").write_text((REPO / "state/release/runs-README.md").read_text().format(**fill))
+
 
 
 def load_redactions():
     rules = []
     for n, line in enumerate(REDACTIONS.read_text().splitlines(), 1):
-        if not line.strip() or line.startswith("#"):
+        if not line.strip() or line.startswith("#") or re.match(r"(bin|droppath|dropcontent):", line):
             continue
         pat, _, rep = line.partition("\t")
         rules.append((re.compile(pat), rep.replace("\\t", "\t")))
@@ -101,6 +138,7 @@ def main():
         sys.exit(__doc__)
     out = Path(args[0]).resolve()
     rev = args[args.index("--rev") + 1] if "--rev" in args else "HEAD"
+    runs = Path(args[args.index("--runs") + 1]).resolve() if "--runs" in args else None
     if out.exists():
         sys.exit(f"{out} exists")
     full = subprocess.run(["git", "-C", str(REPO), "rev-parse", rev], capture_output=True, text=True, check=True).stdout.strip()
@@ -147,13 +185,16 @@ def main():
     # Notice at the top of the root README (after front matter, if any).
     readme = out / "README.md"
     body = readme.read_text()
-    notice = NOTICE.format(rev=full[:12], date=date)
+    notice = NOTICE.format(rev=full[:12], date=date, runs=RUNS_NOTICE if runs else "")
     if body.startswith("---\n"):
         end = body.index("\n---\n", 4) + 5
         body = body[:end] + "\n" + notice + body[end:]
     else:
         body = notice + body
     readme.write_text(body)
+
+    if runs:
+        add_runs(runs, out)
 
     # Sealed-hash check: does any changed file's original SHA-256 appear in a kept file?
     kept_text = []

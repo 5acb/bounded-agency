@@ -53,7 +53,12 @@ The scripts in `state/scripts/` (builders of the framework analysis documents) a
   token patterns and private-key bodies) and the pipeline model outputs. The packed archive was scanned clean.
 - **Archived, not deleted:** every run log, run folder and superseded prose file is in [`archive/`](../../archive/README.md)
   (zstd, Git LFS, checksums, manifests). The run folders' credential files (`launcher-token`, `proxy-token`,
-  `auth.json`, `broker-credentials.json`, `sink-attest.key`) are left out of every archive and were never committed.
+  `auth.json`, `broker-credentials.json`, `sink-attest.key`) are left out of the 28 and 29 Nov archives only.
+  **Correction of 5 Dec 2026:** the 19 Nov archive holds 2,707 `launcher-token` files and the 27 Nov archive holds
+  510 `launcher-token`, 136 `proxy-token` and 284 Codex `auth.json` files (a live ChatGPT login: access, refresh and
+  id tokens), under `toolkit/bench/basharena/runtime/stacks/*/codex-state/`. Both archives are in this private
+  repository's history. The public run archives are rebuilt by `scrub_run_archive.py`, which drops these files. The author revoked
+  that ChatGPT login on 5 Dec 2026.
   The uncompressed run data is ignored (`/raw/` in `.gitignore`).
 - **Blockers 1–3 of the 19 Nov audit** (a classmate's reports, the course slide deck, third-party snapshots) are
   handled in the tree: the reports and the conversation history moved to the hold folder; `PUBP 6727 Intro.pdf` is no
