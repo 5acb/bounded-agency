@@ -1,5 +1,5 @@
 > **Public snapshot.** This repository is a single-commit export of a private research record
-> (source commit `8a6b20f4c2db`, exported 2026-12-07). Commit hashes cited in the text refer to that private record.
+> (source commit `7d76c3cb6151`, exported 2026-12-08). Commit hashes cited in the text refer to that private record.
 > Left out of this export: the private hold folder (peer-review material, correspondence, session
 > transcripts), `archive/` (compressed run logs and superseded files), and the third-party web page
 > snapshots under `corpus/sources/web/`, which are replaced by

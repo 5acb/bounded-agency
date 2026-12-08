@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
-title: "Bounded Agency"
+title: "Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents"
 abstract: >-
   A policy framework and a toolkit for organisations that deploy AI agents: what a deployer
   must enforce, record and show so that an agent cannot act beyond what a named person asked
@@ -22,13 +22,17 @@ identifiers:
     description: "Version 1.1.0"
 repository-code: "https://github.com/5acb/bounded-agency"
 keywords:
-  - AI agents
-  - agent security
+  - sink-side enforcement
+  - AI agent security
+  - cumulative effect budget
+  - fencing token
+  - agent stop
+  - credential broker
+  - attested audit log
   - policy framework
-  - enforcement
   - incident analysis
 license:
   - Apache-2.0
   - CC-BY-4.0
-version: "1.1.1"
-date-released: 2026-12-07
+version: "1.2.0"
+date-released: 2026-12-08

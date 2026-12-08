@@ -1,7 +1,7 @@
 {
-  "title": "Bounded Agency",
+  "title": "Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents",
   "upload_type": "software",
-  "description": "A policy framework and a toolkit for organisations that deploy AI agents: what a deployer must enforce, record and show so that an agent cannot act beyond what a named person asked for, with test beds and experiments that check each rule. Designed from 40 documented agent incidents and evaluated on 105 (40 design, 41 held-out, 24 remote, external and financial; 2024-2026).",
+  "description": "<p><strong>Sink-side enforcement</strong> for AI agents: give the agent full agency and bound what its actions can cause at the place where each effect commits (the sink), before it commits, by a component the agent cannot write to. Told a limit, agents still violated it in about 27% of 2,061 pre-registered episodes; enforced at the sink, stops held in 0 of 90 live agent trees (63 of 90 when decided at call time), a byte budget held in 70 of 70 runs, and a credential broker leaked the key in 0 of 24 attack units.</p><p>This record holds the paper (paper/bounded-agency-v1.2.pdf), the reference toolkit (deciding engine, launcher-scoped ledger, epoch fence tokens, egress proxy, credential broker, sink-attested audit log), a TLA+ model of the seven sink properties, a coded corpus of 105 agent incidents, a five-document policy framework with nine requirements mapped to the EU AI Act, NIST AI RMF, ISO/IEC 42001 and OWASP, and the scrubbed raw run logs of every experiment (19-29 Nov 2026). Section 2 of the paper classifies every contribution, finding, negative result, vulnerability found and lesson with its evidence.</p>",
   "creators": [
     {
       "name": "Ahmed, Anas",
@@ -11,13 +11,29 @@
   "license": "apache-2.0",
   "access_right": "open",
   "keywords": [
-    "AI agents",
-    "agent security",
-    "policy framework",
-    "enforcement",
-    "incident analysis"
+    "sink-side enforcement",
+    "AI agent security",
+    "cumulative effect budget",
+    "fencing token",
+    "agent stop",
+    "credential broker",
+    "attested audit log",
+    "launcher-scoped ledger",
+    "complete mediation",
+    "TLA+",
+    "pre-registration",
+    "EU AI Act Article 14",
+    "agent incidents",
+    "policy framework"
   ],
-  "notes": "Licences: Apache-2.0 for code; CC BY 4.0 for text and data; BashArena-derived material stays under CC BY-SA 4.0 (README section 10). Single-commit public snapshot of a private research record; see the notice at the top of README.md. Includes the scrubbed raw run logs of every experiment (runs/, 19-29 Nov 2026).",
-  "version": "1.1.1",
-  "publication_date": "2026-12-07"
+  "notes": "Licences: Apache-2.0 for code; CC BY 4.0 for text and data; BashArena-derived material stays under CC BY-SA 4.0 (README section 10). Single-commit public snapshot of a private research record; see the notice at the top of README.md. Version 1.2.0 adds the final paper as a PDF (paper/bounded-agency-v1.2.pdf). Includes the scrubbed raw run logs of every experiment (runs/, 19-29 Nov 2026).",
+  "version": "1.2.0",
+  "publication_date": "2026-12-08",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/5acb/bounded-agency",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
 }

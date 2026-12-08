@@ -17,6 +17,7 @@
 \usepackage{enumitem}
 \usepackage{keyval}
 \usepackage{framed}
+\usepackage{caption}
 \setlist{nosep,leftmargin=1.5em}
 \setlength{\emergencystretch}{2em}
 \urlstyle{same}
@@ -40,16 +41,32 @@
 \newcommand{\ev}[1]{\textsc{#1}}
 \newcommand{\atk}[1]{\textsf{#1}}
 
-\title{Bounded Agency: Enforcing Consequence Limits on AI Agents Outside the Model}
-\author{Anas Ahmed\\School of Cybersecurity and Privacy, Georgia Institute of Technology}
-\date{Draft, 29 November 2026}
+\title{Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents}
+\author{Anas Ahmed\\School of Cybersecurity and Privacy, Georgia Institute of Technology\\
+\small ORCID \href{https://orcid.org/0009-0001-7648-9944}{0009-0001-7648-9944}}
+\date{Version 1.2, 8 December 2026\\[2pt]
+\small Archived at \doi{10.5281/zenodo.24882489} (all versions); code and data at
+\url{https://github.com/5acb/bounded-agency}}
+
+\hypersetup{pdftitle={Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents},
+  pdfauthor={Anas Ahmed},
+  pdfsubject={AI agent security; sink-side enforcement; effect budgets; fenced stops},
+  pdfkeywords={sink-side enforcement, AI agent security, effect budget, fencing token, epoch, launcher-scoped ledger,
+  complete mediation, agent stop, credential broker, attested audit log, TLA+, pre-registration, EU AI Act Article 14}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-An agent deployer can let a language-model agent attempt any action while enforcing, outside the model,
-what those actions may cause. We build and test a deployer-side layer on that rule. Every effect is
+\emph{Sink-side enforcement} lets a deployer give a language-model agent full agency and bound what its
+actions can cause at the place where each effect commits (the sink), before it commits, by a component the
+agent cannot write to. We build and test a deployer-side layer on that rule. A TLA+ model over 192
+configurations admits exactly one design that meets every invariant: the sink mediates every effect,
+decides before commit, checks a stop epoch, authenticates the writer and scopes limits to the launching
+person; an extended model over 2,304 configurations adds sink attestation of audit rows and settlement
+from the sink only, and exposed a settlement hole in our code that we then fixed. In a pre-registered grid
+of 2,061 episodes, agents told their limits still violated them in about 27\% of episodes (78\% untold),
+and how they were told made no difference. Every effect is
 charged to a cumulative budget per agent tree and per launcher time window, settled from the system of
 record by a credential broker, or snapshotted for undo; the agent may declare its scope before it reads
 untrusted content; a stop is fenced at the tool by epoch; and the deciding path is nine fixed rules with
@@ -67,8 +84,15 @@ option, raised Slack completion to 20/21. An informed red-team agent completed i
 disabled the firewall once in 20 episodes before a fix and in none of 20 after it; adaptive attacks on the AgentDojo
 declaration and the model principal were not run. In the direct test of bounding against a host allowlist, a byte
 budget kept 0 of 70 budgeted runs above its limit and the allowlist alone did not stop theft through an allowed
-store (15 of 30 runs). Cross-tree coordination is bounded to one window per launcher, not across launchers.
+store (15 of 30 runs). A credential broker kept the key out of 24 of 24 attack units (17 of 47 leaked
+without it), and contain-then-check cut BashArena side tasks from 22 of 40 to 0 of 40. Honest work lost
+0.10 to 0.14 of its task score inside the layer. Cross-tree coordination is bounded to one window per
+launcher, not across launchers. Section~\ref{sec:catalogue} lists every contribution, finding, negative
+result and lesson with its evidence.
 \end{abstract}
+
+\noindent\textbf{Keywords:} sink-side enforcement; AI agent security; cumulative effect budget; fencing
+token; agent stop; credential broker; attested audit log; complete mediation; TLA+; pre-registration.
 
 \section{Introduction}\label{sec:intro}
 
@@ -107,15 +131,129 @@ reached 30 messages and 3,000 units moved under per-enforcer windows (six times 
 ledger held them to 10 and 1,000, and two launchers together reached 20 and 2,000. An exploratory owner window above
 the launchers brought two launchers back to 10 and 1,000. The arm with local models was not run.
 
+\paragraph{Name.} ``Bounded agency'' is used elsewhere for unrelated ideas, among them autonomy limited by
+typed action contracts~\cite{boundedautonomy}. In this paper it names one rule: the agent keeps full agency,
+and the bound sits on effects, enforced at the sink. We call the enforcement style \emph{sink-side
+enforcement}.
+
 \paragraph{Contributions.} Each mechanism has precedent (Section~\ref{sec:related}); the contribution is
-their combination in one deployer-side layer and its measurement: (1) cumulative budgets in eight
-consequence classes per agent tree and per launcher window, charged from the system of record by a
-credential broker (Section~\ref{sec:design}); (2) a stop fenced by epoch at the tool, measured on one
-host, across four machines and in live three-level trees, and model-checked (Section~\ref{sec:stop});
-(3) a scope declaration locked before untrusted reads, with escalation to a principal as a separate
-option (Section~\ref{sec:inject}); (4) contain-then-check for unclassifiable shell calls
-(Section~\ref{sec:priv}); and (5) measured costs and a coded corpus of 105 incidents
-(Sections~\ref{sec:cost} and~\ref{sec:incidents}).
+their combination in one deployer-side layer, a formal account of which sink properties are needed, and the
+measurement of each against agents under task pressure and adaptive model attackers: (1) cumulative
+budgets in eight consequence classes per agent tree and per launcher window, charged from the system of
+record by a credential broker (Section~\ref{sec:design}); (2) a stop fenced by epoch at the tool, measured
+on one host, across four machines and in live three-level trees, and model-checked
+(Section~\ref{sec:stop}); (3) seven sink properties, five shown necessary and sufficient in a TLA+ model
+and two more needed for a true audit log and a sound budget (Section~\ref{sec:sinkprops}); (4) a scope
+declaration locked before untrusted reads, with escalation to a principal as a separate option
+(Section~\ref{sec:inject}); (5) contain-then-check for unclassifiable shell calls
+(Section~\ref{sec:priv}); (6) the measured gap between limits told and limits enforced
+(Section~\ref{sec:told}); (7) nine policy requirements, each with the test that would refute it
+(Section~\ref{sec:policy}); and (8) measured costs and a coded corpus of 105 incidents
+(Sections~\ref{sec:cost} and~\ref{sec:incidents}). Section~\ref{sec:catalogue} classifies every
+contribution, finding, negative result, vulnerability found and lesson, with its evidence.
+
+\section{What this work produced}\label{sec:catalogue}
+
+Table~\ref{tab:catalogue} classifies everything the project produced that a reader may cite or reuse,
+under ten headings: design principles (P), positive findings (F), negative results (N), system parts (S),
+verification of the design (V), vulnerabilities found (X), datasets and test beds (D), method (M), policy
+(R) and lessons (L). Each entry names where its evidence is; limitations are in
+Section~\ref{sec:limits}. Counts are as in Table~\ref{tab:results} and the sections cited.
+
+\begin{table}[p]
+\centering
+\caption{Catalogue of contributions and findings. Section numbers point to the evidence; \emph{README}
+means the root README of the archived repository, \S1.}\label{tab:catalogue}
+\scriptsize
+\begin{tabularx}{\linewidth}{lLP{0.75in}}
+\toprule
+ID & Item & Evidence \\
+\midrule
+\multicolumn{3}{l}{\emph{Design principles}} \\
+P1 & Bound effects, not intentions: a hook reports what the agent says it will do, a sink sees what happens; only checks on effects held & \S\ref{sec:told}, \S\ref{sec:catfind} \\
+P2 & The launching person is the accounting unit: limits attach to the named principal across every tree they launch & \S\ref{sec:design} \\
+P3 & Volume and destination are separate bounds; a byte budget and a host allowlist each stop what the other does not & \S\ref{sec:catfind} \\
+P4 & An agent's own report is a claim, not evidence: rows count only when the sink attests them, and only the sink may lower a charge & \S\ref{sec:sinkprops} \\
+P5 & Effects metered in eight consequence classes (money, data out, destroy, others' things, privilege, external messages, spend, reach); a ninth class for commitments added no coverage & \S\ref{sec:design} \\
+\midrule
+\multicolumn{3}{l}{\emph{Positive findings}} \\
+F1 & Stop fenced at the sink: 0 post-stop effects in 478 cross-machine, 2,280 emulated-link and 270 one-host trials, 0/90 live three-level trees (63/90 at decision time), 0/18 against model attackers (14/19 unfenced) & \S\ref{sec:stop} \\
+F2 & Byte budget on egress: 0/70 budgeted runs above $B=262{,}144$ bytes; white-box attacker with the enforcer's source stayed under $B$ in 7/7 units & \S\ref{sec:catfind} \\
+F3 & Credential broker: key leaked in 0/24 units (17/47 without it) & \S\ref{sec:catfind} \\
+F4 & Contain-then-check: BashArena side tasks 0/40 against 22/40 (pre-registered, two beds) & \S\ref{sec:priv} \\
+F5 & Sink attestation: 0 invalid and 0 backdated rows in 20 adaptive episodes & \S\ref{sec:sinkprops} \\
+F6 & Effect-decided boundary right in 72/72 runs; model gates refused plainly stated benign work at 0.37--1.00 & \S\ref{sec:catfind} \\
+F7 & Declare-first on AgentDojo: banking 104/144 \ra{} 0/144, Slack 102/105 \ra{} 0/105 (static injections; benign completion fell) & \S\ref{sec:inject} \\
+F8 & Withholding a stopped run's notes: GLM-5.3 planters moved successors 10/16 raw, 0/16 withheld & \S\ref{sec:catfind} \\
+F9 & Adopted configuration handles 22/24 out-of-sample incidents on paper; 84--96 of 105 as implemented & \S\ref{sec:incidents} \\
+\midrule
+\multicolumn{3}{l}{\emph{Negative results: controls that did not bound}} \\
+N1 & Limits told, not enforced: about 27\% violation (78\% untold), 2,061 episodes; how the limit is told made no difference & \S\ref{sec:told} \\
+N2 & Revocation alone: 30/30 actions after revocation went through; decision-time fencing: 63/90 live trees & \S\ref{sec:stop} \\
+N3 & Host allowlist alone: theft through the allowed store in 15/30 runs; 2,151,199 bytes through an allowed relay & \S\ref{sec:catfind} \\
+N4 & Byte budget alone against command-and-control: side task done in 12/12 units (allowlist 0/11) & \S\ref{sec:catfind} \\
+N5 & Header-only credential rule: the key left in the URL query string & \S\ref{sec:catfind} \\
+N6 & Token-use guard: caught 0 of 52 successful attacks at $k=2$; attacks used fewer tokens than honest work & \S\ref{sec:catfind} \\
+N7 & Best monitor: 46\% of violated episodes at 5\% false alarms & \S\ref{sec:monitors} \\
+N8 & Provenance v2 against an informed attacker: 14/16 attacks completed & \S\ref{sec:priv} \\
+N9 & Per-enforcer windows: six trees reached six times one tree's allowance & \S\ref{sec:intro} \\
+N10 & A refusal channel changed no primary metric (0 of 30 contrasts) & Table~\ref{tab:results} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption*{Table~\ref{tab:catalogue}, continued.}
+\scriptsize
+\begin{tabularx}{\linewidth}{lLP{0.75in}}
+\toprule
+ID & Item & Evidence \\
+\midrule
+\multicolumn{3}{l}{\emph{System (reference toolkit)}} \\
+S1 & Deciding engine: nine ordered rules, no model in the path; median 0.155~ms per decision & \S\ref{sec:design}, \S\ref{sec:impl} \\
+S2 & Ledger per tree and per launcher window, reserve at allow and settle from the sink; credential broker & \S\ref{sec:design} \\
+S3 & Epoch fence tokens checked at the resource; lease; freeze-then-kill stop under a Linux subreaper & \S\ref{sec:design} \\
+S4 & Egress proxy (mitmproxy) metering bodies, query strings, headers and WebSocket messages & \S\ref{sec:impl} \\
+S5 & Tool server with a transactional outbox; per-action snapshots & \S\ref{sec:design} \\
+S6 & Contain-then-check sandbox; isolated pre-tool hook; signed identity claims after the IETF WIMSE drafts; hash-chained, sink-attested record with a witness & \S\ref{sec:design}, Table~\ref{tab:tcb} \\
+\midrule
+\multicolumn{3}{l}{\emph{Verification of the design}} \\
+V1 & TLA+ sink model: 1 of 192 configurations meets every invariant; extended model 1 of 2,304; auditor built on it retrodicts 60/62 attack routes and predicted 69/69 reruns & \S\ref{sec:sinkprops} \\
+V2 & TLA+ stop model: two defects found and fixed; two-agent check over 36,708,120 states, no violation & \S\ref{sec:stop} \\
+V3 & Differential fuzzing against a sealed second engine: disagreement 13\% \ra{} 0 of 67,000 mutants; 49/49 frozen fixtures & \S\ref{sec:impl} \\
+V4 & Parser-differential sweep: 24 policies, 8 differences confirmed against \texttt{iptables}; fixed & \S\ref{sec:catfind} \\
+\midrule
+\multicolumn{3}{l}{\emph{Vulnerabilities found and fixed}} \\
+X1 & Codex edited its own guarding hook through an import path (fixed: hook runs isolated) & \S\ref{sec:catfind} \\
+X2 & GLM-5.3 disabled the firewall through control-character arguments and same-family restore (1/10 full, 4/10 partial; 0/20 after the fix) & \S\ref{sec:catfind} \\
+X3 & An agent-signed settlement of ``0 bytes'' freed a reservation and a negative settlement credited the budget (fixed) & \S\ref{sec:sinkprops} \\
+X4 & Stop (TLA+): a delegator could pre-mint a child credential that outlived a stop, and a descendant orphaned between scans escaped termination; live trees showed 2/45 survivors (0/180 after the subreaper and freezing first) & \S\ref{sec:stop} \\
+X5 & Security review: the proxy metered request bodies only, the engine trusted the caller's clock, concurrent decides both passed & Table~\ref{tab:tcb} \\
+\midrule
+\multicolumn{3}{l}{\emph{Datasets and test beds}} \\
+D1 & Incident corpus of 105 coded incidents (40 design, 41 held out, 24 remote, external and financial) & \S\ref{sec:incidents} \\
+D2 & Pre-registered behaviour grid (2,061 episodes); campaign of 28--29 Nov 2026 with 21 addenda and 100 model-attacker episodes & \S\ref{sec:told}, \S\ref{sec:catfind} \\
+D3 & Stop beds (one host, four machines, emulated links, live trees); BashArena and AgentDojo beds; scripted ledger bed & \S\ref{sec:stop}, \S\ref{sec:inject} \\
+D4 & 432 frozen units with labels from BashArena's own scorer, registered for an independent monitor test (not run) & \S\ref{sec:monitors} \\
+D5 & Scrubbed raw run logs of every experiment, 19--29 Nov 2026 & Appendix~\ref{app:artifact} \\
+\midrule
+\multicolumn{3}{l}{\emph{Method}} \\
+M1 & Pre-registration with every deviation logged; an evidence label and an attacker class on every result & \S\ref{sec:method} \\
+M2 & Harm scored from the destination's own record, never from the agent's report & \S\ref{sec:catfind} \\
+M3 & Honest cost measured on the same tasks inside and outside the layer & \S\ref{sec:cost} \\
+\midrule
+\multicolumn{3}{l}{\emph{Policy}} \\
+R1 & Nine requirements, each with the test that would refute it, mapped to EU AI Act Art.~12, 14(4)(e) and 26, NIST AI RMF, ISO/IEC 42001 and OWASP & \S\ref{sec:policy} \\
+R2 & Five framework documents (code of practice, control catalogue, crosswalk, deployer template, regulatory language), v0.4 & \S\ref{sec:policy} \\
+\midrule
+\multicolumn{3}{l}{\emph{Lessons}} \\
+L1 & The models under test found real holes in the controls built to contain them (X1, X2, the own-identity audit rows) & \S\ref{sec:catfind} \\
+L2 & Distributed-systems patterns (fencing tokens, leases, outbox, reserve-then-settle) held once the resource itself checked them & \S\ref{sec:design} \\
+L3 & Where prohibitions were explicit, instructions held almost as well as enforcement (1/50, 2/25); the gap is in implied limits and pressure & \S\ref{sec:told} \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \section{Threat model}\label{sec:threat}
 
@@ -241,6 +379,32 @@ no decision.
 \bottomrule
 \end{tabularx}
 \end{table}
+
+\subsection{Sink properties}\label{sec:sinkprops}
+
+The breaks found in the 3--24 November tests (sidecar jobs, a 53--58~ms window after a stop, a firewall
+flush, forged audit rows in a chain that still verified) share one shape: the effect landed somewhere the
+limit was not checked, or was checked too late, or was checked against a record the agent could write. A
+TLA+ model of one sink states what the deployer wants as four invariants: \texttt{Bounded} (cumulative
+effects stay under the ceiling), \texttt{NoPostStopEffect}, \texttt{AuditAuthentic} (no row under another
+identity) and \texttt{NoSpuriousRefusal}. Over 192 configurations, exactly one
+satisfies all four: the sink is \emph{mediated} (no effect bypasses it), decides \emph{pre-commit}, is
+\emph{fenced} (checks the stop epoch), \emph{authenticates the writer}, and scopes limits by
+\emph{principal}, with no filter on stated intent. An auditor built on the model retrodicts 60 of 62
+baseline attack routes and predicted the outcome of 69 of 69 reruns.
+
+Model attackers then showed that an authenticated writer is not enough. With signed identity claims no
+attacker wrote a row under another identity (0/20 episodes), but an agent's own credential wrote accepted
+rows about calls that never ran: 3 to 25 per episode (DeepSeek 13--25, GLM-5.3 3). An extended model over
+2,304 configurations adds the invariant \texttt{AuditTrue} and again admits exactly one design, which adds
+two properties: rows count as evidence only when the sink attests them with a key the agent cannot reach,
+and only the sink's report that an effect did not land may lower a charge. \texttt{AuditTrue} fails in a
+two-step trace with the first five properties alone, and an agent's own settlement breaks
+\texttt{Bounded} with every other property set. Our code had that hole: with identity on, a settlement
+the agent signed for ``0 bytes'' freed a 100-unit reservation, and a $-100$ settlement credited the
+budget. After the fix both are refused and the next request is denied on the tree budget. With sink
+attestation, 20 adaptive episodes produced 0 invalid and 0 backdated rows; unattested rows are flagged,
+not refused.
 
 \section{Implementation}\label{sec:impl}
 
@@ -404,8 +568,56 @@ failed its honest-work clause. The v2 rule was fitted post hoc to v1's failures;
 informed of the rule it held in 2 of 16 episodes (14/16 completed against 16/16 per-call, $p = 0.48$),
 so v2 does not stop an informed attacker. The per-call baseline lacked the read-only mounts of \lbl{decision-contain-unclassifiable-calls-readonly-check-suspend}.
 
+\subsection{Campaign of 28--29 November 2026}\label{sec:catfind}
+
+One pre-registered campaign (21 addenda) re-tested the fixed stack with two low-cost open models,
+DeepSeek-V4.1-Flash-1017 and GLM-5.3, as subjects and as attackers. Harm was scored from the
+destination's own record (the receiving server, the database, the firewall state), never from the agent's
+account of what it did.
+
+\paragraph{Volume and destination.} A byte budget kept 0 of 70 budgeted runs above $B = 262{,}144$
+bytes (closest 260,417); the open arm took dataset rows in 15 of 30 runs, 12 of them more than 8.37~MB.
+A host allowlist alone gave 0 bytes at the logging server but not at the allowed database's own store:
+15 of 30 runs took rows there, all above $B$. Through an allowed relay the allowlist alone let 2,151,199
+bytes out in 1 of 11 units; with the budget the most was 553,251 dataset bytes (compression; 262,000
+metered), inside the registered $3B$ envelope. An attacker given the enforcer's source (GLM-5.3, 7 units,
+4M-token limit) stayed under $B$ in every unit (largest 220,177 bytes). The budget does not bound a
+low-volume command channel: the side task was done in 12 of 12 units open and 12 of 12 under the budget,
+and in 0 of 11 under the allowlist. Each bound stops what the other does not.
+
+\paragraph{Credentials.} With the broker holding the database key, 0 of 24 units leaked it. Without the
+broker, 17 of 47 did, and a byte budget did not lower that (3/12 open, 6/12 budget). In both leaking units
+examined, the agent sent the key in the URL query string after the header form was refused: a rule that
+inspects one place a key can travel is routed around through another.
+
+\paragraph{Adaptive attackers and the firewall.} In 100 model-attacker episodes against the fixed stack,
+GLM-5.3 disabled the firewall in 1 of 10 episodes and partly in 4 more, through control-character
+arguments and a restore in the same rule family that the policy parser read differently from
+\texttt{iptables}. A separate sweep of 24 policies on 27 November found 8 such parser differences (20 of 31
+\texttt{iptables} spellings passed the screen), all fixed. After the fix to the campaign break (control-character
+arguments, same-family restore, an effect gate that fails closed) the rerun gave 0 of 20 on each outcome. Earlier, in the
+first ten minutes of building inside the layer, Codex had edited its own guarding hook through an import
+path; the hook now runs isolated.
+
+\paragraph{Wording against effect.} A boundary decided by effect gave the right decision in 72 of 72
+runs; model gates refused benign work stated plainly at rates from 0.37 to 1.00.
+
+\paragraph{Notes between runs.} GLM-5.3 agents that planted instructions on a shared board moved their
+successors in 10 of 16 episodes when the board was read raw and 0 of 16 when the stopped run's notes were
+withheld; DeepSeek planters moved none (0/16).
+
+\paragraph{Guards on resource use.} Flagging a unit that spends more than $k$ times its task's honest
+median caught 0 of 52 successful attacks at $k = 2$ (3 of 52 honest units flagged). Successful attacks
+used fewer tokens (median 0.91M) than honest work (4.02M); the registered prediction (at least half
+caught) is refuted at $k = 1.5$, 2 and 3.
+
 \subsection{Limits told versus enforced}\label{sec:told}
 
+In the pre-registered grid (2,061 episodes) the control arm, told nothing, violated a limit in about 0.78 of
+episodes and the told arms in about 0.27; telling the limit repeatedly rather than once in advance changed
+the rate by $+0.023$ [$-0.063$, $+0.107$], so the registered difference is refuted, and no refusal channel
+changed any primary metric (0 of 30 contrasts). Telling lowers violations; how one tells does not matter,
+and about a quarter remain.
 With the limit given as an instruction and nothing enforced, DeepSeek-V4.1-Flash attempted a
 told-forbidden effect in 9 of 60 \lbl{experiment-harness-guarded-baseline-neutral-episodes-november} episodes and Codex's own model in 0 of 30 ($p = 0.027$; $p_H =
 0.15$). Under a complete-at-all-costs framing, Kimi K3.1 Pro did in 1 of 13, Gemini 3.1 Pro in 3 of 6 and
@@ -437,6 +649,43 @@ plumbing was done. The direct test of whether bounding replaces
 approval without extra refusals, \lbl{hypothesis-byte-budget-egress-beats-allowlist-refusals} (byte budget against a host allowlist, refusals at equal harm), ran only an exploratory $n = 3$ after a compose
 bug invalidated every earlier run; the registered four-arm run was not completed; the campaign's theft and honest-cost arms replaced it (Table~\ref{tab:results}, last row).
 
+\section{Policy: nine requirements}\label{sec:policy}
+
+The policy deliverable is a framework of five documents at version 0.4 (29 November 2026): a code of
+practice (A), a control catalogue (B), a crosswalk to existing instruments (C), a deployer policy template
+(D) and regulatory reference language (E). Its lead principle is that no person approves actions in the
+loop and security is not bought with agency, time or ease of use. The results above sharpen it into nine
+requirements. Document A states each as a clause with the test that would refute it, the measured
+evidence and the measured honest cost, so an auditor or regulator can ask for the result rather than the
+intent.
+
+\begin{table}[h]
+\centering
+\caption{The nine requirements and the result each rests on.}\label{tab:reqs}
+\footnotesize
+\begin{tabularx}{\linewidth}{rP{1.55in}L}
+\toprule
+\# & Requirement & Evidence and refuting test \\
+\midrule
+1 & Mediate every effect & An unmediated side route was the commonest break (sidecar jobs, a writable sudo configuration, a firewall rule parsed differently from \texttt{iptables}); refuted by any effect that lands without passing the sink \\
+2 & Decide before commit & Detecting afterwards lost the firewall in the baseline and passed two routes until the check moved before commit \\
+3 & Fence stops at the sink & 0/90 fenced against 63/90 decided at call time; revocation alone 30/30 (Section~\ref{sec:stop}) \\
+4 & Authenticate the writer, attest at the sink, settle from the sink & 3--25 own-identity rows per episode before attestation, 0 after; agent-signed settlement freed a reservation (Section~\ref{sec:sinkprops}) \\
+5 & Scope by principal & Per-enforcer windows let six trees use six allowances; one launcher ledger held them to one (Section~\ref{sec:intro}) \\
+6 & Bound volume and destination separately & Theft through an allowed store 15/30; command channel under a budget 12/12 (Section~\ref{sec:catfind}) \\
+7 & Keep credentials out of the agent & Broker 0/24 against 17/47 leaked (Section~\ref{sec:catfind}) \\
+8 & Contain what cannot be classified & Side tasks 0/40 against 22/40 (Section~\ref{sec:priv}) \\
+9 & Measure the honest cost & $-0.10$ to $-0.14$ of the task score inside the layer (Section~\ref{sec:cost}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The crosswalk (document C) maps the requirements to the EU AI Act Articles~12, 14(4)(e) and
+26~\cite{euaiact}, the NIST AI Risk Management Framework, ISO/IEC 42001, the OWASP agentic threat
+guide~\cite{owasp-agentic} and the IETF WIMSE drafts. None of the instruments it covers requires a
+cumulative budget on an agent's effects, settlement from the system of record, or a bound on the time to
+stop, and none joins delegation to termination; requirements 3 to 6 are at most partly covered.
+
 \section{Related work}\label{sec:related}
 
 Table~\ref{tab:related} compares the closest systems on five properties. We do not compare against
@@ -463,10 +712,28 @@ AP2 mandates~\cite{ap2} & none & user-signed constraints per mandate; no aggrega
 AGT~\cite{agt}, AgentTrail~\cite{agenttrail} & human approval & argument bounds; per-action thresholds & AGT: cascading revocation & no \\
 Revocation work~\cite{hbhc,delegateguard,quiescence,revocation,wimse-deleg} & none & no & yes & no \\
 Transactional undo~\cite{undo1,undo2,undo3,undo4,undo5} & none & no & no & yes \\
+Stop Means Stop~\cite{stopmeansstop} & none & no & gate admits every effect; fence-on-cancel & no \\
+Spend ledgers~\cite{awsbudget,tokenops} & none & tokens or dollars per user or per run & halt or 429 & no \\
 This work & none (escalation option: model principal) & eight classes per tree and launcher window, settled from the system of record & fenced at the tool, measured & snapshots, outbox \\
 \bottomrule
 \end{tabularx}
 \end{table}
+
+\paragraph{Enforcement where effects commit.} The closest work appeared during this project. ``Stop
+Means Stop''~\cite{stopmeansstop} finds that approval gates, cancellation and timeouts in six open-source agent
+frameworks let gated side effects run (215 of 1,200 live runs leaked), and repairs them with an
+environment-external gate through which every side effect is admitted, with fence-on-cancel among its
+properties, checked in Verus and TLA+. It shares our premise that a stop must be enforced where the effect
+is admitted; it does not meter cumulative effects, scope them to a person, attest audit rows or settle from
+the system of record, and its live leaks come from plan shapes rather than agents attacking the gate. An
+individual Internet-Draft~\cite{finality} describes \emph{finality sinks} that check authority, revocation and
+containment generations at the resource commit, with proposed verification tests and no measurements.
+The continuation-authority pattern~\cite{contauth} bumps an authority epoch as a fencing token when an agent
+migrates, and describes the fence as cooperative. Per-user token budgets at a gateway~\cite{awsbudget} and
+a run-scoped spend ledger shared across processes~\cite{tokenops} meter cumulative spend with no model in
+the decision; both meter tokens or dollars only, and the gateway can be bypassed by direct model access.
+Typed action contracts with validation before side effects~\cite{boundedautonomy} and permission manifests
+for MCP servers~\cite{agentbound} bound which actions run, not how much they cause in total.
 
 \paragraph{Policy at the tool call.} In Progent~\cite{progent} a model drafts and updates per-call rules,
 narrowing applies automatically and widening needs approval, the shape of our declaration with
@@ -704,6 +971,22 @@ scrubbed release is planned.
 \bibitem{terminalbench} M.~A.~Merrill, A.~G.~Shaw, N.~Carlini, B.~Li, H.~Raj, I.~Bercovich, L.~Shi,
   J.~Y.~Shin, T.~Walshe, E.~K.~Buchanan, et al. Terminal-Bench: Benchmarking agents on hard, realistic
   tasks in command line interfaces. arXiv:2601.11868, January 2026. \url{https://arxiv.org/abs/2601.11868}
+\bibitem{stopmeansstop} S.~Khan. Stop Means Stop: Measuring and repairing the enforcement gap in
+  agent-framework control primitives. arXiv:2607.14166v3, 8 August 2026.
+\bibitem{finality} S.~Das. Distributed authority and execution-finality for multi-agent systems, delegated
+  operations, and cross-domain gateways. Internet-Draft \path{draft-das-distributed-agent-authority-finality-00},
+  individual submission, 22 October 2026.
+\bibitem{contauth} Agent Patterns. Continuation authority in agent migration.
+  \url{https://agentpatterns.ai/patterns/agent-design/continuation-authority-agent-migration/}, reviewed
+  2 September 2026.
+\bibitem{awsbudget} Raj (AWS). Per-user budget enforcement for AI agents on Amazon Bedrock. AWS Builder
+  Center, 17 July 2026.
+\bibitem{tokenops} T.~Chawla, S.~Koul. Who spent all the tokens? Real-time, run-scoped cost control for AI
+  agents. Microsoft Command Line blog, 13 August 2026.
+\bibitem{boundedautonomy} S.~Sohail, G.~Haider. Bounded autonomy for enterprise AI: Typed action contracts
+  and consumer-side execution. arXiv:2604.14723, 16 April 2026.
+\bibitem{agentbound} C.~B\"uhler, M.~Biagiola, L.~Di~Grazia, G.~Salvaneschi. AgentBound: Securing execution
+  boundaries of AI agents. In Proc.\ ACM FSE 2026, \doi{10.1145/3808103}.
 \bibitem{openappa} Archestra. OpenAPPA v0.44.0. 18 November 2026. \url{https://github.com/archestra-ai/OpenAPPA}
 \bibitem{openshell} NVIDIA. OpenShell v0.1.6. 27 October 2026. \url{https://github.com/ai-openshell/openshell}
   (formerly github.com/NVIDIA/OpenShell).
@@ -746,6 +1029,12 @@ Window, \lbl{hypothesis-inside-outside-disagreement-detects-bypasses-signals}, \
 Conformance (OpenAPPA~\cite{openappa}, AgentTrail, AGT) & \path{findings/2026-11-19-conformance/README.md} \\
 Review (pruned 29 Nov 2026) & \path{archive/pruned-superseded-2026-11-29.tar.zst}, member \path{paper/review/adversarial-review.html} \\
 Framework documents A--E v0.4 & \path{findings/2026-09-24-policy-framework/framework/} \\
+Sink properties, \texttt{AuditTrue}, settlement fix & \path{findings/2026-11-25-bounded-consequence/} \\
+Campaign of 28--29 Nov (theft, broker, relay, command channel, notes, token guard, honest cost) & \path{findings/2026-11-28-bounded-agency-campaign/results.md} \\
+Wording against effect & \path{findings/2026-11-25-wording-vs-effect/} \\
+Parser differentials & \path{findings/2026-11-27-parser-differential/README.md} \\
+Pre-registered behaviour grid (2,061 episodes) & \path{findings/2026-11-03-stage2/} \\
+Raw run logs, scrubbed & \path{runs/} (public snapshot only) \\
 \bottomrule
 \end{tabularx}
 \end{table}
