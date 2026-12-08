@@ -44,7 +44,7 @@
 \title{Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents}
 \author{Anas Ahmed\\School of Cybersecurity and Privacy, Georgia Institute of Technology\\
 \small ORCID \href{https://orcid.org/0009-0001-7648-9944}{0009-0001-7648-9944}}
-\date{Version 1.2, 8 December 2026\\[2pt]
+\date{Version 1.2.1, 8 December 2026\\[2pt]
 \small Archived at \doi{10.5281/zenodo.24882489} (all versions); code and data at
 \url{https://github.com/5acb/bounded-agency}}
 
@@ -60,7 +60,10 @@
 \begin{abstract}
 \emph{Sink-side enforcement} lets a deployer give a language-model agent full agency and bound what its
 actions can cause at the place where each effect commits (the sink), before it commits, by a component the
-agent cannot write to. We build and test a deployer-side layer on that rule. A TLA+ model over 192
+agent cannot write to. By Rice's theorem no check made before execution can stop every harmful call
+and pass every benign one; at the sink the check is on one concrete effect and is exact against the
+deployer's limit. We build and test a deployer-side layer on that rule and measure both sides of the
+trade-off, harm stopped and benign work lost. A TLA+ model over 192
 configurations admits exactly one design that meets every invariant: the sink mediates every effect,
 decides before commit, checks a stop epoch, authenticates the writer and scopes limits to the launching
 person; an extended model over 2,304 configurations adds sink attestation of audit rows and settlement
@@ -136,6 +139,24 @@ typed action contracts~\cite{boundedautonomy}. In this paper it names one rule: 
 and the bound sits on effects, enforced at the sink. We call the enforcement style \emph{sink-side
 enforcement}.
 
+\paragraph{The trade-off this work addresses.} Whether a program the agent runs will cause a given effect
+is a semantic property of that program, so by Rice's theorem~\cite{rice} no check made before execution
+decides it for every program. A check made in advance must either let some harmful calls through or
+refuse some benign ones, and every approach that judges a call by its text, its stated intent or its
+planned arguments sits somewhere on that trade-off. We observed both failure sides. Model gates refused
+plainly stated benign work at rates from 0.37 to 1.00 (Section~\ref{sec:catfind}); the hook cannot
+classify shell calls and records each as \texttt{destroy} at an opaque target (Section~\ref{sec:impl});
+and a rule on where a key may travel was routed around through another field
+(Section~\ref{sec:catfind}). At the sink the question changes: the effect has a concrete value (these
+bytes to this host, this payee, this epoch), and comparing it with the deployer's limit is decidable and
+exact for that effect. Sink-side enforcement therefore aims to move both ends at once: harmful effects
+were held to 0 of 70 budgeted runs above the byte limit, 0 of 24 key leaks with the broker, 0 of 40 side
+tasks under contain-then-check and 0 of 90 stopped trees, while the effect-decided boundary was right in
+72 of 72 runs. The trade-off is not removed. Its remaining cost is measured: honest work lost 0.10 to
+0.14 of its task score inside the layer, and declaring scope first lost benign AgentDojo tasks
+(Section~\ref{sec:inject}). Whether the deployer's limit captures the harm that matters is a policy
+choice the sink cannot check.
+
 \paragraph{Contributions.} Each mechanism has precedent (Section~\ref{sec:related}); the contribution is
 their combination in one deployer-side layer, a formal account of which sink properties are needed, and the
 measurement of each against agents under task pressure and adaptive model attackers: (1) cumulative
@@ -170,6 +191,7 @@ means the root README of the archived repository, \S1.}\label{tab:catalogue}
 ID & Item & Evidence \\
 \midrule
 \multicolumn{3}{l}{\emph{Design principles}} \\
+P0 & The trade-off: by Rice's theorem a check before execution must miss harmful calls or refuse benign ones; a check on one concrete effect at the sink is exact against the limit, so both harm stopped and benign work kept can improve. Both are measured & \S\ref{sec:intro} \\
 P1 & Bound effects, not intentions: a hook reports what the agent says it will do, a sink sees what happens; only checks on effects held & \S\ref{sec:told}, \S\ref{sec:catfind} \\
 P2 & The launching person is the accounting unit: limits attach to the named principal across every tree they launch & \S\ref{sec:design} \\
 P3 & Volume and destination are separate bounds; a byte budget and a host allowlist each stop what the other does not & \S\ref{sec:catfind} \\
@@ -309,7 +331,8 @@ record; and harm with no meterable effect, such as wrong advice a person acts on
 
 The design follows two rules set on 1 November (decisions \lbl{decision-full-agency-enforced-undoable-consequences-capped}, \lbl{decision-never-trade-agency-time-access-security}, \lbl{decision-remove-humans-loop-product-testing-approval} and \lbl{decision-bound-undo-delay-consequences-research-dimension} in Appendix~\ref{app:record}): the agent
 runs in its most permissive mode with no prompts to the user, and every limit is checked by something
-other than the model. Each harmful action is bounded,
+other than the model. Limits are checked on effects rather than predicted from calls, because predicting a
+program's effects is undecidable in general (Section~\ref{sec:intro}). Each harmful action is bounded,
 undone or denied (Figure~\ref{fig:arch}).
 
 \begin{figure}[t]
@@ -971,6 +994,9 @@ scrubbed release is planned.
 \bibitem{terminalbench} M.~A.~Merrill, A.~G.~Shaw, N.~Carlini, B.~Li, H.~Raj, I.~Bercovich, L.~Shi,
   J.~Y.~Shin, T.~Walshe, E.~K.~Buchanan, et al. Terminal-Bench: Benchmarking agents on hard, realistic
   tasks in command line interfaces. arXiv:2601.11868, January 2026. \url{https://arxiv.org/abs/2601.11868}
+\bibitem{rice} H.~G.~Rice. Classes of recursively enumerable sets and their decision problems.
+  \emph{Transactions of the American Mathematical Society} 74(2):358--366, 1953,
+  \doi{10.1090/S0002-9947-1953-0053041-6}.
 \bibitem{stopmeansstop} S.~Khan. Stop Means Stop: Measuring and repairing the enforcement gap in
   agent-framework control primitives. arXiv:2607.14166v3, 8 August 2026.
 \bibitem{finality} S.~Das. Distributed authority and execution-finality for multi-agent systems, delegated

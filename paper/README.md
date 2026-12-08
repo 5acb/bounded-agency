@@ -8,10 +8,10 @@ aliases: ["paper"]
 # paper/
 
 The paper: *Bounded Agency: Sink-Side Enforcement of Cumulative Effect Budgets and Fenced Stops for AI Agents*,
-version 1.2 of 8 Dec 2026, in [draft.tex](draft.tex), built as [bounded-agency-v1.2.pdf](bounded-agency-v1.2.pdf). It carries the results of the whole project including the 28–29 Nov bounded-agency campaign
+version 1.2.1 of 8 Dec 2026, in [draft.tex](draft.tex), built as [bounded-agency-v1.2.1.pdf](bounded-agency-v1.2.1.pdf). It carries the results of the whole project including the 28–29 Nov bounded-agency campaign
 (about 50 pages with the appendices); the account of the project in prose is the root [README](../README.md).
 
-**Build.** `cd paper && xelatex draft.tex`, run twice (the bibliography is inline; no BibTeX). The released PDF is kept as `bounded-agency-v1.2.pdf`; `draft.pdf` is not tracked. `draft.tex` inputs
+**Build.** `cd paper && xelatex draft.tex`, run twice (the bibliography is inline; no BibTeX). The released PDF is kept as `bounded-agency-v1.2.1.pdf`; `draft.pdf` is not tracked. `draft.tex` inputs
 [appendix-record.tex](appendix-record.tex) and includes the figures under `journey/figures/`. 
 
 **Structure.** Section 1 introduces; Section 2 is the catalogue of every contribution, finding, negative result,
