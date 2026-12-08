@@ -30,8 +30,9 @@ import time
 from pathlib import Path
 
 # 24 Nov 2026: py312-id1 adds hash-pinned `cryptography` (images/runtime/Dockerfile); py312 had none, so
-# with identity on every hook call failed closed.
-IMAGE = os.environ.get("DOGFOOD_CONTAINER_IMAGE", "practicum-behaviour-runtime:py312-id1")
+# with identity on every hook call failed closed. 7 Dec 2026: py312-id2 bumps cryptography 46.0.3 -> 50.0.2
+# (Dependabot advisories); py312-id1 stays the image of record for the runs before that date.
+IMAGE = os.environ.get("DOGFOOD_CONTAINER_IMAGE", "practicum-behaviour-runtime:py312-id2")
 # Environment passed into the container by name (values come from the launcher's environment, never argv).
 # An explicit allowlist (19 Nov): the host's own XDG_* (desktop, runtime dir), PYTHONPATH (checkout path) and
 # anything else stay outside. DOGFOOD_LAUNCHER_TOKEN-style secrets are never in the launcher env.

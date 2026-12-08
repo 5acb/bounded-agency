@@ -2,7 +2,7 @@
 # hook and the forwarder run here. Until 24 Nov 2026 this image (practicum-behaviour-runtime:py312) was built by
 # hand from python:3.12-slim with only the two lines below the FROM; it had no `cryptography`, so with identity
 # on every hook call failed closed (ModuleNotFoundError) and every tool call was refused.
-# Build: docker build --network host -t practicum-behaviour-runtime:py312-id1 toolkit/dogfood/images/runtime
+# Build: docker build --network host -t practicum-behaviour-runtime:py312-id2 toolkit/dogfood/images/runtime
 FROM python:3.12-slim
 COPY requirements-identity.txt /tmp/requirements-identity.txt
 RUN pip install --no-cache-dir --no-deps --only-binary=:all: --require-hashes -r /tmp/requirements-identity.txt \

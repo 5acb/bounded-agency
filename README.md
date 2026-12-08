@@ -1,5 +1,5 @@
 > **Public snapshot.** This repository is a single-commit export of a private research record
-> (source commit `01ed0540b99f`, exported 2026-12-05). Commit hashes cited in the text refer to that private record.
+> (source commit `8a6b20f4c2db`, exported 2026-12-07). Commit hashes cited in the text refer to that private record.
 > Left out of this export: the private hold folder (peer-review material, correspondence, session
 > transcripts), `archive/` (compressed run logs and superseded files), and the third-party web page
 > snapshots under `corpus/sources/web/`, which are replaced by
@@ -10,6 +10,8 @@
 > files left out, paths, network names and token-shaped strings redacted.
 
 # Bounded Agency
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24882489.svg)](https://doi.org/10.5281/zenodo.24882489)
 
 A policy framework and a toolkit for organisations that deploy AI agents, built and tested from July to November
 2026 as a policy practicum. Status on 29 Nov 2026.
